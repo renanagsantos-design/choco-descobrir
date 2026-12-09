@@ -1,0 +1,696 @@
+{
+  "versao": 1,
+  "idioma": "en",
+  "gerado_em": "2026-12-09T23:18:25.216Z",
+  "prateleiras": [
+    {
+      "id": "natal",
+      "titulo": "For Christmas",
+      "sub": "Cookies and roasts for the holiday table",
+      "itens": [
+        "ATqMm4lHKgg",
+        "t1VFpk2sg0g",
+        "MkusgGxbKYA",
+        "Lca5UIcI424",
+        "-AUtgcUsaUY",
+        "ZsXni1Wl6DM",
+        "O_qVcTTPt8w",
+        "DBOOZqd92vY"
+      ]
+    },
+    {
+      "id": "mais-vistos",
+      "titulo": "Most watched",
+      "sub": "Recipes millions of people have already made",
+      "itens": [
+        "0W9lXaHcXL4",
+        "9zCVCL4V8JQ",
+        "njwZmnozyaA",
+        "lxVavBs0ZpY",
+        "NLbx0d6sTZk",
+        "toT9veLu2EE",
+        "9aSToKUFGbM"
+      ]
+    },
+    {
+      "id": "novidades",
+      "titulo": "New this season",
+      "sub": "Published in the last few months",
+      "itens": [
+        "wNKprHHEM2s",
+        "0d0jK24o79U",
+        "LelnSwDFKO8",
+        "hGf0YCxnKx4",
+        "Kk85ZfwAYSM"
+      ]
+    },
+    {
+      "id": "leve",
+      "titulo": "Light and your way",
+      "sub": "Vegan, gluten-free, low carb and high protein",
+      "itens": [
+        "4XIPKzwYqw4",
+        "UXpf38fAXcI",
+        "j4uApu8Jd_g",
+        "Nzn1tFE9xFw",
+        "j_mvgm2DCuU",
+        "NgKXMIIw8_0"
+      ]
+    }
+  ],
+  "videos": {
+    "ATqMm4lHKgg": {
+      "id": "ATqMm4lHKgg",
+      "nome": "Italian butter Christmas cookies",
+      "titulo": "4-Ingredient Italian CHRISTMAS COOKIES | Easy Butter Cookies Recipe",
+      "canal": "Emma's Goodies",
+      "url": "https://www.youtube.com/watch?v=ATqMm4lHKgg",
+      "visualizacoes": 817129,
+      "publicado_em": "2024-12-05T06:35:55-08:00",
+      "duracao_min": 5,
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ]
+    },
+    "t1VFpk2sg0g": {
+      "id": "t1VFpk2sg0g",
+      "nome": "Four easy Christmas cookies",
+      "titulo": "Four EASY Christmas Cookies Your Family Will Love!",
+      "canal": "Kevin Lee Jacobs",
+      "url": "https://www.youtube.com/watch?v=t1VFpk2sg0g",
+      "visualizacoes": 56284,
+      "publicado_em": "2026-12-06T11:30:34-08:00",
+      "duracao_min": 35,
+      "categoria": "doces",
+      "dietas": [],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ]
+    },
+    "MkusgGxbKYA": {
+      "id": "MkusgGxbKYA",
+      "nome": "Christmas roast chicken with vegetables",
+      "titulo": "Christmas ROAST CHICKEN Recipe | The best, easy chicken roast recipe for a Christmas lunch or dinner",
+      "canal": "Ruby Alan",
+      "url": "https://www.youtube.com/watch?v=MkusgGxbKYA",
+      "visualizacoes": 2139,
+      "publicado_em": "2023-12-16T22:45:46-08:00",
+      "duracao_min": 7,
+      "categoria": "refeicoes",
+      "dietas": [
+        "sem_gluten",
+        "proteica"
+      ],
+      "alergenos": [
+        "leite"
+      ],
+      "receita": {
+        "ingredientes": [
+          "1.5 kg whole chicken",
+          "6 baby potatoes, peeled and halved",
+          "6 baby brown onions, peeled and halved",
+          "6 whole Dutch carrots",
+          "100 g green beans",
+          "1 cup celery stalks, in chunks",
+          "1 cup red baby bell pepper",
+          "1 lemon",
+          "1 garlic bulb, sliced in half",
+          "Handful of fresh thyme and rosemary",
+          "Salt to taste",
+          "Pepper to taste",
+          "1 tbsp butter, room temperature",
+          "1 tbsp extra virgin olive oil"
+        ]
+      }
+    },
+    "Lca5UIcI424": {
+      "id": "Lca5UIcI424",
+      "nome": "Raspberry jam Christmas cookies",
+      "titulo": "Easy Christmas Cookies Recipe",
+      "canal": "Aashpazi.com",
+      "url": "https://www.youtube.com/watch?v=Lca5UIcI424",
+      "visualizacoes": 7437,
+      "publicado_em": "2016-12-21T09:30:00-08:00",
+      "duracao_min": 2,
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ],
+      "receita": {
+        "ingredientes": [
+          "1.25 cup all-purpose flour",
+          "6 tbsp unsalted butter",
+          "1/3 cup sugar",
+          "1/2 tsp baking powder",
+          "1 egg",
+          "1 tsp cardamom",
+          "100 g raspberry jam"
+        ]
+      }
+    },
+    "-AUtgcUsaUY": {
+      "id": "-AUtgcUsaUY",
+      "nome": "Beef tenderloin roast",
+      "titulo": "Beef Tenderloin Roast Recipe (Easy Holiday Dinner Idea!)",
+      "canal": "Entertaining With Beth",
+      "url": "https://www.youtube.com/watch?v=-AUtgcUsaUY",
+      "visualizacoes": 57811,
+      "publicado_em": "2021-12-11T07:15:12-08:00",
+      "duracao_min": 10,
+      "categoria": "refeicoes",
+      "dietas": [
+        "proteica"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite"
+      ],
+      "receita": {
+        "ingredientes": [
+          "1350 g beef tenderloin, trimmed and tied",
+          "Salt and pepper to taste",
+          "2-3 tbsp whole grain mustard",
+          "1350 g Yukon Gold potatoes, peeled and halved",
+          "2 tbsp olive oil",
+          "1 tsp fresh rosemary",
+          "1/2 cup dry red wine",
+          "2 cups beef stock",
+          "1/2 tsp Worcestershire sauce",
+          "1/2 tsp Dijon mustard",
+          "1/4 tsp curry powder",
+          "3 sprigs fresh rosemary",
+          "1/4 cup water + 2 tbsp Wondra flour",
+          "675 g French green beans",
+          "2 tbsp unsalted butter",
+          "1/3 cup shallots, minced",
+          "1/2 tsp fresh lemon zest",
+          "1 tbsp fresh tarragon, chopped"
+        ]
+      }
+    },
+    "ZsXni1Wl6DM": {
+      "id": "ZsXni1Wl6DM",
+      "nome": "Holiday pot roast",
+      "titulo": "Perfect Holiday Pot Roast | Easy Christmas Dinner Ideas",
+      "canal": "Chef Abbie Gellman",
+      "url": "https://www.youtube.com/watch?v=ZsXni1Wl6DM",
+      "visualizacoes": 866,
+      "publicado_em": "2019-12-17T09:15:44-08:00",
+      "duracao_min": 9,
+      "categoria": "refeicoes",
+      "dietas": [
+        "proteica"
+      ],
+      "alergenos": [
+        "gluten"
+      ],
+      "receita": {
+        "ingredientes": [
+          "1/2 cup all-purpose flour",
+          "1 tsp kosher salt",
+          "1 tsp ground black pepper",
+          "1 boneless chuck roast (2.5 to 3.5 lb)",
+          "1 tbsp vegetable oil",
+          "4 cups low sodium beef broth",
+          "2 tbsp tomato paste",
+          "1 tbsp dried thyme",
+          "1 lb red-skinned potatoes, halved",
+          "1 lb carrots, in 1.5 inch pieces",
+          "2 large onions, cut into wedges"
+        ],
+        "rendimento": "Serves 8"
+      }
+    },
+    "O_qVcTTPt8w": {
+      "id": "O_qVcTTPt8w",
+      "nome": "Easy Christmas cookies",
+      "titulo": "The Best Easy Christmas Cookies Recipe",
+      "canal": "Dash of Jazz",
+      "url": "https://www.youtube.com/watch?v=O_qVcTTPt8w",
+      "visualizacoes": 1495,
+      "publicado_em": "2025-12-10T00:28:13-08:00",
+      "duracao_min": 13,
+      "categoria": "doces",
+      "dietas": [],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ]
+    },
+    "DBOOZqd92vY": {
+      "id": "DBOOZqd92vY",
+      "nome": "Prime rib roast in the oven",
+      "titulo": "Easy Prime Rib Roast in the Oven | The BEST Christmas Prime Rib Recipe",
+      "canal": "Lagom Eats",
+      "url": "https://www.youtube.com/watch?v=DBOOZqd92vY",
+      "visualizacoes": 1110,
+      "publicado_em": "2020-12-01T06:26:50-08:00",
+      "duracao_min": 9,
+      "categoria": "refeicoes",
+      "dietas": [
+        "proteica"
+      ],
+      "alergenos": [
+        "leite"
+      ]
+    },
+    "0W9lXaHcXL4": {
+      "id": "0W9lXaHcXL4",
+      "nome": "Banana bread",
+      "titulo": "How to Make Banana Banana Bread | Get Cookin' | Allrecipes",
+      "canal": "Allrecipes",
+      "url": "https://www.youtube.com/watch?v=0W9lXaHcXL4",
+      "visualizacoes": 13572324,
+      "publicado_em": "2012-05-10T07:50:08-07:00",
+      "duracao_min": 4,
+      "categoria": "bolos",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ]
+    },
+    "9zCVCL4V8JQ": {
+      "id": "9zCVCL4V8JQ",
+      "nome": "Fluffy pancakes",
+      "titulo": "FLUFFY Pancakes Recipe",
+      "canal": "Preppy Kitchen",
+      "url": "https://www.youtube.com/watch?v=9zCVCL4V8JQ",
+      "visualizacoes": 4714262,
+      "publicado_em": "2020-02-13T12:00:00-08:00",
+      "duracao_min": 7,
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ]
+    },
+    "njwZmnozyaA": {
+      "id": "njwZmnozyaA",
+      "nome": "3 one-pan chicken dinners",
+      "titulo": "3 Easy One-Pan Chicken Dinners | Allrecipes",
+      "canal": "Allrecipes",
+      "url": "https://www.youtube.com/watch?v=njwZmnozyaA",
+      "visualizacoes": 1539682,
+      "publicado_em": "2024-08-13T10:11:04-07:00",
+      "duracao_min": 13,
+      "categoria": "refeicoes",
+      "dietas": [
+        "proteica"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite"
+      ]
+    },
+    "lxVavBs0ZpY": {
+      "id": "lxVavBs0ZpY",
+      "nome": "The ultimate banana bread",
+      "titulo": "How To Make The Ultimate Banana Bread",
+      "canal": "Tasty",
+      "url": "https://www.youtube.com/watch?v=lxVavBs0ZpY",
+      "visualizacoes": 1544890,
+      "publicado_em": "2021-08-12T12:00:15-07:00",
+      "duracao_min": 6,
+      "categoria": "bolos",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ]
+    },
+    "NLbx0d6sTZk": {
+      "id": "NLbx0d6sTZk",
+      "nome": "Amazing banana bread",
+      "titulo": "Amazing Banana Bread Recipe",
+      "canal": "Preppy Kitchen",
+      "url": "https://www.youtube.com/watch?v=NLbx0d6sTZk",
+      "visualizacoes": 1055228,
+      "publicado_em": "2025-04-15T12:00:17-07:00",
+      "duracao_min": 10,
+      "categoria": "bolos",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ]
+    },
+    "toT9veLu2EE": {
+      "id": "toT9veLu2EE",
+      "nome": "Keto cheeseburger casserole",
+      "titulo": "Easy KETO Cheeseburger Casserole Recipe | Low Carb Keto Dinner Recipes With Ground Beef",
+      "canal": "Joe Duff - The Diet Chef",
+      "url": "https://www.youtube.com/watch?v=toT9veLu2EE",
+      "visualizacoes": 223618,
+      "publicado_em": "2020-02-16T15:42:16-08:00",
+      "duracao_min": 4,
+      "categoria": "refeicoes",
+      "dietas": [
+        "low_carb",
+        "proteica"
+      ],
+      "alergenos": [
+        "leite",
+        "ovo"
+      ]
+    },
+    "9aSToKUFGbM": {
+      "id": "9aSToKUFGbM",
+      "nome": "Banana bread with caramel sauce",
+      "titulo": "The Best Banana Bread Recipe",
+      "canal": "Smokin' & Grillin with AB",
+      "url": "https://www.youtube.com/watch?v=9aSToKUFGbM",
+      "visualizacoes": 203254,
+      "publicado_em": "2022-06-15T13:00:04-07:00",
+      "duracao_min": 15,
+      "categoria": "bolos",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ],
+      "receita": {
+        "ingredientes": [
+          "3/4 cup granulated sugar",
+          "1/3 cup brown sugar, packed",
+          "1/2 cup butter, softened",
+          "2 large eggs",
+          "1 1/2 cup mashed very ripe bananas",
+          "1/3 cup whole milk + 1 tbsp lemon juice",
+          "1 tsp ground cinnamon",
+          "1/2 tsp ground nutmeg",
+          "1/2 tsp baking soda",
+          "1 1/4 cup all-purpose flour",
+          "1/2 cup brown sugar (sauce)",
+          "3 tbsp butter (sauce)",
+          "1/2 tsp vanilla (sauce)",
+          "1-2 tsp milk (sauce)"
+        ]
+      }
+    },
+    "wNKprHHEM2s": {
+      "id": "wNKprHHEM2s",
+      "nome": "One-pan chicken with pearl couscous",
+      "titulo": "The One-Pan Chicken Recipe That Saves Weeknight Dinner",
+      "canal": "Glen And Friends Cooking",
+      "url": "https://www.youtube.com/watch?v=wNKprHHEM2s",
+      "visualizacoes": 51176,
+      "publicado_em": "2026-11-28T07:00:15-08:00",
+      "duracao_min": 9,
+      "categoria": "refeicoes",
+      "dietas": [
+        "proteica"
+      ],
+      "alergenos": [
+        "gluten"
+      ],
+      "receita": {
+        "ingredientes": [
+          "2 tbsp paprika",
+          "2 tsp ground cumin",
+          "1 1/2 tsp black pepper",
+          "1/2 tsp ground cinnamon",
+          "2 tbsp coarse salt",
+          "4-6 skin-on, bone-in chicken thighs",
+          "Oil for frying",
+          "1 large onion, chopped",
+          "1/2 tsp crushed red pepper flakes",
+          "1-6 garlic cloves, crushed",
+          "2 tbsp tomato paste",
+          "500 g carrots, chopped",
+          "1 3/4 cups pearl couscous",
+          "2 1/3 cups chicken stock",
+          "2 tbsp lemon juice"
+        ]
+      }
+    },
+    "0d0jK24o79U": {
+      "id": "0d0jK24o79U",
+      "nome": "Nigella's one-pan chicken dinner",
+      "titulo": "Nigella Lawson's One Pan Chicken Dinner | Nigella Bites",
+      "canal": "Nigella Lawson",
+      "url": "https://www.youtube.com/watch?v=0d0jK24o79U",
+      "visualizacoes": 71609,
+      "publicado_em": "2026-11-02T05:00:04-08:00",
+      "duracao_min": 3,
+      "categoria": "refeicoes",
+      "dietas": [
+        "proteica"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite"
+      ]
+    },
+    "LelnSwDFKO8": {
+      "id": "LelnSwDFKO8",
+      "nome": "Creamy tuna bake, no flour",
+      "titulo": "Quick LOW CARB Dinner! NO FLOUR & HIGH PROTEIN! Easy, Creamy & Delicious (KETO)",
+      "canal": "Patricia Delicious Nutrition",
+      "url": "https://www.youtube.com/watch?v=LelnSwDFKO8",
+      "visualizacoes": 8663,
+      "publicado_em": "2026-10-26T12:51:43-07:00",
+      "duracao_min": 5,
+      "categoria": "refeicoes",
+      "dietas": [
+        "low_carb",
+        "proteica",
+        "sem_gluten"
+      ],
+      "alergenos": [
+        "ovo",
+        "peixe",
+        "leite"
+      ],
+      "receita": {
+        "ingredientes": [
+          "3 eggs",
+          "1 can of tuna in water, drained",
+          "1/2 cup plain yogurt",
+          "1/4 cup grated mozzarella cheese",
+          "1 medium tomato, chopped",
+          "1 tsp baking powder",
+          "Salt and seasonings to taste",
+          "Grated mozzarella to taste, for topping (optional)"
+        ]
+      }
+    },
+    "hGf0YCxnKx4": {
+      "id": "hGf0YCxnKx4",
+      "nome": "Fluffy breakfast pancakes",
+      "titulo": "How to Make Fluffy Pancakes | Best Breakfast 🤤🥞",
+      "canal": "Cooking With Shama",
+      "url": "https://www.youtube.com/watch?v=hGf0YCxnKx4",
+      "visualizacoes": 555,
+      "publicado_em": "2026-07-19T11:41:41-07:00",
+      "duracao_min": 1,
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ]
+    },
+    "Kk85ZfwAYSM": {
+      "id": "Kk85ZfwAYSM",
+      "nome": "Homemade fluffy pancakes",
+      "titulo": "Homemade Fluffy Pancakes | Easy Recipe",
+      "canal": "He's Got Flavor",
+      "url": "https://www.youtube.com/watch?v=Kk85ZfwAYSM",
+      "visualizacoes": 8969,
+      "publicado_em": "2026-03-25T10:00:00-07:00",
+      "duracao_min": 11,
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ]
+    },
+    "4XIPKzwYqw4": {
+      "id": "4XIPKzwYqw4",
+      "nome": "15-minute high protein vegan dinner",
+      "titulo": "My Go-To $1.50 Vegan Dinner (15-Minute High Protein Meal)",
+      "canal": "The Divine Chef™",
+      "url": "https://www.youtube.com/watch?v=4XIPKzwYqw4",
+      "visualizacoes": 513012,
+      "publicado_em": "2026-11-08T18:00:15-08:00",
+      "duracao_min": 4,
+      "categoria": "refeicoes",
+      "dietas": [
+        "vegana",
+        "proteica"
+      ],
+      "alergenos": [
+        "soja",
+        "gluten"
+      ]
+    },
+    "UXpf38fAXcI": {
+      "id": "UXpf38fAXcI",
+      "nome": "High-protein vegan cauliflower casserole",
+      "titulo": "High-Protein Vegan Casserole, Easy Dairy-Free & Gluten-Free Dinner Recipe, Mrs vegan",
+      "canal": "MRS VEGAN",
+      "url": "https://www.youtube.com/watch?v=UXpf38fAXcI",
+      "visualizacoes": 834,
+      "publicado_em": "2025-01-30T08:00:32-08:00",
+      "duracao_min": 9,
+      "categoria": "refeicoes",
+      "dietas": [
+        "vegana",
+        "sem_gluten",
+        "sem_lactose",
+        "proteica"
+      ],
+      "alergenos": [
+        "soja",
+        "castanhas"
+      ],
+      "receita": {
+        "ingredientes": [
+          "2 cups cauliflower florets",
+          "2 tbsp olive oil",
+          "1/4 tsp salt",
+          "1/4 tsp paprika",
+          "1 cup green beans, chopped",
+          "1/3 cup quinoa",
+          "1 vegetable bouillon cube",
+          "2 tbsp vegan butter",
+          "1 clove garlic, minced",
+          "2 tbsp cornstarch",
+          "1 cup plant-based milk",
+          "3 tbsp vegan parmesan",
+          "1/4 tsp salt (sauce)",
+          "1/4 tsp paprika (sauce)",
+          "1 tbsp lemon juice",
+          "1 tbsp vegan parmesan, for topping"
+        ]
+      }
+    },
+    "j4uApu8Jd_g": {
+      "id": "j4uApu8Jd_g",
+      "nome": "Zucchini and parmesan bake, no flour",
+      "titulo": "Delicious LOW CALORIE & LOW CARB Dinner, No Flour, Cheap, Quick and Healthy (Keto)",
+      "canal": "Patricia Delicious Nutrition",
+      "url": "https://www.youtube.com/watch?v=j4uApu8Jd_g",
+      "visualizacoes": 4945,
+      "publicado_em": "2026-04-06T12:30:06-07:00",
+      "duracao_min": 8,
+      "categoria": "refeicoes",
+      "dietas": [
+        "low_carb",
+        "vegetariana",
+        "sem_gluten"
+      ],
+      "alergenos": [
+        "ovo",
+        "leite"
+      ],
+      "receita": {
+        "ingredientes": [
+          "2 zucchinis, finely shredded",
+          "1 carrot, finely shredded",
+          "1 tbsp olive oil",
+          "1 small onion, finely chopped",
+          "2 eggs",
+          "3 tbsp ricotta or cottage cheese",
+          "50 g grated parmesan",
+          "1 tomato, seeded and chopped",
+          "Salt, chives and smoked paprika to taste"
+        ]
+      }
+    },
+    "Nzn1tFE9xFw": {
+      "id": "Nzn1tFE9xFw",
+      "nome": "Vegan Cajun pasta",
+      "titulo": "EASY Vegan Cajun Pasta 🍝 High Protein Vegan Dinner Recipe",
+      "canal": "Steamy Vegan",
+      "url": "https://www.youtube.com/watch?v=Nzn1tFE9xFw",
+      "visualizacoes": 2213,
+      "publicado_em": "2026-06-06T08:00:19-07:00",
+      "duracao_min": 8,
+      "categoria": "refeicoes",
+      "dietas": [
+        "vegana",
+        "proteica"
+      ],
+      "alergenos": [
+        "gluten",
+        "soja"
+      ]
+    },
+    "j_mvgm2DCuU": {
+      "id": "j_mvgm2DCuU",
+      "nome": "Vegan taco casserole",
+      "titulo": "EASY Vegan Taco Casserole 🌮 High Protein Vegan Dinner Recipe",
+      "canal": "Steamy Vegan",
+      "url": "https://www.youtube.com/watch?v=j_mvgm2DCuU",
+      "visualizacoes": 3857,
+      "publicado_em": "2026-05-30T07:30:04-07:00",
+      "duracao_min": 7,
+      "categoria": "refeicoes",
+      "dietas": [
+        "vegana",
+        "proteica"
+      ],
+      "alergenos": [
+        "gluten",
+        "soja"
+      ]
+    },
+    "NgKXMIIw8_0": {
+      "id": "NgKXMIIw8_0",
+      "nome": "High protein vegan dinner bowl",
+      "titulo": "High Protein Vegan Dinner Bowl Recipe | 22g Protein | with Gut-Friendly Probiotics Weight Loss Meal",
+      "canal": "FitFood Flavours",
+      "url": "https://www.youtube.com/watch?v=NgKXMIIw8_0",
+      "visualizacoes": 1516,
+      "publicado_em": "2025-11-06T04:00:47-08:00",
+      "duracao_min": 6,
+      "categoria": "refeicoes",
+      "dietas": [
+        "vegana",
+        "proteica"
+      ],
+      "alergenos": [
+        "soja"
+      ]
+    }
+  }
+}

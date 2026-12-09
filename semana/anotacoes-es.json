@@ -1,0 +1,454 @@
+{
+  "prateleiras": [
+    {
+      "id": "natal",
+      "titulo": "Para Navidad",
+      "sub": "Roscón, entrantes y clásicos de las fiestas",
+      "itens": [
+        "HhTmLEyep4I",
+        "dkN0TEtGYDQ",
+        "85r4OxllPbE",
+        "vO4y4HHTcAA",
+        "aHap25YY5Y0",
+        "8yK6wUKtOb4"
+      ]
+    },
+    {
+      "id": "mais-vistos",
+      "titulo": "Los más vistos",
+      "sub": "Recetas que millones de personas ya hicieron",
+      "itens": [
+        "pvlkYYdIBV0",
+        "-Ya0moFGZaQ",
+        "i3vglDeZevg",
+        "QfHAUkooA-Q",
+        "x076LXsfTuk",
+        "VdKN-UtDZQE",
+        "mQjp0nhYOSE"
+      ]
+    },
+    {
+      "id": "novidades",
+      "titulo": "Novedades",
+      "sub": "Publicadas en los últimos meses",
+      "itens": [
+        "GfaO7nPZpvU",
+        "yDI9xSp61Gs",
+        "eAHteHuo6ug",
+        "80YAwM--RkU",
+        "3CiRfkwS8Yg"
+      ]
+    },
+    {
+      "id": "leve",
+      "titulo": "Ligero y a tu manera",
+      "sub": "Vegano, sin gluten, keto y con proteína",
+      "itens": [
+        "ia0Q5IAftOM",
+        "8M1dosLoEXg",
+        "n5JbobVXpdg",
+        "ezJf7kkPk9M",
+        "vCQmfi2Xsl8",
+        "aT5pR5wngjM"
+      ]
+    }
+  ],
+  "videos": {
+    "HhTmLEyep4I": {
+      "nome": "Roscón de Reyes",
+      "categoria": "paes",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo",
+        "castanhas"
+      ],
+      "ingredientes": [
+        "500 g de harina de fuerza",
+        "120 ml de leche",
+        "15 g de levadura fresca",
+        "2 huevos",
+        "120 g de azúcar",
+        "120 g de mantequilla",
+        "1/2 cucharadita de sal",
+        "3 cucharadas de agua de azahar",
+        "3 cucharadas de ron tostado",
+        "1 naranja y 1 limón",
+        "1 huevo batido (para pintar)",
+        "Fruta escarchada",
+        "Almendras crudas laminadas",
+        "200 g de azúcar glas y 15 ml de agua (azúcar perlado)",
+        "500 g de nata de repostería (relleno)",
+        "180 g de azúcar glas (relleno)",
+        "250 g de queso mascarpone (relleno)"
+      ]
+    },
+    "dkN0TEtGYDQ": {
+      "nome": "Roscón de Reyes con harina común",
+      "categoria": "paes",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ],
+      "ingredientes": [
+        "600 g de harina de trigo",
+        "200 ml de leche",
+        "10 g de levadura de panadería seca",
+        "150 g de azúcar",
+        "2 huevos",
+        "80 g de mantequilla sin sal",
+        "Ralladura de 1 naranja y 1 limón",
+        "Un poco de agua de azahar",
+        "5 g de sal",
+        "1 huevo y 1 pizca de sal (para pintar)",
+        "500 ml de nata para montar (relleno)",
+        "60 g de azúcar glas (relleno)",
+        "8 g de azúcar vainillado (relleno)"
+      ]
+    },
+    "85r4OxllPbE": {
+      "nome": "Entrante de Navidad con gorgonzola",
+      "categoria": "salgados",
+      "dietas": [],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ]
+    },
+    "vO4y4HHTcAA": {
+      "nome": "Roscón de Reyes esponjoso",
+      "categoria": "paes",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo",
+        "soja"
+      ]
+    },
+    "aHap25YY5Y0": {
+      "nome": "Roscón relleno de trufa o nata",
+      "categoria": "paes",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ]
+    },
+    "8yK6wUKtOb4": {
+      "nome": "Entrantes fáciles y económicos para Navidad",
+      "categoria": "salgados",
+      "dietas": [],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo",
+        "peixe",
+        "frutos_do_mar"
+      ]
+    },
+    "pvlkYYdIBV0": {
+      "nome": "Tortilla de patatas",
+      "categoria": "refeicoes",
+      "dietas": [
+        "vegetariana",
+        "sem_gluten"
+      ],
+      "alergenos": [
+        "ovo"
+      ]
+    },
+    "-Ya0moFGZaQ": {
+      "nome": "Flan de leche condensada",
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana",
+        "sem_gluten"
+      ],
+      "alergenos": [
+        "leite",
+        "ovo"
+      ],
+      "ingredientes": [
+        "4 huevos L",
+        "370 g de leche condensada",
+        "300 ml de leche",
+        "150 g de azúcar blanca (caramelo)",
+        "2 cucharadas de agua (caramelo)"
+      ]
+    },
+    "i3vglDeZevg": {
+      "nome": "Pollo al horno con patatas y cebolla",
+      "categoria": "refeicoes",
+      "dietas": [
+        "sem_gluten",
+        "sem_lactose",
+        "proteica"
+      ],
+      "alergenos": [],
+      "ingredientes": [
+        "2,5 kg de piezas de pollo",
+        "Sal y pimienta al gusto",
+        "1 kg de patatas",
+        "1 cebolla",
+        "Un poco de aceite virgen",
+        "Un poco de agua",
+        "Orégano seco",
+        "Tomillo seco"
+      ]
+    },
+    "QfHAUkooA-Q": {
+      "nome": "Flan de huevo casero",
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana",
+        "sem_gluten"
+      ],
+      "alergenos": [
+        "leite",
+        "ovo"
+      ],
+      "ingredientes": [
+        "1 litro de leche",
+        "8 huevos",
+        "200 g de azúcar",
+        "2 cucharaditas de azúcar vainillado (opcional)",
+        "5 cucharadas de azúcar (caramelo)",
+        "1 cucharada de agua (caramelo)",
+        "Un poco de zumo de limón (caramelo)"
+      ]
+    },
+    "x076LXsfTuk": {
+      "nome": "Flan sin horno de 3 ingredientes",
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana",
+        "sem_gluten"
+      ],
+      "alergenos": [
+        "leite",
+        "ovo"
+      ],
+      "rendimento": "1 molde de 20 cm",
+      "ingredientes": [
+        "6 huevos L",
+        "175 g de azúcar",
+        "1 litro de leche",
+        "Caramelo líquido para el molde (opcional)"
+      ]
+    },
+    "VdKN-UtDZQE": {
+      "nome": "Tortilla de patatas jugosa",
+      "categoria": "refeicoes",
+      "dietas": [
+        "vegetariana",
+        "sem_gluten"
+      ],
+      "alergenos": [
+        "ovo",
+        "leite"
+      ]
+    },
+    "mQjp0nhYOSE": {
+      "nome": "Pollo al horno jugoso",
+      "categoria": "refeicoes",
+      "dietas": [
+        "proteica"
+      ],
+      "alergenos": []
+    },
+    "GfaO7nPZpvU": {
+      "nome": "Flan de 2 ingredientes",
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana",
+        "sem_gluten"
+      ],
+      "alergenos": [
+        "leite",
+        "ovo"
+      ],
+      "ingredientes": [
+        "4 huevos (talla M)",
+        "500 g de leche condensada",
+        "Caramelo líquido"
+      ]
+    },
+    "yDI9xSp61Gs": {
+      "nome": "Pollo al horno fácil",
+      "categoria": "refeicoes",
+      "dietas": [
+        "proteica"
+      ],
+      "alergenos": []
+    },
+    "eAHteHuo6ug": {
+      "nome": "Tortilla de patatas con cebolla",
+      "categoria": "refeicoes",
+      "dietas": [
+        "vegetariana",
+        "sem_gluten",
+        "sem_lactose"
+      ],
+      "alergenos": [
+        "ovo"
+      ],
+      "ingredientes": [
+        "600 g de patatas",
+        "6 huevos",
+        "120 g de cebolla (opcional)",
+        "8 g de sal",
+        "250 ml de aceite de oliva"
+      ]
+    },
+    "80YAwM--RkU": {
+      "nome": "Tortilla de repollo sin harina",
+      "categoria": "refeicoes",
+      "dietas": [
+        "low_carb",
+        "vegetariana",
+        "sem_gluten"
+      ],
+      "alergenos": [
+        "ovo",
+        "leite"
+      ],
+      "ingredientes": [
+        "1 taza de repollo finamente picado",
+        "1/2 cucharada de aceite de oliva",
+        "1/4 de cebolla",
+        "Sal, pimienta negra y pimentón al gusto",
+        "2 huevos",
+        "50 g de queso mozzarella"
+      ]
+    },
+    "3CiRfkwS8Yg": {
+      "nome": "Flan casero al baño maría",
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana",
+        "sem_gluten"
+      ],
+      "alergenos": [
+        "leite",
+        "ovo"
+      ],
+      "ingredientes": [
+        "6 cucharadas de azúcar (caramelo)",
+        "6 huevos",
+        "150 g de azúcar",
+        "Esencia de vainilla",
+        "1 litro de leche"
+      ]
+    },
+    "ia0Q5IAftOM": {
+      "nome": "Bizcocho de mandarina vegano sin gluten",
+      "categoria": "bolos",
+      "dietas": [
+        "vegana",
+        "sem_gluten",
+        "sem_lactose"
+      ],
+      "alergenos": [
+        "soja"
+      ],
+      "ingredientes": [
+        "170 g de harina de garbanzo",
+        "3 mandarinas",
+        "175 g de azúcar",
+        "100 g de aceite de girasol",
+        "1 sobre de levadura",
+        "1 yogur natural de soja sin azúcar",
+        "1 pizca de sal"
+      ]
+    },
+    "8M1dosLoEXg": {
+      "nome": "Pizza keto",
+      "categoria": "salgados",
+      "dietas": [
+        "low_carb",
+        "vegetariana",
+        "sem_gluten"
+      ],
+      "alergenos": [
+        "leite",
+        "ovo",
+        "castanhas"
+      ],
+      "ingredientes": [
+        "150 g de mozzarella rallada",
+        "15 g de queso crema",
+        "60 g de harina de almendra",
+        "1 huevo",
+        "Especias: orégano, ajo y sal"
+      ]
+    },
+    "n5JbobVXpdg": {
+      "nome": "Croquetas veganas de setas",
+      "categoria": "salgados",
+      "dietas": [
+        "vegana",
+        "sem_gluten"
+      ],
+      "alergenos": [
+        "soja"
+      ],
+      "ingredientes": [
+        "20 g de margarina",
+        "200 g de setas",
+        "1 cebolla mediana",
+        "20 g de queso vegano",
+        "500 ml de leche de soja",
+        "60 g de harina de arroz",
+        "4 cucharadas soperas de maicena"
+      ]
+    },
+    "ezJf7kkPk9M": {
+      "nome": "Tortillas keto de 3 ingredientes",
+      "categoria": "paes",
+      "dietas": [
+        "low_carb",
+        "sem_gluten"
+      ],
+      "alergenos": [
+        "ovo",
+        "leite"
+      ]
+    },
+    "vCQmfi2Xsl8": {
+      "nome": "Waffles de avena veganos",
+      "categoria": "doces",
+      "dietas": [
+        "vegana",
+        "sem_lactose"
+      ],
+      "alergenos": [
+        "gluten"
+      ]
+    },
+    "aT5pR5wngjM": {
+      "nome": "5 cenas keto rápidas",
+      "categoria": "refeicoes",
+      "dietas": [
+        "low_carb"
+      ],
+      "alergenos": [
+        "leite",
+        "ovo"
+      ]
+    }
+  }
+}

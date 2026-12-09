@@ -1,0 +1,472 @@
+{
+  "prateleiras": [
+    {
+      "id": "natal",
+      "titulo": "Pour Noël",
+      "sub": "Bûches et apéritifs des fêtes",
+      "itens": [
+        "zrlJbCma31Q",
+        "gBr4woYENCk",
+        "tZNLEY-ns4Q",
+        "wJ9I3jccZ7M",
+        "MEliwQS3kPo",
+        "mJ8brkV86Pk",
+        "OCvtlqmXucs",
+        "mxlI2XCMFMY"
+      ]
+    },
+    {
+      "id": "mais-vistos",
+      "titulo": "Les plus vues",
+      "sub": "Des recettes que des millions de personnes ont faites",
+      "itens": [
+        "qwCoQO8Mu18",
+        "Sq9dq4neUQI",
+        "NDFccN9oPsY",
+        "0yF-vNDCtA8",
+        "2HTo8QUHFSk"
+      ]
+    },
+    {
+      "id": "novidades",
+      "titulo": "Nouveautés",
+      "sub": "Publiées ces derniers mois",
+      "itens": [
+        "FXcVMBJvtPw",
+        "Cqbbf9yzDh4",
+        "9wYKyZGn8Kc",
+        "ALZaW9EFp8s",
+        "RjnpUeOJzBQ"
+      ]
+    },
+    {
+      "id": "leve",
+      "titulo": "Léger et à votre façon",
+      "sub": "Végétarien, vegan et sans gluten",
+      "itens": [
+        "rC-QhE938S4",
+        "yy1RmjyCbNE",
+        "9K57MdaRGPU",
+        "IdqB4CPWT_Y",
+        "tEcKoYXjXHM",
+        "oxUMsVTEmSg"
+      ]
+    }
+  ],
+  "videos": {
+    "zrlJbCma31Q": {
+      "nome": "Bûche roulée au chocolat",
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo",
+        "castanhas"
+      ],
+      "rendimento": "10 personnes",
+      "ingredientes": [
+        "4 œufs",
+        "120 g de sucre",
+        "80 g de farine",
+        "40 g de poudre de noisette",
+        "250 g de chocolat noir (ganache)",
+        "250 g de crème liquide (ganache)",
+        "50 g de beurre (ganache)"
+      ]
+    },
+    "gBr4woYENCk": {
+      "nome": "Bûche de Noël chocolat orange",
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo",
+        "castanhas"
+      ],
+      "ingredientes": [
+        "4 œufs",
+        "100 g de sucre",
+        "100 g de farine",
+        "1/2 sachet de levure chimique",
+        "1 orange bio",
+        "30 cl de crème liquide 30 % (crème)",
+        "2 cuil. à soupe de cacao en poudre non sucré (crème)",
+        "2 cuil. à soupe de sucre glace (crème)",
+        "3 cuil. à soupe de crème de marrons",
+        "2 cuil. à soupe de marmelade d'orange + 4 cuil. à soupe d'eau",
+        "Noisettes grillées et groseilles pour garnir"
+      ]
+    },
+    "tZNLEY-ns4Q": {
+      "nome": "Cônes de parmesan à la ricotta et pistache",
+      "categoria": "salgados",
+      "dietas": [
+        "sem_gluten",
+        "low_carb"
+      ],
+      "alergenos": [
+        "leite",
+        "castanhas"
+      ],
+      "rendimento": "Environ 10 cônes",
+      "ingredientes": [
+        "200 g de ricotta",
+        "60 g de bresaola",
+        "20 g de pistaches",
+        "1/2 échalote",
+        "80 g de parmesan"
+      ]
+    },
+    "wJ9I3jccZ7M": {
+      "nome": "Bûche de Noël facile et rapide",
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ]
+    },
+    "MEliwQS3kPo": {
+      "nome": "Feuilletés au saumon pour l'apéritif",
+      "categoria": "salgados",
+      "dietas": [],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "peixe"
+      ],
+      "rendimento": "18 pièces",
+      "ingredientes": [
+        "1 pâte feuilletée",
+        "100 g de fromage frais",
+        "1 tranche de saumon",
+        "Quelques olives noires",
+        "Quelques tomates cerises",
+        "Rondelles de gros cornichons",
+        "Ciboulette",
+        "Sel et poivre"
+      ]
+    },
+    "mJ8brkV86Pk": {
+      "nome": "Bûche de Noël de mamie",
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ],
+      "ingredientes": [
+        "25 g de beurre",
+        "3 cuillères à soupe de rhum",
+        "2 cuillères à soupe de Maïzena",
+        "4 œufs",
+        "200 g de chocolat noir",
+        "1 pot de gelée de groseilles",
+        "2 cuillères à soupe de sucre blanc",
+        "2 cuillères à soupe de farine T55",
+        "2 cuillères à soupe de crème fraîche"
+      ]
+    },
+    "OCvtlqmXucs": {
+      "nome": "Bûche à la noix de coco",
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ]
+    },
+    "mxlI2XCMFMY": {
+      "nome": "Apéritifs de Noël sans gluten et sans lactose",
+      "categoria": "salgados",
+      "dietas": [
+        "sem_gluten",
+        "sem_lactose"
+      ],
+      "alergenos": [
+        "ovo",
+        "soja",
+        "frutos_do_mar"
+      ]
+    },
+    "qwCoQO8Mu18": {
+      "nome": "Gâteau au yaourt nature",
+      "categoria": "bolos",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ],
+      "ingredientes": [
+        "1 pot de yaourt",
+        "2 pots de farine",
+        "2 pots de sucre",
+        "3/4 de pot d'huile",
+        "3 œufs",
+        "1 sachet de levure chimique",
+        "1 gousse de vanille",
+        "1 zeste de citron"
+      ]
+    },
+    "Sq9dq4neUQI": {
+      "nome": "Chou mijoté aux carottes",
+      "categoria": "refeicoes",
+      "dietas": [
+        "vegetariana",
+        "sem_gluten",
+        "sem_lactose"
+      ],
+      "alergenos": [],
+      "ingredientes": [
+        "1/2 chou blanc (600 g)",
+        "1 filet d'huile d'olive",
+        "3 carottes",
+        "1 oignon",
+        "3 cuillères à soupe de concentré de tomate",
+        "1 cuillère à soupe de sucre muscovado ou de miel",
+        "2 pincées de sel et du poivre",
+        "2 feuilles de laurier",
+        "250 ml d'eau"
+      ]
+    },
+    "NDFccN9oPsY": {
+      "nome": "Poulet rôti au four",
+      "categoria": "refeicoes",
+      "dietas": [
+        "proteica",
+        "sem_gluten",
+        "sem_lactose"
+      ],
+      "alergenos": []
+    },
+    "0yF-vNDCtA8": {
+      "nome": "Pâte à crêpes inratable",
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ]
+    },
+    "2HTo8QUHFSk": {
+      "nome": "Poulet et pommes de terre au four",
+      "categoria": "refeicoes",
+      "dietas": [
+        "proteica",
+        "sem_gluten",
+        "sem_lactose"
+      ],
+      "alergenos": []
+    },
+    "FXcVMBJvtPw": {
+      "nome": "Poulet aux oignons fondants et fromage",
+      "categoria": "refeicoes",
+      "dietas": [
+        "proteica"
+      ],
+      "alergenos": [
+        "leite",
+        "ovo"
+      ],
+      "ingredientes": [
+        "2 filets de poulet",
+        "3 oignons blancs",
+        "1 cuillère à café de sucre",
+        "1 pincée de sel",
+        "200 ml d'eau chaude",
+        "Sel et poivre",
+        "Herbes aromatiques au goût",
+        "1 cuillère à soupe de mayonnaise",
+        "2 cuillères à soupe de crème fraîche",
+        "Ail en poudre",
+        "Fromage râpé"
+      ]
+    },
+    "Cqbbf9yzDh4": {
+      "nome": "Gâteau au yaourt et citron",
+      "categoria": "bolos",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ],
+      "ingredientes": [
+        "3 œufs",
+        "120 g de sucre",
+        "1 sachet de sucre vanillé",
+        "1 yaourt nature",
+        "100 ml d'huile végétale",
+        "Zeste et jus de 1 citron",
+        "180 g de farine",
+        "10 g de levure chimique"
+      ]
+    },
+    "9wYKyZGn8Kc": {
+      "nome": "Crêpes sucrées moelleuses",
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ],
+      "ingredientes": [
+        "5 œufs",
+        "100 g de cassonade",
+        "2 g de sel",
+        "400 g de farine",
+        "750 g de lait",
+        "100 g de beurre fondu"
+      ]
+    },
+    "ALZaW9EFp8s": {
+      "nome": "Apéritifs de Noël sans gluten",
+      "categoria": "salgados",
+      "dietas": [
+        "sem_gluten"
+      ],
+      "alergenos": [
+        "ovo",
+        "peixe",
+        "soja"
+      ]
+    },
+    "RjnpUeOJzBQ": {
+      "nome": "Gâteau au yaourt coco en 3 ingrédients",
+      "categoria": "bolos",
+      "dietas": [
+        "vegetariana",
+        "sem_gluten"
+      ],
+      "alergenos": [
+        "leite",
+        "ovo"
+      ],
+      "ingredientes": [
+        "450 g de yaourt coco à la grecque",
+        "45 g de fécule de maïs",
+        "4 œufs"
+      ]
+    },
+    "rC-QhE938S4": {
+      "nome": "Patate douce et haricots rouges en 15 minutes",
+      "categoria": "refeicoes",
+      "dietas": [
+        "vegana",
+        "sem_gluten",
+        "sem_lactose"
+      ],
+      "alergenos": [],
+      "ingredientes": [
+        "1 patate douce",
+        "1 grosse boîte de haricots rouges",
+        "1/2 boîte de tomates concassées",
+        "1 oignon",
+        "1 cuillère à café de cumin",
+        "1 cuillère à café de curcuma",
+        "1 cuillère à café de gingembre",
+        "1 cuillère à café de coriandre en poudre",
+        "Coriandre fraîche",
+        "Sel et poivre",
+        "Huile pour la cuisson"
+      ]
+    },
+    "yy1RmjyCbNE": {
+      "nome": "Carottes aux épices, boulgour et crème de chèvre",
+      "categoria": "refeicoes",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite"
+      ],
+      "ingredientes": [
+        "4 carottes",
+        "4 gousses d'ail",
+        "2 cuillères à café de coriandre moulue",
+        "1 verre de boulgour",
+        "1 cuillère à soupe de coriandre séchée",
+        "1 cuillère à soupe de persil séché",
+        "2 cuillères à soupe d'huile d'olive",
+        "100 g de chèvre frais",
+        "125 ml de crème liquide",
+        "Ciboulette",
+        "Sel et poivre"
+      ]
+    },
+    "9K57MdaRGPU": {
+      "nome": "Apéritifs vegan sans gluten",
+      "categoria": "salgados",
+      "dietas": [
+        "vegana",
+        "sem_gluten"
+      ],
+      "alergenos": [
+        "gergelim"
+      ]
+    },
+    "IdqB4CPWT_Y": {
+      "nome": "3 recettes végétariennes rapides",
+      "categoria": "refeicoes",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ]
+    },
+    "tEcKoYXjXHM": {
+      "nome": "Apéro dînatoire sans gluten",
+      "categoria": "salgados",
+      "dietas": [
+        "sem_gluten"
+      ],
+      "alergenos": [
+        "ovo",
+        "peixe",
+        "soja"
+      ]
+    },
+    "oxUMsVTEmSg": {
+      "nome": "3 nouvelles recettes végétariennes",
+      "categoria": "refeicoes",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ]
+    }
+  }
+}
