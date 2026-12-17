@@ -1,0 +1,67 @@
+{
+  "_leia": "Buscas que o coletor (coletar.mjs) faz no YouTube toda semana, por idioma. 'epoca' só roda para as datas que estão na época (ocasioes.mjs). Em 'novidades', {mes} e {ano} viram o mês e o ano atuais.",
+  "pt": {
+    "regiao": "BR",
+    "epoca": {
+      "natal": ["receitas de natal fáceis", "sobremesa de natal", "ceia de natal receita", "rabanada receita", "panetone caseiro receita"],
+      "ano_novo": ["receitas para ceia de ano novo", "sobremesa de réveillon", "lentilha de ano novo receita"],
+      "carnaval": ["receitas para o carnaval", "lanche fácil para festa receita"],
+      "pascoa": ["receita de páscoa", "ovo de páscoa de colher receita", "bacalhau de páscoa receita", "colomba pascal caseira"],
+      "dia_maes": ["receita para o dia das mães", "bolo para o dia das mães", "almoço especial dia das mães"],
+      "dia_namorados": ["jantar romântico receita", "sobremesa dia dos namorados"],
+      "junina": ["receitas de festa junina", "canjica receita", "pamonha receita", "bolo de milho receita"],
+      "dia_pais": ["receita para o dia dos pais", "churrasco receita fácil"],
+      "dia_criancas": ["receitas para o dia das crianças", "doces de festa infantil receita"]
+    },
+    "mais-vistos": ["bolo fofinho receita", "pão caseiro receita", "frango receita fácil", "macarrão receita", "panqueca receita", "pudim receita", "brigadeiro receita"],
+    "novidades": ["receita fácil {mes} {ano}", "receita nova", "receita do dia"],
+    "leve": ["receita vegana fácil", "receita sem glúten", "receita low carb", "receita fit com proteína", "sobremesa sem açúcar receita", "receita sem lactose"]
+  },
+  "en": {
+    "regiao": "US",
+    "epoca": {
+      "natal": ["christmas recipes easy", "christmas cookies recipe", "christmas dinner recipe", "christmas dessert recipe"],
+      "ano_novo": ["new year's eve appetizers recipe", "new year's eve dinner recipe"],
+      "dia_namorados": ["valentine's day dessert recipe", "romantic dinner recipe"],
+      "pascoa": ["easter recipes", "easter dessert recipe", "hot cross buns recipe"],
+      "dia_maes": ["mother's day brunch recipe", "mother's day cake recipe"],
+      "dia_pais": ["father's day bbq recipe", "father's day dinner recipe"],
+      "independencia_eua": ["4th of july recipes", "fourth of july dessert recipe"],
+      "halloween": ["halloween treats recipe", "pumpkin recipe halloween"],
+      "thanksgiving": ["thanksgiving recipes", "thanksgiving side dishes recipe", "pumpkin pie recipe"]
+    },
+    "mais-vistos": ["easy cake recipe", "homemade bread recipe", "chicken dinner recipe", "pasta recipe", "pancakes recipe", "cookies recipe"],
+    "novidades": ["easy recipe {mes} {ano}", "new recipe", "quick dinner recipe"],
+    "leve": ["vegan recipe easy", "gluten free recipe", "keto recipe", "high protein recipe", "sugar free dessert recipe", "dairy free recipe"]
+  },
+  "es": {
+    "regiao": "ES",
+    "epoca": {
+      "natal": ["recetas de navidad fáciles", "postre de navidad receta", "cena de navidad receta", "turrón casero receta"],
+      "ano_novo": ["recetas para nochevieja", "cena de año nuevo receta"],
+      "reis": ["roscón de reyes receta", "rosca de reyes receta"],
+      "dia_namorados": ["postre san valentín receta", "cena romántica receta"],
+      "pascoa": ["torrijas receta", "recetas de semana santa", "mona de pascua receta"],
+      "dia_maes": ["receta día de la madre", "pastel para el día de la madre"],
+      "muertos": ["pan de muerto receta", "recetas día de muertos"]
+    },
+    "mais-vistos": ["bizcocho esponjoso receta", "pan casero receta", "pollo receta fácil", "pasta receta", "tortitas receta", "flan casero receta"],
+    "novidades": ["receta fácil {mes} {ano}", "receta nueva", "receta rápida"],
+    "leve": ["receta vegana fácil", "receta sin gluten", "receta keto", "receta alta en proteína", "postre sin azúcar receta", "receta sin lactosa"]
+  },
+  "fr": {
+    "regiao": "FR",
+    "epoca": {
+      "natal": ["recette de noël facile", "bûche de noël recette", "repas de noël recette", "apéritif de noël recette"],
+      "ano_novo": ["recette réveillon nouvel an", "apéritif nouvel an recette"],
+      "reis": ["galette des rois recette", "galette des rois frangipane"],
+      "chandeleur": ["recette crêpes chandeleur", "pâte à crêpes recette"],
+      "dia_namorados": ["dessert saint valentin recette", "dîner romantique recette"],
+      "pascoa": ["recette de pâques", "dessert de pâques recette", "gigot d'agneau pâques recette"],
+      "dia_maes": ["recette fête des mères", "gâteau fête des mères"]
+    },
+    "mais-vistos": ["gâteau moelleux recette", "pain maison recette", "poulet recette facile", "pâtes recette", "crêpes recette", "quiche recette"],
+    "novidades": ["recette facile {mes} {ano}", "nouvelle recette", "recette rapide"],
+    "leve": ["recette vegan facile", "recette sans gluten", "recette keto", "recette riche en protéines", "dessert sans sucre recette", "recette sans lactose"]
+  }
+}

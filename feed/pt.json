@@ -1,12 +1,14 @@
 {
   "versao": 1,
   "idioma": "pt",
-  "gerado_em": "2026-12-09T23:18:24.936Z",
+  "gerado_em": "2026-12-09T15:00:00.000Z",
   "prateleiras": [
     {
       "id": "natal",
       "titulo": "Para o Natal",
       "sub": "Clássicos da ceia, do pavê à rabanada",
+      "ocasiao": "natal",
+      "ate": "2026-12-26",
       "itens": [
         "KtG5yL13uBY",
         "1tyHy9bZJgw",
@@ -80,6 +82,8 @@
         "leite",
         "ovo"
       ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "3 colheres de sopa de amido de milho",
@@ -113,6 +117,8 @@
         "leite",
         "ovo"
       ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "250 ml de leite",
@@ -141,6 +147,8 @@
         "leite",
         "ovo"
       ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "pão francês amanhecido a gosto",
@@ -171,6 +179,8 @@
         "gluten",
         "leite"
       ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "biscoito maisena a gosto",
@@ -196,7 +206,9 @@
       "dietas": [],
       "alergenos": [
         "leite"
-      ]
+      ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09"
     },
     "hzAvkuFmmNc": {
       "id": "hzAvkuFmmNc",
@@ -216,6 +228,8 @@
         "leite",
         "ovo"
       ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "1 ovo",
@@ -248,6 +262,8 @@
         "sem_lactose"
       ],
       "alergenos": [],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "3 batatas médias cozidas",
@@ -281,6 +297,8 @@
       "alergenos": [
         "leite"
       ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "1/2 caixa de leite condensado (200 g)",
@@ -309,7 +327,9 @@
         "sem_gluten",
         "sem_lactose"
       ],
-      "alergenos": []
+      "alergenos": [],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09"
     },
     "2gC3WHOOMbQ": {
       "id": "2gC3WHOOMbQ",
@@ -329,6 +349,7 @@
         "leite",
         "ovo"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "2 ovos",
@@ -362,6 +383,7 @@
         "leite",
         "peixe"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "3 ovos",
@@ -393,6 +415,7 @@
         "leite",
         "ovo"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "450 ml de leite",
@@ -422,6 +445,7 @@
         "leite",
         "ovo"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "2 cenouras médias",
@@ -454,6 +478,7 @@
         "leite",
         "ovo"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "800 g de farinha de trigo",
@@ -484,6 +509,7 @@
         "ovo",
         "leite"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "3 ovos",
@@ -511,7 +537,8 @@
         "vegetariana",
         "sem_lactose"
       ],
-      "alergenos": []
+      "alergenos": [],
+      "entrou_em": "2026-12-09"
     },
     "xCBm7KrGG-M": {
       "id": "xCBm7KrGG-M",
@@ -527,7 +554,8 @@
       "alergenos": [
         "leite",
         "ovo"
-      ]
+      ],
+      "entrou_em": "2026-12-09"
     },
     "F9P-TPNLpFg": {
       "id": "F9P-TPNLpFg",
@@ -548,6 +576,7 @@
         "ovo",
         "castanhas"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "200 g de bolacha maria",
@@ -578,6 +607,7 @@
       "alergenos": [
         "leite"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "2 caixas de gelatina vermelha",
@@ -605,6 +635,7 @@
         "leite",
         "ovo"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "150 g de bolacha maria",
@@ -636,6 +667,7 @@
         "leite",
         "ovo"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "1 bolo pronto de chocolate (300 g)",
@@ -665,6 +697,7 @@
         "proteica"
       ],
       "alergenos": [],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "1 e 1/4 xícara de farinha de grão-de-bico",
@@ -697,6 +730,7 @@
         "sem_lactose"
       ],
       "alergenos": [],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "40 g de farinha sem glúten",
@@ -725,6 +759,7 @@
         "sem_lactose"
       ],
       "alergenos": [],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "500 g de palmito em rodelas",
@@ -764,6 +799,7 @@
       "alergenos": [
         "ovo"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "200 g de abóbora cozida",
@@ -794,6 +830,7 @@
         "ovo",
         "leite"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "1 chuchu",
@@ -825,6 +862,7 @@
       "alergenos": [
         "leite"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "200 g de frango cozido",
@@ -855,6 +893,7 @@
         "ovo",
         "gluten"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "4 ovos",
@@ -885,6 +924,7 @@
         "ovo",
         "leite"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "1 ovo",

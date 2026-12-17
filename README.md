@@ -1,19 +1,30 @@
 # choco-descobrir
 
 Feeds semanais de receitas em vídeo para a aba **Descobrir** do app
-Chocolateria (Choco App). Um arquivo por idioma:
+Chocolateria (Choco App). Por idioma (pt, en, es, fr):
 
-- [`feed/pt.json`](feed/pt.json) — português
-- [`feed/en.json`](feed/en.json) — English
-- [`feed/es.json`](feed/es.json) — español
-- [`feed/fr.json`](feed/fr.json) — français
+- `feed/<idioma>.json` — as prateleiras da semana;
+- `arquivo/<idioma>.json` — tudo o que já foi publicado, com a data
+  comemorativa de cada receita (o app usa no filtro "Datas especiais").
 
-Toda semana uma rotina do Claude segue o [`ROTINA.md`](ROTINA.md): busca
-vídeos de receitas no YouTube, lê os dados públicos de cada um com
-[`ler-video.mjs`](ler-video.mjs) (sem a API paga do YouTube), anota nome,
-categoria, dietas, alergênicos e ingredientes, e monta o feed com
-[`montar-feed.mjs`](montar-feed.mjs), que recusa qualquer arquivo fora do
-formato.
+## A semana
+
+| Quando (Brasília) | Onde | O quê |
+|---|---|---|
+| Domingo 22h | GitHub Actions ([`coletar.yml`](.github/workflows/coletar.yml)) | [`coletar.mjs`](coletar.mjs) faz as buscas de [`buscas.json`](buscas.json) no YouTube, lê cada vídeo com [`ler-video.mjs`](ler-video.mjs) (sem a API paga) e grava os candidatos na branch `coleta` |
+| Segunda 7h | Rotina do Claude | segue o [`ROTINA.md`](ROTINA.md): escolhe, anota e monta o feed com [`montar-feed.mjs`](montar-feed.mjs), que recusa qualquer arquivo fora do formato ou receita fora de época |
+| Logo depois | GitHub Actions ([`avisar.yml`](.github/workflows/avisar.yml)) | [`avisar.mjs`](avisar.mjs) manda a cada pessoa que ligou os avisos uma receita nova que combina com ela (Firebase Cloud Messaging) |
+
+As datas comemorativas de cada idioma e a janela em que cada uma aparece
+estão em [`ocasioes.mjs`](ocasioes.mjs) (o app tem uma cópia em
+`src/lib/ocasioes.ts`).
+
+## Chave do Firebase para os avisos
+
+O `avisar.yml` precisa do segredo `FIREBASE_SERVICE_ACCOUNT` neste
+repositório: o JSON de uma conta de serviço do projeto Firebase do app, com
+acesso ao Firestore e ao Cloud Messaging. Sem ele, o robô roda e não envia
+nada.
 
 Os vídeos tocam dentro do app pelo player oficial do YouTube, sempre com o
 nome do canal e o link para o vídeo original. Nenhum vídeo é baixado ou

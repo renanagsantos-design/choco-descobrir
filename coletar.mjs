@@ -1,0 +1,174 @@
+#!/usr/bin/env node
+/**
+ * Coleta da semana (roda no GitHub Actions, domingo à noite).
+ *
+ * A nuvem onde a rotina do Claude roda não acessa o youtube.com. Então a parte
+ * que precisa do YouTube roda aqui: faz as buscas de buscas.json (as de época
+ * só para as datas que estão na época, ver ocasioes.mjs), lê cada vídeo com
+ * ler-video.mjs e grava os candidatos de cada idioma. Na segunda de manhã a
+ * rotina só escolhe e anota, lendo esses arquivos — sem acessar o YouTube.
+ *
+ *   node coletar.mjs [--saida coleta] [--idiomas pt,en,es,fr] [--hoje 2026-12-17]
+ *
+ * As descrições saem sem e-mails nem links: o arquivo fica público no
+ * GitHub (branch `coleta`, refeita a cada semana).
+ */
+import fs from 'node:fs'
+import path from 'node:path'
+import { lerVideo, UA, COOKIE } from './ler-video.mjs'
+import { ocasioesAtivas, isoLocal } from './ocasioes.mjs'
+
+const HL = { pt: 'pt-BR', en: 'en-US', es: 'es-ES', fr: 'fr-FR' }
+const MESES = {
+  pt: ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'],
+  en: ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'],
+  es: ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'],
+  fr: ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'],
+}
+// Filtro do YouTube: só vídeos; e só vídeos deste mês (para "novidades").
+const SP_VIDEOS = 'EgIQAQ%253D%253D'
+const SP_VIDEOS_DO_MES = 'EgQIBBAB'
+const POR_BUSCA = 8
+// Quantos candidatos cada prateleira leva para a rotina escolher (5 a 10 entram).
+const COTA = { epoca: 36, 'mais-vistos': 22, novidades: 20, leve: 26 }
+const espera = (ms) => new Promise((r) => setTimeout(r, ms))
+
+/** O YouTube às vezes corta a conexão no meio: tenta de novo com espera crescente. */
+async function comNovaTentativa(fn, vezes = 4) {
+  let erro
+  for (let i = 0; i < vezes; i++) {
+    try { return await fn() } catch (e) { erro = e; await espera(2000 * (i + 1)) }
+  }
+  throw erro
+}
+
+function args() {
+  const a = process.argv.slice(2)
+  const val = (n) => { const i = a.indexOf(n); return i >= 0 ? a[i + 1] : undefined }
+  const hoje = val('--hoje')
+  return {
+    saida: val('--saida') ?? 'coleta',
+    idiomas: (val('--idiomas') ?? 'pt,en,es,fr').split(','),
+    hoje: hoje ? new Date(...hoje.split('-').map((n, i) => Number(n) - (i === 1 ? 1 : 0))) : new Date(),
+  }
+}
+
+function duracaoS(txt) {
+  if (!txt) return 0
+  return txt.split(':').map(Number).reduce((s, n) => s * 60 + n, 0)
+}
+
+function extrairInitialData(html) {
+  const i = html.indexOf('var ytInitialData = ')
+  if (i < 0) return null
+  const j = html.indexOf(';</script>', i)
+  try { return JSON.parse(html.slice(i + 20, j)) } catch { return null }
+}
+
+export async function buscar(q, idioma, regiao, sp = SP_VIDEOS) {
+  const hl = HL[idioma]
+  const url = `https://www.youtube.com/results?search_query=${encodeURIComponent(q)}&sp=${sp}&hl=${hl}&gl=${regiao}`
+  const res = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': `${hl},${idioma};q=0.9`, Cookie: COOKIE } })
+  if (!res.ok) throw new Error(`busca "${q}": HTTP ${res.status}`)
+  const dados = extrairInitialData(await res.text())
+  if (!dados) throw new Error(`busca "${q}": página sem resultados (bloqueio ou consentimento?)`)
+  const achados = []
+  const anda = (o) => {
+    if (!o || typeof o !== 'object') return
+    if (o.videoRenderer) { achados.push(o.videoRenderer); return }
+    for (const k in o) anda(o[k])
+  }
+  anda(dados)
+  return achados
+    .map((v) => ({ id: v.videoId, titulo: v.title?.runs?.[0]?.text ?? '', duracao_s: duracaoS(v.lengthText?.simpleText) }))
+    // Sem duração = ao vivo; menos de 90 s = Short; mais de 45 min = live gravada / compilado.
+    .filter((v) => v.id && v.duracao_s >= 90 && v.duracao_s <= 45 * 60)
+}
+
+/** Tira e-mails e links: o arquivo é público e a rotina só precisa do texto da receita. */
+export function limparDescricao(s) {
+  return String(s ?? '')
+    .replace(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g, '[e-mail]')
+    .replace(/https?:\/\/\S+/g, '[link]')
+    .replace(/\n{3,}/g, '\n\n')
+    .slice(0, 4000)
+}
+
+async function coletarIdioma(idioma, cfg, hoje, arquivo) {
+  const ativas = ocasioesAtivas(idioma, hoje)
+  const mes = MESES[idioma][hoje.getMonth()]
+  const grupos = []
+  for (const o of ativas) for (const q of cfg.epoca[o.id] ?? []) grupos.push({ prateleira: o.id, q })
+  for (const p of ['mais-vistos', 'novidades', 'leve']) {
+    for (const q of cfg[p] ?? []) grupos.push({ prateleira: p, q: q.replace('{mes}', mes).replace('{ano}', hoje.getFullYear()) })
+  }
+
+  const candidatos = new Map()
+  const falhas = []
+  for (const g of grupos) {
+    try {
+      const achados = await comNovaTentativa(() => buscar(g.q, idioma, cfg.regiao, g.prateleira === 'novidades' ? SP_VIDEOS_DO_MES : SP_VIDEOS))
+      for (const v of achados.slice(0, POR_BUSCA)) {
+        const c = candidatos.get(v.id) ?? { id: v.id, buscas: [] }
+        c.buscas.push({ prateleira: g.prateleira, q: g.q })
+        candidatos.set(v.id, c)
+      }
+    } catch (e) {
+      falhas.push(`${g.q}: ${e.cause?.code ?? e.message ?? e}`)
+    }
+    await espera(700)
+  }
+  if (!candidatos.size) throw new Error(`${idioma}: nenhuma busca trouxe vídeo (${falhas.slice(0, 2).join('; ')})`)
+
+  // Cota por prateleira (a de época conta junta), na ordem em que as buscas trouxeram.
+  const usados = {}
+  const escolhidos = [...candidatos.values()].filter((c) => {
+    const p = ativas.some((o) => o.id === c.buscas[0].prateleira) ? 'epoca' : c.buscas[0].prateleira
+    usados[p] = (usados[p] ?? 0) + 1
+    return usados[p] <= (COTA[p] ?? 20)
+  })
+
+  const videos = []
+  for (const c of escolhidos) {
+    let v = await lerVideo(c.id, idioma)
+    if (v.erro && /fetch failed|HTTP 5|HTTP 429/.test(v.erro)) { await espera(3000); v = await lerVideo(c.id, idioma) }
+    await espera(400)
+    if (v.erro || !v.ok || v.duracao_s < 60) continue
+    videos.push({
+      ...v,
+      descricao: limparDescricao(v.descricao),
+      buscas: c.buscas,
+      ...(arquivo?.videos?.[c.id] ? { ja_publicado_em: arquivo.videos[c.id].entrou_em } : {}),
+    })
+  }
+  return {
+    versao: 1,
+    idioma,
+    coletado_em: new Date().toISOString(),
+    hoje: isoLocal(hoje),
+    ocasioes_na_epoca: ativas.map((o) => ({ id: o.id, data: isoLocal(o.data), ate: isoLocal(o.fim) })),
+    falhas,
+    videos,
+  }
+}
+
+if (process.argv[1]?.endsWith('coletar.mjs')) {
+  const { saida, idiomas, hoje } = args()
+  const buscas = JSON.parse(fs.readFileSync(new URL('./buscas.json', import.meta.url), 'utf8'))
+  fs.mkdirSync(saida, { recursive: true })
+  let ok = 0
+  for (const idioma of idiomas) {
+    try {
+      const arqPath = new URL(`./arquivo/${idioma}.json`, import.meta.url)
+      const arquivo = fs.existsSync(arqPath) ? JSON.parse(fs.readFileSync(arqPath, 'utf8')) : null
+      const r = await coletarIdioma(idioma, buscas[idioma], hoje, arquivo)
+      fs.writeFileSync(path.join(saida, `candidatos-${idioma}.json`), JSON.stringify(r, null, 2) + '\n')
+      console.log(`✓ ${idioma}: ${r.videos.length} vídeos (época: ${r.ocasioes_na_epoca.map((o) => o.id).join(', ') || 'nenhuma'})` +
+        (r.falhas.length ? ` — ${r.falhas.length} buscas falharam` : ''))
+      ok++
+    } catch (e) {
+      console.error(`✗ ${idioma}: ${e.message ?? e}`)
+    }
+  }
+  if (!ok) process.exit(1)
+}

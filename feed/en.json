@@ -1,12 +1,14 @@
 {
   "versao": 1,
   "idioma": "en",
-  "gerado_em": "2026-12-09T23:18:25.216Z",
+  "gerado_em": "2026-12-09T15:00:00.000Z",
   "prateleiras": [
     {
       "id": "natal",
       "titulo": "For Christmas",
       "sub": "Cookies and roasts for the holiday table",
+      "ocasiao": "natal",
+      "ate": "2026-12-26",
       "itens": [
         "ATqMm4lHKgg",
         "t1VFpk2sg0g",
@@ -76,7 +78,9 @@
         "gluten",
         "leite",
         "ovo"
-      ]
+      ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09"
     },
     "t1VFpk2sg0g": {
       "id": "t1VFpk2sg0g",
@@ -93,7 +97,9 @@
         "gluten",
         "leite",
         "ovo"
-      ]
+      ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09"
     },
     "MkusgGxbKYA": {
       "id": "MkusgGxbKYA",
@@ -112,6 +118,8 @@
       "alergenos": [
         "leite"
       ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "1.5 kg whole chicken",
@@ -149,6 +157,8 @@
         "leite",
         "ovo"
       ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "1.25 cup all-purpose flour",
@@ -178,6 +188,8 @@
         "gluten",
         "leite"
       ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "1350 g beef tenderloin, trimmed and tied",
@@ -217,6 +229,8 @@
       "alergenos": [
         "gluten"
       ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "1/2 cup all-purpose flour",
@@ -249,7 +263,9 @@
         "gluten",
         "leite",
         "ovo"
-      ]
+      ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09"
     },
     "DBOOZqd92vY": {
       "id": "DBOOZqd92vY",
@@ -266,7 +282,9 @@
       ],
       "alergenos": [
         "leite"
-      ]
+      ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09"
     },
     "0W9lXaHcXL4": {
       "id": "0W9lXaHcXL4",
@@ -285,7 +303,8 @@
         "gluten",
         "leite",
         "ovo"
-      ]
+      ],
+      "entrou_em": "2026-12-09"
     },
     "9zCVCL4V8JQ": {
       "id": "9zCVCL4V8JQ",
@@ -304,7 +323,8 @@
         "gluten",
         "leite",
         "ovo"
-      ]
+      ],
+      "entrou_em": "2026-12-09"
     },
     "njwZmnozyaA": {
       "id": "njwZmnozyaA",
@@ -322,7 +342,8 @@
       "alergenos": [
         "gluten",
         "leite"
-      ]
+      ],
+      "entrou_em": "2026-12-09"
     },
     "lxVavBs0ZpY": {
       "id": "lxVavBs0ZpY",
@@ -341,7 +362,8 @@
         "gluten",
         "leite",
         "ovo"
-      ]
+      ],
+      "entrou_em": "2026-12-09"
     },
     "NLbx0d6sTZk": {
       "id": "NLbx0d6sTZk",
@@ -360,7 +382,8 @@
         "gluten",
         "leite",
         "ovo"
-      ]
+      ],
+      "entrou_em": "2026-12-09"
     },
     "toT9veLu2EE": {
       "id": "toT9veLu2EE",
@@ -379,7 +402,8 @@
       "alergenos": [
         "leite",
         "ovo"
-      ]
+      ],
+      "entrou_em": "2026-12-09"
     },
     "9aSToKUFGbM": {
       "id": "9aSToKUFGbM",
@@ -399,6 +423,7 @@
         "leite",
         "ovo"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "3/4 cup granulated sugar",
@@ -434,6 +459,7 @@
       "alergenos": [
         "gluten"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "2 tbsp paprika",
@@ -470,7 +496,8 @@
       "alergenos": [
         "gluten",
         "leite"
-      ]
+      ],
+      "entrou_em": "2026-12-09"
     },
     "LelnSwDFKO8": {
       "id": "LelnSwDFKO8",
@@ -492,6 +519,7 @@
         "peixe",
         "leite"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "3 eggs",
@@ -522,7 +550,8 @@
         "gluten",
         "leite",
         "ovo"
-      ]
+      ],
+      "entrou_em": "2026-12-09"
     },
     "Kk85ZfwAYSM": {
       "id": "Kk85ZfwAYSM",
@@ -541,7 +570,8 @@
         "gluten",
         "leite",
         "ovo"
-      ]
+      ],
+      "entrou_em": "2026-12-09"
     },
     "4XIPKzwYqw4": {
       "id": "4XIPKzwYqw4",
@@ -560,7 +590,8 @@
       "alergenos": [
         "soja",
         "gluten"
-      ]
+      ],
+      "entrou_em": "2026-12-09"
     },
     "UXpf38fAXcI": {
       "id": "UXpf38fAXcI",
@@ -582,6 +613,7 @@
         "soja",
         "castanhas"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "2 cups cauliflower florets",
@@ -622,6 +654,7 @@
         "ovo",
         "leite"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "2 zucchinis, finely shredded",
@@ -653,7 +686,8 @@
       "alergenos": [
         "gluten",
         "soja"
-      ]
+      ],
+      "entrou_em": "2026-12-09"
     },
     "j_mvgm2DCuU": {
       "id": "j_mvgm2DCuU",
@@ -672,7 +706,8 @@
       "alergenos": [
         "gluten",
         "soja"
-      ]
+      ],
+      "entrou_em": "2026-12-09"
     },
     "NgKXMIIw8_0": {
       "id": "NgKXMIIw8_0",
@@ -690,7 +725,8 @@
       ],
       "alergenos": [
         "soja"
-      ]
+      ],
+      "entrou_em": "2026-12-09"
     }
   }
 }

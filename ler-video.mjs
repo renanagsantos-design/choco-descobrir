@@ -10,7 +10,9 @@
  * Usado pela rotina semanal do Descobrir (ver ROTINA.md).
  */
 
-const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36'
+export const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36'
+// Pula a tela de consentimento de cookies que o YouTube mostra a servidores na Europa.
+export const COOKIE = 'SOCS=CAI; CONSENT=YES+1'
 
 export function idDoVideo(s) {
   const t = String(s).trim()
@@ -48,7 +50,7 @@ export async function lerVideo(entrada, idioma = 'pt') {
   const hl = HL[idioma] ?? 'pt-BR'
   try {
     const res = await fetch(`https://www.youtube.com/watch?v=${id}&hl=${hl}`, {
-      headers: { 'User-Agent': UA, 'Accept-Language': `${hl},${idioma};q=0.9` },
+      headers: { 'User-Agent': UA, 'Accept-Language': `${hl},${idioma};q=0.9`, Cookie: COOKIE },
     })
     if (!res.ok) return { id, erro: `HTTP ${res.status}` }
     const p = extrairJson(await res.text(), 'ytInitialPlayerResponse')

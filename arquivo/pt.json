@@ -1,0 +1,877 @@
+{
+  "versao": 1,
+  "idioma": "pt",
+  "atualizado_em": "2026-12-09T15:00:00.000Z",
+  "videos": {
+    "KtG5yL13uBY": {
+      "id": "KtG5yL13uBY",
+      "nome": "Pavê de Natal",
+      "titulo": "PAVÊ - FÁCIL RÁPIDO E DELICIOSO - ESPECIAL DE NATAL - RECEITAS DA CRIS",
+      "canal": "Receitas Da Cris",
+      "url": "https://www.youtube.com/watch?v=KtG5yL13uBY",
+      "visualizacoes": 6687610,
+      "publicado_em": "2019-12-12T08:00:07-08:00",
+      "duracao_min": 11,
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09",
+      "receita": {
+        "ingredientes": [
+          "3 colheres de sopa de amido de milho",
+          "1 caixinha de leite condensado (395 g)",
+          "2 a 3 gemas",
+          "500 ml de leite",
+          "1 colher de chá de essência de baunilha",
+          "1 caixinha de creme de leite (200 g)",
+          "1 xícara de leite (240 ml)",
+          "1 pacote de biscoito champagne (180 g)",
+          "200 g de chocolate em barra",
+          "1 caixinha de creme de leite (200 g)"
+        ]
+      }
+    },
+    "1tyHy9bZJgw": {
+      "id": "1tyHy9bZJgw",
+      "nome": "Rabanada super fácil",
+      "titulo": "RABANADA ( SUPER FÁCIL ) MELHOR RECEITA DE NATAL",
+      "canal": "Mãe de GÊMEOS - Glenya Taynara",
+      "url": "https://www.youtube.com/watch?v=1tyHy9bZJgw",
+      "visualizacoes": 2331714,
+      "publicado_em": "2017-09-12T14:25:38-07:00",
+      "duracao_min": 2,
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09",
+      "receita": {
+        "ingredientes": [
+          "250 ml de leite",
+          "1/2 caixa de leite condensado",
+          "3 ovos",
+          "açúcar e canela a gosto",
+          "1 baguete ou pão francês"
+        ]
+      }
+    },
+    "N7b7fiCjRag": {
+      "id": "N7b7fiCjRag",
+      "nome": "Rabanada de Natal",
+      "titulo": "COMO FAZER A MELHOR RABANADA DE NATAL - Receitas de Natal",
+      "canal": "Receitas de Pai",
+      "url": "https://www.youtube.com/watch?v=N7b7fiCjRag",
+      "visualizacoes": 565839,
+      "publicado_em": "2022-11-23T09:00:28-08:00",
+      "duracao_min": 9,
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09",
+      "receita": {
+        "ingredientes": [
+          "pão francês amanhecido a gosto",
+          "1 caixinha de leite condensado",
+          "300 ml de leite",
+          "3 ovos",
+          "1 colher de sopa de essência de baunilha",
+          "manteiga a gosto",
+          "leite em pó a gosto",
+          "açúcar e canela a gosto"
+        ]
+      }
+    },
+    "3temRaDz_2k": {
+      "id": "3temRaDz_2k",
+      "nome": "Pavê de pêssego",
+      "titulo": "PAVÊ DE PÊSSEGO DE NATAL!!! RECEITA CLÁSSICA DE NATAL!!",
+      "canal": "Receitas de Pai",
+      "url": "https://www.youtube.com/watch?v=3temRaDz_2k",
+      "visualizacoes": 399022,
+      "publicado_em": "2023-12-20T07:32:58-08:00",
+      "duracao_min": 8,
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite"
+      ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09",
+      "receita": {
+        "ingredientes": [
+          "biscoito maisena a gosto",
+          "500 ml de leite",
+          "1 lata de pêssego",
+          "200 g de chocolate branco",
+          "1 caixinha de creme de leite",
+          "1 caixinha de leite condensado",
+          "2 colheres de sopa de amido de milho"
+        ]
+      }
+    },
+    "STHid-QG6Pw": {
+      "id": "STHid-QG6Pw",
+      "nome": "Salpicão de frango",
+      "titulo": "Salpicão de Frango Simples e Rápido para o Natal | Receita Fácil e Deliciosa",
+      "canal": "ZAP",
+      "url": "https://www.youtube.com/watch?v=STHid-QG6Pw",
+      "visualizacoes": 385890,
+      "publicado_em": "2026-11-19T13:00:26-08:00",
+      "duracao_min": 10,
+      "categoria": "refeicoes",
+      "dietas": [],
+      "alergenos": [
+        "leite"
+      ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09"
+    },
+    "hzAvkuFmmNc": {
+      "id": "hzAvkuFmmNc",
+      "nome": "Chocotone caseiro",
+      "titulo": "CHOCOTONE PANETONE CASEIRO- RECEITA PRÁTICA E MASSA SUPER FOFINHA",
+      "canal": "GORDICES DA TEKA",
+      "url": "https://www.youtube.com/watch?v=hzAvkuFmmNc",
+      "visualizacoes": 235307,
+      "publicado_em": "2024-12-09T13:00:34-08:00",
+      "duracao_min": 10,
+      "categoria": "paes",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09",
+      "receita": {
+        "ingredientes": [
+          "1 ovo",
+          "1 xícara de leite ou água (240 ml)",
+          "1/2 xícara de açúcar",
+          "3 colheres de sopa de manteiga (75 g)",
+          "1 colher de sopa de essência de baunilha",
+          "1 colher de chá de essência de panetone",
+          "1 colher de chá de essência de rum",
+          "1 colher de sopa de fermento biológico seco (10 g)",
+          "3 e 1/2 xícaras de farinha de trigo (490 g)",
+          "1 xícara de gotas de chocolate (90 g)"
+        ]
+      }
+    },
+    "eqcfzaRydSs": {
+      "id": "eqcfzaRydSs",
+      "nome": "Salpicão vegano",
+      "titulo": "Salpicão para o natal: fácil, delicioso e mais saudável",
+      "canal": "Refúgio Veg Cozinha intuitiva",
+      "url": "https://www.youtube.com/watch?v=eqcfzaRydSs",
+      "visualizacoes": 176,
+      "publicado_em": "2024-12-13T14:00:19-08:00",
+      "duracao_min": 9,
+      "categoria": "refeicoes",
+      "dietas": [
+        "vegana",
+        "vegetariana",
+        "sem_gluten",
+        "sem_lactose"
+      ],
+      "alergenos": [],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09",
+      "receita": {
+        "ingredientes": [
+          "3 batatas médias cozidas",
+          "1/2 brócolis cozido no vapor",
+          "1 cenoura crua ralada",
+          "5 rodelas de palmito em tiras",
+          "azeitonas verdes a gosto",
+          "50 g de uva-passa preta",
+          "3/4 de xícara de semente de girassol",
+          "1 xícara de água gelada",
+          "suco de 1 limão pequeno",
+          "50 ml de azeite",
+          "3/4 de batata cozida e gelada",
+          "sal a gosto"
+        ]
+      }
+    },
+    "pUTsHSgiekE": {
+      "id": "pUTsHSgiekE",
+      "nome": "Sobremesa gelada de morango",
+      "titulo": "✅ Sobremesa de Natal Mais Pedida do Ano — Fácil, Cremosa e Irresistível! | pronta em 5 minutos",
+      "canal": "Adenilza Araújo",
+      "url": "https://www.youtube.com/watch?v=pUTsHSgiekE",
+      "visualizacoes": 1430,
+      "publicado_em": "2025-12-12T06:00:23-08:00",
+      "duracao_min": 5,
+      "categoria": "doces",
+      "dietas": [
+        "sem_gluten"
+      ],
+      "alergenos": [
+        "leite"
+      ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09",
+      "receita": {
+        "ingredientes": [
+          "1/2 caixa de leite condensado (200 g)",
+          "300 ml de leite integral",
+          "3 colheres de sopa de amido de milho",
+          "1 caixa de creme de leite (200 g)",
+          "200 g de leite em pó",
+          "2 gelatinas de morango (40 g)",
+          "200 ml de água fervente",
+          "200 ml de água fria",
+          "200 g de morango"
+        ]
+      }
+    },
+    "1E7Pj_t2iDM": {
+      "id": "1E7Pj_t2iDM",
+      "nome": "Panetone sem glúten e sem lactose",
+      "titulo": "PANETONE CASEIRO SEM GLÚTEN E SEM LACTOSE",
+      "canal": "Amor Pela Comida",
+      "url": "https://www.youtube.com/watch?v=1E7Pj_t2iDM",
+      "visualizacoes": 93586,
+      "publicado_em": "2017-10-01T16:27:08-07:00",
+      "duracao_min": 8,
+      "categoria": "paes",
+      "dietas": [
+        "sem_gluten",
+        "sem_lactose"
+      ],
+      "alergenos": [],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09"
+    },
+    "2gC3WHOOMbQ": {
+      "id": "2gC3WHOOMbQ",
+      "nome": "Pão caseiro fofinho",
+      "titulo": "A MELHOR RECEITA DE PÃO CASEIRO - FOFINHO E MUITO FÁCIL DE FAZER",
+      "canal": "GORDICES DA TEKA",
+      "url": "https://www.youtube.com/watch?v=2gC3WHOOMbQ",
+      "visualizacoes": 4620811,
+      "publicado_em": "2023-02-13T14:15:00-08:00",
+      "duracao_min": 8,
+      "categoria": "paes",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ],
+      "entrou_em": "2026-12-09",
+      "receita": {
+        "ingredientes": [
+          "2 ovos",
+          "4 colheres de sopa de açúcar",
+          "1 colher de sopa rasa de sal",
+          "1 xícara de água (240 ml)",
+          "1 xícara de leite (240 ml)",
+          "1 xícara de óleo (240 ml)",
+          "1 kg de farinha de trigo",
+          "1 colher de sopa de fermento biológico seco (10 g)"
+        ],
+        "rendimento": "1 forma de 22 cm"
+      }
+    },
+    "jz4itahL_zc": {
+      "id": "jz4itahL_zc",
+      "nome": "Omelete de repolho no forno",
+      "titulo": "JANTAR QUE EMAGRECE E BAIXA A GLICEMIA, RÁPIDO, FÁCIL, BARATO E DELICIOSO | LOW CARB",
+      "canal": "Receitas Low Carb para Diabéticos",
+      "url": "https://www.youtube.com/watch?v=jz4itahL_zc",
+      "visualizacoes": 3477388,
+      "publicado_em": "2023-11-28T11:00:30-08:00",
+      "duracao_min": 3,
+      "categoria": "refeicoes",
+      "dietas": [
+        "low_carb",
+        "sem_gluten"
+      ],
+      "alergenos": [
+        "ovo",
+        "leite",
+        "peixe"
+      ],
+      "entrou_em": "2026-12-09",
+      "receita": {
+        "ingredientes": [
+          "3 ovos",
+          "3 colheres de sopa de creme de leite",
+          "200 g de repolho",
+          "molho de tomate a gosto",
+          "atum a gosto",
+          "mussarela a gosto",
+          "tomate a gosto",
+          "temperos a gosto"
+        ]
+      }
+    },
+    "cxawU3hwVfE": {
+      "id": "cxawU3hwVfE",
+      "nome": "Pudim de leite condensado",
+      "titulo": "SEM FURINHO E SUPER CREMOSO! PUDIM DE LEITE CONDENSADO I Receitas de Pai",
+      "canal": "Receitas de Pai",
+      "url": "https://www.youtube.com/watch?v=cxawU3hwVfE",
+      "visualizacoes": 2530057,
+      "publicado_em": "2022-09-07T13:28:44-07:00",
+      "duracao_min": 11,
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana",
+        "sem_gluten"
+      ],
+      "alergenos": [
+        "leite",
+        "ovo"
+      ],
+      "entrou_em": "2026-12-09",
+      "receita": {
+        "ingredientes": [
+          "450 ml de leite",
+          "1 caixinha de leite condensado",
+          "2 ovos",
+          "4 gemas",
+          "1 xícara de açúcar",
+          "1/2 xícara de água"
+        ]
+      }
+    },
+    "0DId7cgBPkk": {
+      "id": "0DId7cgBPkk",
+      "nome": "Bolo de cenoura com chocolate",
+      "titulo": "VOCÊ NUNCA MAIS VAI ERRAR BOLO DE CENOURA!! SUPER FOFINHO - COBERTURA DE CHOCOLATE - SIMPLES E FÁCIL",
+      "canal": "Receitas de Pai",
+      "url": "https://www.youtube.com/watch?v=0DId7cgBPkk",
+      "visualizacoes": 1443289,
+      "publicado_em": "2025-09-24T10:00:00-07:00",
+      "duracao_min": 12,
+      "categoria": "bolos",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ],
+      "entrou_em": "2026-12-09",
+      "receita": {
+        "ingredientes": [
+          "2 cenouras médias",
+          "1 xícara de óleo",
+          "2 xícaras de açúcar",
+          "2 xícaras de farinha de trigo",
+          "4 ovos",
+          "1 colher de sopa de fermento em pó",
+          "200 g de chocolate ao leite",
+          "200 g de creme de leite",
+          "30 ml de água"
+        ]
+      }
+    },
+    "xQU3lWKLBjA": {
+      "id": "xQU3lWKLBjA",
+      "nome": "Pãozinho caseiro de padaria",
+      "titulo": "PÃO CASEIRINHO FÁCIL E MUITO FOFINHO I PÃOZINHO DE PADARIA I DELICIOSO I Receitas de Pai",
+      "canal": "Receitas de Pai",
+      "url": "https://www.youtube.com/watch?v=xQU3lWKLBjA",
+      "visualizacoes": 734932,
+      "publicado_em": "2024-05-18T10:56:29-07:00",
+      "duracao_min": 11,
+      "categoria": "paes",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ],
+      "entrou_em": "2026-12-09",
+      "receita": {
+        "ingredientes": [
+          "800 g de farinha de trigo",
+          "300 ml de leite",
+          "1 ovo",
+          "100 ml de óleo",
+          "3 colheres de sopa de açúcar",
+          "1 pacote de fermento biológico seco",
+          "1/2 colher de sopa rasa de sal"
+        ]
+      }
+    },
+    "ry0x6ofzpyk": {
+      "id": "ry0x6ofzpyk",
+      "nome": "Torta de frango fit",
+      "titulo": "TORTA DE FRANGO FIT COM MENOS DE 200 CALORIAS e mais de 15g de proteína (receita fácil)",
+      "canal": "Betto Auge",
+      "url": "https://www.youtube.com/watch?v=ry0x6ofzpyk",
+      "visualizacoes": 429191,
+      "publicado_em": "2024-09-12T14:00:29-07:00",
+      "duracao_min": 10,
+      "categoria": "salgados",
+      "dietas": [
+        "proteica",
+        "sem_gluten"
+      ],
+      "alergenos": [
+        "ovo",
+        "leite"
+      ],
+      "entrou_em": "2026-12-09",
+      "receita": {
+        "ingredientes": [
+          "3 ovos",
+          "200 g de frango desfiado",
+          "100 g de creme de ricota ou cottage",
+          "100 g de tapioca",
+          "80 g de milho verde",
+          "1/2 xícara de cebolinha picada",
+          "sal e pimenta a gosto"
+        ]
+      }
+    },
+    "J0stHZUEmO4": {
+      "id": "J0stHZUEmO4",
+      "nome": "Almoço vegano do dia a dia",
+      "titulo": "ALMOÇO VEGANO FÁCIL PRO DIA A DIA",
+      "canal": "Larica TV",
+      "url": "https://www.youtube.com/watch?v=J0stHZUEmO4",
+      "visualizacoes": 418759,
+      "publicado_em": "2019-03-14T13:58:14-07:00",
+      "duracao_min": 7,
+      "categoria": "refeicoes",
+      "dietas": [
+        "vegana",
+        "vegetariana",
+        "sem_lactose"
+      ],
+      "alergenos": [],
+      "entrou_em": "2026-12-09"
+    },
+    "xCBm7KrGG-M": {
+      "id": "xCBm7KrGG-M",
+      "nome": "Ceia de Natal econômica para dois",
+      "titulo": "CEIA DE NATAL COMPLETA - CARDÁPIO RÁPIDO FÁCIL E ECONÔMICO PARA DUAS PESSOAS 2026",
+      "canal": "Dicas e Delícias da Mary",
+      "url": "https://www.youtube.com/watch?v=xCBm7KrGG-M",
+      "visualizacoes": 106600,
+      "publicado_em": "2026-10-11T16:05:23-07:00",
+      "duracao_min": 28,
+      "categoria": "refeicoes",
+      "dietas": [],
+      "alergenos": [
+        "leite",
+        "ovo"
+      ],
+      "entrou_em": "2026-12-09"
+    },
+    "F9P-TPNLpFg": {
+      "id": "F9P-TPNLpFg",
+      "nome": "Tarte de pudim com bolacha",
+      "titulo": "Sobremesa Incrível e Rápida em 5 Minutos [ Receita Fácil ]",
+      "canal": "Nelson Sousa",
+      "url": "https://www.youtube.com/watch?v=F9P-TPNLpFg",
+      "visualizacoes": 11821,
+      "publicado_em": "2026-06-09T11:00:39-07:00",
+      "duracao_min": 8,
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo",
+        "castanhas"
+      ],
+      "entrou_em": "2026-12-09",
+      "receita": {
+        "ingredientes": [
+          "200 g de bolacha maria",
+          "50 g de amêndoa moída",
+          "50 g de manteiga",
+          "2 pacotes de pudim flan",
+          "2 ovos",
+          "500 ml de leite",
+          "8 colheres de sopa de açúcar",
+          "2 colheres de sopa de amido de milho",
+          "200 ml de creme de leite fresco"
+        ]
+      }
+    },
+    "97khuMH00RU": {
+      "id": "97khuMH00RU",
+      "nome": "Gelatina cremosa de 2 ingredientes",
+      "titulo": "A SOBREMESA MAIS FÁCIL DO MUNDO 😮 !!! BATI ESTES 2 INGREDIENTES e ficou surreal 😱😮- Helena Receitas",
+      "canal": "Helena Receitas",
+      "url": "https://www.youtube.com/watch?v=97khuMH00RU",
+      "visualizacoes": 2162,
+      "publicado_em": "2026-03-20T14:32:00-07:00",
+      "duracao_min": 5,
+      "categoria": "doces",
+      "dietas": [
+        "sem_gluten"
+      ],
+      "alergenos": [
+        "leite"
+      ],
+      "entrou_em": "2026-12-09",
+      "receita": {
+        "ingredientes": [
+          "2 caixas de gelatina vermelha",
+          "2 caixas de gelatina amarela",
+          "400 ml de água quente",
+          "600 ml de leite"
+        ]
+      }
+    },
+    "VgTqGlKTpi0": {
+      "id": "VgTqGlKTpi0",
+      "nome": "Cheesecake de iogurte rápido",
+      "titulo": "Incrível Sobremesa Simples e Rápida em 5 minutos [ Receita Fácil ]",
+      "canal": "Nelson Sousa",
+      "url": "https://www.youtube.com/watch?v=VgTqGlKTpi0",
+      "visualizacoes": 8818,
+      "publicado_em": "2026-02-21T10:30:52-08:00",
+      "duracao_min": 8,
+      "categoria": "bolos",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ],
+      "entrou_em": "2026-12-09",
+      "receita": {
+        "ingredientes": [
+          "150 g de bolacha maria",
+          "50 g de manteiga",
+          "250 g de iogurte grego",
+          "160 g de açúcar",
+          "400 ml de creme de leite fresco",
+          "4 ovos",
+          "2 colheres de sopa de amido de milho",
+          "1 colher de sopa de extrato de baunilha"
+        ]
+      }
+    },
+    "Y9ODEi6elic": {
+      "id": "Y9ODEi6elic",
+      "nome": "Pavê de chocolate e limão",
+      "titulo": "A Sobremesa mais fácil que você vai fazer",
+      "canal": "Na cozinha com o Barba",
+      "url": "https://www.youtube.com/watch?v=Y9ODEi6elic",
+      "visualizacoes": 6347,
+      "publicado_em": "2025-12-25T08:00:58-08:00",
+      "duracao_min": 9,
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ],
+      "entrou_em": "2026-12-09",
+      "receita": {
+        "ingredientes": [
+          "1 bolo pronto de chocolate (300 g)",
+          "1 caixa de leite condensado",
+          "1 caixinha de creme de leite",
+          "100 ml de suco de limão",
+          "6 potes de sobremesa láctea de chocolate",
+          "200 g de chocolate meio amargo"
+        ]
+      }
+    },
+    "amATPII00R8": {
+      "id": "amATPII00R8",
+      "nome": "Torta de grão-de-bico",
+      "titulo": "AGORA FAÇO SEMPRE ESTE ALMOÇO SAUDÁVEL FÁCIL E RICO EM PROTEÍNA! VEGANO, PRÁTICO PARA O DIA A DIA!",
+      "canal": "pensandoaocontrario",
+      "url": "https://www.youtube.com/watch?v=amATPII00R8",
+      "visualizacoes": 18802,
+      "publicado_em": "2024-10-29T15:15:17-07:00",
+      "duracao_min": 9,
+      "categoria": "refeicoes",
+      "dietas": [
+        "vegana",
+        "vegetariana",
+        "sem_gluten",
+        "sem_lactose",
+        "proteica"
+      ],
+      "alergenos": [],
+      "entrou_em": "2026-12-09",
+      "receita": {
+        "ingredientes": [
+          "1 e 1/4 xícara de farinha de grão-de-bico",
+          "1/2 colher de chá de bicarbonato de sódio",
+          "1/2 colher de chá de sal",
+          "1 cenoura média ralada",
+          "2 tomates pequenos em cubos",
+          "1/2 xícara de ervas frescas",
+          "1 dente de alho pequeno",
+          "1 e 1/2 xícara de água",
+          "1/2 colher de sopa de azeite",
+          "1 colher de sopa de suco de limão"
+        ]
+      }
+    },
+    "CyPCDJLahlQ": {
+      "id": "CyPCDJLahlQ",
+      "nome": "Pão de frigideira sem ovo, leite e glúten",
+      "titulo": "Pão de frigideira, pronto em poucos minutos! [Sem Ovo, Sem Leite e Sem Glúten]",
+      "canal": "Camila Mag",
+      "url": "https://www.youtube.com/watch?v=CyPCDJLahlQ",
+      "visualizacoes": 1248,
+      "publicado_em": "2022-12-06T09:00:06-08:00",
+      "duracao_min": 4,
+      "categoria": "paes",
+      "dietas": [
+        "vegana",
+        "vegetariana",
+        "sem_gluten",
+        "sem_lactose"
+      ],
+      "alergenos": [],
+      "entrou_em": "2026-12-09",
+      "receita": {
+        "ingredientes": [
+          "40 g de farinha sem glúten",
+          "10 g de farinha de grão-de-bico",
+          "1 colher de chá de azeite",
+          "1 colher de chá de farinha de linhaça",
+          "1 colher de chá de fermento químico",
+          "1/2 xícara de água ou leite vegetal",
+          "1 pitada de sal"
+        ]
+      }
+    },
+    "30eYYuVE5C8": {
+      "id": "30eYYuVE5C8",
+      "nome": "Moqueca vegana com arroz de coco",
+      "titulo": "Receita de Moqueca Vegana com Arroz de Coco | Solito #2",
+      "canal": "Solito Alimentos",
+      "url": "https://www.youtube.com/watch?v=30eYYuVE5C8",
+      "visualizacoes": 98052,
+      "publicado_em": "2020-06-05T05:00:02-07:00",
+      "duracao_min": 2,
+      "categoria": "refeicoes",
+      "dietas": [
+        "vegana",
+        "vegetariana",
+        "sem_lactose"
+      ],
+      "alergenos": [],
+      "entrou_em": "2026-12-09",
+      "receita": {
+        "ingredientes": [
+          "500 g de palmito em rodelas",
+          "1 pimentão verde",
+          "1 pimentão vermelho",
+          "1 pimentão amarelo",
+          "2 cebolas",
+          "50 ml de azeite de dendê",
+          "50 ml de azeite",
+          "100 g de cheiro-verde",
+          "1 l de leite de coco",
+          "2 bananas-da-terra",
+          "sal a gosto",
+          "1 xícara de arroz",
+          "2 dentes de alho",
+          "20 ml de azeite",
+          "2 e 1/2 xícaras de água",
+          "200 g de coco fresco ralado"
+        ]
+      }
+    },
+    "BBh3hVcFdD4": {
+      "id": "BBh3hVcFdD4",
+      "nome": "Jantar de abóbora e frango no micro-ondas",
+      "titulo": "JANTAR de 5 MIN e 4 INGREDIENTES! Saudável, Poucas Calorias, Low Carb, Fácil e Barato - Delicioso!",
+      "canal": "Nutricionista Patricia Leite",
+      "url": "https://www.youtube.com/watch?v=BBh3hVcFdD4",
+      "visualizacoes": 40829,
+      "publicado_em": "2025-04-15T11:05:00-07:00",
+      "duracao_min": 5,
+      "categoria": "refeicoes",
+      "dietas": [
+        "low_carb",
+        "proteica",
+        "sem_gluten"
+      ],
+      "alergenos": [
+        "ovo"
+      ],
+      "entrou_em": "2026-12-09",
+      "receita": {
+        "ingredientes": [
+          "200 g de abóbora cozida",
+          "100 g de frango cozido e desfiado",
+          "1 ovo",
+          "páprica, alho em pó e sal a gosto"
+        ],
+        "rendimento": "1 porção"
+      }
+    },
+    "Uzrrv_fAoqw": {
+      "id": "Uzrrv_fAoqw",
+      "nome": "Torta de chuchu sem farinha",
+      "titulo": "JANTAR QUE EMAGRECE, Fácil, Barato, SEM FARINHA, POUCAS CALORIAS e LOW CARB - Delicioso e Rápido!",
+      "canal": "Nutricionista Patricia Leite",
+      "url": "https://www.youtube.com/watch?v=Uzrrv_fAoqw",
+      "visualizacoes": 37440,
+      "publicado_em": "2024-08-19T11:00:25-07:00",
+      "duracao_min": 7,
+      "categoria": "refeicoes",
+      "dietas": [
+        "low_carb",
+        "vegetariana",
+        "sem_gluten",
+        "proteica"
+      ],
+      "alergenos": [
+        "ovo",
+        "leite"
+      ],
+      "entrou_em": "2026-12-09",
+      "receita": {
+        "ingredientes": [
+          "1 chuchu",
+          "1 cenoura",
+          "1 colher de café de sal",
+          "3 ovos",
+          "1/3 de xícara de queijo ralado",
+          "1/2 xícara de ricota",
+          "páprica, pimenta e orégano a gosto"
+        ],
+        "rendimento": "2 porções"
+      }
+    },
+    "d69Z3u2T3EQ": {
+      "id": "d69Z3u2T3EQ",
+      "nome": "Bolinho de frango com batata-doce",
+      "titulo": "Misture FRANGO e BATATA DOCE e você vai VICIAR nessa DELÍCIA! Fácil, Rápido e Saudável",
+      "canal": "Nutricionista Patricia Leite",
+      "url": "https://www.youtube.com/watch?v=d69Z3u2T3EQ",
+      "visualizacoes": 46231,
+      "publicado_em": "2022-11-14T10:00:17-08:00",
+      "duracao_min": 7,
+      "categoria": "salgados",
+      "dietas": [
+        "proteica",
+        "sem_gluten",
+        "low_carb"
+      ],
+      "alergenos": [
+        "leite"
+      ],
+      "entrou_em": "2026-12-09",
+      "receita": {
+        "ingredientes": [
+          "200 g de frango cozido",
+          "200 g de batata-doce cozida",
+          "1 colher de sopa de azeite",
+          "6 colheres de chá de cream cheese",
+          "sal, alho desidratado e páprica a gosto",
+          "orégano a gosto"
+        ],
+        "rendimento": "6 unidades"
+      }
+    },
+    "i2B1XXFUl6w": {
+      "id": "i2B1XXFUl6w",
+      "nome": "Bolo de cenoura fit sem açúcar",
+      "titulo": "BOLO DE CENOURA FIT COM COBERTURA DE CHOCOLATE | MELHOR RECEITA SEM AÇÚCAR",
+      "canal": "Thaisa Leal Nutricionista",
+      "url": "https://www.youtube.com/watch?v=i2B1XXFUl6w",
+      "visualizacoes": 335656,
+      "publicado_em": "2023-12-10T07:00:39-08:00",
+      "duracao_min": 12,
+      "categoria": "bolos",
+      "dietas": [
+        "vegetariana",
+        "sem_acucar"
+      ],
+      "alergenos": [
+        "ovo",
+        "gluten"
+      ],
+      "entrou_em": "2026-12-09",
+      "receita": {
+        "ingredientes": [
+          "4 ovos",
+          "2 xícaras de farinha de aveia",
+          "4 colheres de adoçante natural ou mel",
+          "2 colheres de azeite",
+          "1 cenoura grande",
+          "1 colher de fermento",
+          "1 barra de chocolate 70%"
+        ]
+      }
+    },
+    "frDHhDT2Tx8": {
+      "id": "frDHhDT2Tx8",
+      "nome": "Pão de queijo de frigideira",
+      "titulo": "Pão de Queijo de Frigideira Fit - Sem Glúten, Rápido e MUITO BARATO!",
+      "canal": "Batata Assando - Dicas e Receitas Low Carb",
+      "url": "https://www.youtube.com/watch?v=frDHhDT2Tx8",
+      "visualizacoes": 63856,
+      "publicado_em": "2015-11-06T05:00:01-08:00",
+      "duracao_min": 4,
+      "categoria": "paes",
+      "dietas": [
+        "vegetariana",
+        "sem_gluten"
+      ],
+      "alergenos": [
+        "ovo",
+        "leite"
+      ],
+      "entrou_em": "2026-12-09",
+      "receita": {
+        "ingredientes": [
+          "1 ovo",
+          "3 colheres de sopa de tapioca",
+          "2 colheres de sopa de requeijão ou cream cheese",
+          "2 colheres de chá de queijo ralado"
+        ]
+      }
+    }
+  }
+}

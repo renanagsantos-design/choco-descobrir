@@ -1,12 +1,14 @@
 {
   "versao": 1,
   "idioma": "es",
-  "gerado_em": "2026-12-09T23:18:25.483Z",
+  "gerado_em": "2026-12-09T15:00:00.000Z",
   "prateleiras": [
     {
       "id": "natal",
       "titulo": "Para Navidad",
       "sub": "Roscón, entrantes y clásicos de las fiestas",
+      "ocasiao": "natal",
+      "ate": "2026-12-26",
       "itens": [
         "HhTmLEyep4I",
         "dkN0TEtGYDQ",
@@ -76,6 +78,8 @@
         "ovo",
         "castanhas"
       ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "500 g de harina de fuerza",
@@ -116,6 +120,8 @@
         "leite",
         "ovo"
       ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "600 g de harina de trigo",
@@ -149,7 +155,9 @@
         "gluten",
         "leite",
         "ovo"
-      ]
+      ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09"
     },
     "vO4y4HHTcAA": {
       "id": "vO4y4HHTcAA",
@@ -169,7 +177,9 @@
         "leite",
         "ovo",
         "soja"
-      ]
+      ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09"
     },
     "aHap25YY5Y0": {
       "id": "aHap25YY5Y0",
@@ -188,7 +198,9 @@
         "gluten",
         "leite",
         "ovo"
-      ]
+      ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09"
     },
     "8yK6wUKtOb4": {
       "id": "8yK6wUKtOb4",
@@ -207,7 +219,9 @@
         "ovo",
         "peixe",
         "frutos_do_mar"
-      ]
+      ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09"
     },
     "pvlkYYdIBV0": {
       "id": "pvlkYYdIBV0",
@@ -225,7 +239,8 @@
       ],
       "alergenos": [
         "ovo"
-      ]
+      ],
+      "entrou_em": "2026-12-09"
     },
     "-Ya0moFGZaQ": {
       "id": "-Ya0moFGZaQ",
@@ -245,6 +260,7 @@
         "leite",
         "ovo"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "4 huevos L",
@@ -271,6 +287,7 @@
         "proteica"
       ],
       "alergenos": [],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "2,5 kg de piezas de pollo",
@@ -302,6 +319,7 @@
         "leite",
         "ovo"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "1 litro de leche",
@@ -332,6 +350,7 @@
         "leite",
         "ovo"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "6 huevos L",
@@ -359,7 +378,8 @@
       "alergenos": [
         "ovo",
         "leite"
-      ]
+      ],
+      "entrou_em": "2026-12-09"
     },
     "mQjp0nhYOSE": {
       "id": "mQjp0nhYOSE",
@@ -374,7 +394,8 @@
       "dietas": [
         "proteica"
       ],
-      "alergenos": []
+      "alergenos": [],
+      "entrou_em": "2026-12-09"
     },
     "GfaO7nPZpvU": {
       "id": "GfaO7nPZpvU",
@@ -394,6 +415,7 @@
         "leite",
         "ovo"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "4 huevos (talla M)",
@@ -415,7 +437,8 @@
       "dietas": [
         "proteica"
       ],
-      "alergenos": []
+      "alergenos": [],
+      "entrou_em": "2026-12-09"
     },
     "eAHteHuo6ug": {
       "id": "eAHteHuo6ug",
@@ -435,6 +458,7 @@
       "alergenos": [
         "ovo"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "600 g de patatas",
@@ -464,6 +488,7 @@
         "ovo",
         "leite"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "1 taza de repollo finamente picado",
@@ -493,6 +518,7 @@
         "leite",
         "ovo"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "6 cucharadas de azúcar (caramelo)",
@@ -521,6 +547,7 @@
       "alergenos": [
         "soja"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "170 g de harina de garbanzo",
@@ -553,6 +580,7 @@
         "ovo",
         "castanhas"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "150 g de mozzarella rallada",
@@ -580,6 +608,7 @@
       "alergenos": [
         "soja"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "20 g de margarina",
@@ -609,7 +638,8 @@
       "alergenos": [
         "ovo",
         "leite"
-      ]
+      ],
+      "entrou_em": "2026-12-09"
     },
     "vCQmfi2Xsl8": {
       "id": "vCQmfi2Xsl8",
@@ -627,7 +657,8 @@
       ],
       "alergenos": [
         "gluten"
-      ]
+      ],
+      "entrou_em": "2026-12-09"
     },
     "aT5pR5wngjM": {
       "id": "aT5pR5wngjM",
@@ -645,7 +676,8 @@
       "alergenos": [
         "leite",
         "ovo"
-      ]
+      ],
+      "entrou_em": "2026-12-09"
     }
   }
 }

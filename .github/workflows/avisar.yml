@@ -1,0 +1,27 @@
+# Aviso de receitas novas: depois que a rotina publica os feeds, manda a cada
+# pessoa que ligou os avisos uma receita nova que combina com ela.
+name: Avisar receitas novas
+on:
+  push:
+    branches: [main]
+    paths: ['feed/**']
+  schedule:
+    - cron: '0 13 * * 1'  # reserva: segunda 10h em Brasília
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: avisar
+jobs:
+  avisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save --no-audit --no-fund firebase-admin@13
+      - name: Enviar avisos
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: node avisar.mjs

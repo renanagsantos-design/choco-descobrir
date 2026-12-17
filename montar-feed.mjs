@@ -2,17 +2,29 @@
 /**
  * Monta o feed do Descobrir que o app lê.
  *
- *   node montar-feed.mjs <videos.json> <anotacoes.json> <saida.json>
+ *   node montar-feed.mjs <videos.json> <anotacoes.json> <saida.json> [--arquivo arquivo/<idioma>.json] [--hoje aaaa-mm-dd]
  *
- * - videos.json: saída de `ler-video.mjs` (dados públicos de cada vídeo).
+ * - videos.json: candidatos da coleta (`coleta/candidatos-<idioma>.json`) ou a
+ *   saída de `ler-video.mjs` (dados públicos de cada vídeo).
  * - anotacoes.json: o que a rotina decidiu sobre cada vídeo (nome limpo,
  *   categoria, dietas, alergênicos, ingredientes copiados da descrição) e as
  *   prateleiras da semana. Formato em ROTINA.md.
  *
  * Recusa o feed (sai com erro, não grava) se algo estiver fora do formato:
  * a rotina nunca publica um arquivo que o app não consiga ler.
+ *
+ * Datas comemorativas (ocasioes.mjs): a prateleira cujo id é uma data (natal,
+ * pascoa…) só passa se a data estiver na época, e cada vídeo dela ganha
+ * `ocasiao`. Vídeo de uma data que já passou não entra em prateleira
+ * nenhuma, nem em "novidades".
+ *
+ * Arquivo geral (arquivo/<idioma>.json): todo vídeo que já foi publicado fica
+ * lá para sempre, com a data em que entrou e a ocasião. É dali que o app monta
+ * o filtro "Datas especiais" e que o aviso semanal sabe o que é novo.
  */
 import fs from 'node:fs'
+import path from 'node:path'
+import { ocasioesDoIdioma, ocasiaoAtiva, janelaOcasiao, isoLocal } from './ocasioes.mjs'
 
 export const CATEGORIAS = ['doces', 'bolos', 'salgados', 'paes', 'refeicoes', 'bebidas']
 export const DIETAS = ['vegana', 'vegetariana', 'sem_gluten', 'sem_lactose', 'low_carb', 'proteica', 'sem_acucar']
@@ -23,10 +35,16 @@ function falhar(msg) {
   process.exit(1)
 }
 
-export function montarFeed(videos, anot, { idioma = 'pt', agora = new Date() } = {}) {
+export function montarFeed(videos, anot, { idioma = 'pt', agora = new Date(), arquivo = null } = {}) {
   const porId = new Map(videos.map((v) => [v.id, v]))
   const erros = []
   const saida = {}
+  const datas = ocasioesDoIdioma(idioma)
+  // Vídeos das prateleiras de época herdam a ocasião da prateleira.
+  const ocasiaoDaPrateleira = {}
+  for (const p of anot.prateleiras ?? []) {
+    if (datas.includes(p.id)) for (const id of p.itens ?? []) ocasiaoDaPrateleira[id] ??= p.id
+  }
 
   for (const [id, a] of Object.entries(anot.videos ?? {})) {
     const v = porId.get(id)
@@ -40,6 +58,9 @@ export function montarFeed(videos, anot, { idioma = 'pt', agora = new Date() } =
     if ((a.dietas ?? []).includes('vegana') && (a.alergenos ?? []).some((x) => ['leite', 'ovo', 'peixe', 'frutos_do_mar'].includes(x))) {
       erros.push(`${id}: marcado vegano mas tem alergênico de origem animal`)
     }
+    const ocasiao = a.ocasiao ?? ocasiaoDaPrateleira[id]
+    if (ocasiao && !datas.includes(ocasiao)) erros.push(`${id}: ocasião "${ocasiao}" não existe em ${idioma} (use: ${datas.join(', ')})`)
+    else if (ocasiao && !ocasiaoAtiva(ocasiao, idioma, agora)) erros.push(`${id}: é de ${ocasiao}, que não está na época — fica só no arquivo, tire das prateleiras`)
     const ings = (a.ingredientes ?? []).map((s) => String(s).trim()).filter(Boolean)
     saida[id] = {
       id,
@@ -53,6 +74,8 @@ export function montarFeed(videos, anot, { idioma = 'pt', agora = new Date() } =
       categoria: a.categoria,
       dietas: a.dietas ?? [],
       alergenos: a.alergenos ?? [],
+      ...(ocasiao ? { ocasiao } : {}),
+      entrou_em: arquivo?.videos?.[id]?.entrou_em ?? isoLocal(agora),
       // Sem ingredientes = a rotina não leu a lista; o app trata como "não conferido".
       ...(ings.length ? { receita: { ingredientes: ings, ...(a.rendimento ? { rendimento: a.rendimento } : {}) } } : {}),
     }
@@ -65,12 +88,20 @@ export function montarFeed(videos, anot, { idioma = 'pt', agora = new Date() } =
       return true
     })
     if (itens.length < 3) erros.push(`prateleira ${p.id}: precisa de pelo menos 3 vídeos (tem ${itens.length})`)
-    return { id: p.id, titulo: p.titulo, ...(p.sub ? { sub: p.sub } : {}), itens }
+    const epoca = datas.includes(p.id) ? janelaOcasiao(p.id, idioma, agora) : null
+    if (epoca && !ocasiaoAtiva(p.id, idioma, agora)) erros.push(`prateleira ${p.id}: a data não está na época (vai de ${isoLocal(epoca.ini)} a ${isoLocal(epoca.fim)})`)
+    return {
+      id: p.id, titulo: p.titulo, ...(p.sub ? { sub: p.sub } : {}),
+      // O app esconde a prateleira de época a partir deste dia, mesmo se a rotina falhar.
+      ...(epoca ? { ocasiao: p.id, ate: isoLocal(epoca.fim) } : {}),
+      itens,
+    }
   })
   if (!prateleiras.length) erros.push('nenhuma prateleira')
 
   if (erros.length) return { erros }
   return {
+    arquivo: juntarNoArquivo(arquivo, saida, idioma, agora),
     feed: {
       versao: 1,
       idioma,
@@ -81,15 +112,42 @@ export function montarFeed(videos, anot, { idioma = 'pt', agora = new Date() } =
   }
 }
 
+/**
+ * Junta os vídeos da semana no arquivo geral. Quem já estava mantém a data em
+ * que entrou; visualizações e anotações são atualizadas.
+ */
+export function juntarNoArquivo(arquivo, videosDaSemana, idioma, agora = new Date()) {
+  const videos = { ...(arquivo?.videos ?? {}) }
+  for (const [id, v] of Object.entries(videosDaSemana)) {
+    const antes = videos[id]
+    videos[id] = { ...antes, ...v, ...(antes?.ocasiao && !v.ocasiao ? { ocasiao: antes.ocasiao } : {}), entrou_em: antes?.entrou_em ?? v.entrou_em }
+  }
+  return { versao: 1, idioma, atualizado_em: agora.toISOString(), videos }
+}
+
+function lerJson(p, padrao) {
+  return fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')) : padrao
+}
+
 if (process.argv[1]?.endsWith('montar-feed.mjs')) {
-  const [vPath, aPath, outPath] = process.argv.slice(2)
-  if (!vPath || !aPath || !outPath) falhar('uso: node montar-feed.mjs <videos.json> <anotacoes.json> <saida.json>')
-  const videos = JSON.parse(fs.readFileSync(vPath, 'utf8'))
+  const a = process.argv.slice(2)
+  const opc = (n) => { const i = a.indexOf(n); if (i < 0) return undefined; const v = a[i + 1]; a.splice(i, 2); return v }
+  const hoje = opc('--hoje')
+  let arqPath = opc('--arquivo')
+  const [vPath, aPath, outPath] = a
+  if (!vPath || !aPath || !outPath) falhar('uso: node montar-feed.mjs <videos.json> <anotacoes.json> <saida.json> [--arquivo arquivo/<idioma>.json] [--hoje aaaa-mm-dd]')
+  const bruto = JSON.parse(fs.readFileSync(vPath, 'utf8'))
+  const videos = Array.isArray(bruto) ? bruto : bruto.videos
   const anot = JSON.parse(fs.readFileSync(aPath, 'utf8'))
   const idioma = outPath.match(/([a-z]{2})\.json$/)?.[1] ?? 'pt'
-  const { feed, erros } = montarFeed(videos, anot, { idioma })
+  arqPath ??= path.join(path.dirname(path.resolve(outPath)), '..', 'arquivo', `${idioma}.json`)
+  const agora = hoje ? new Date(`${hoje}T12:00:00`) : new Date()
+  const { feed, arquivo, erros } = montarFeed(videos, anot, { idioma, agora, arquivo: lerJson(arqPath, null) })
   if (erros) falhar(`feed recusado:\n  - ${erros.join('\n  - ')}`)
   fs.writeFileSync(outPath, JSON.stringify(feed, null, 2) + '\n')
+  fs.mkdirSync(path.dirname(arqPath), { recursive: true })
+  fs.writeFileSync(arqPath, JSON.stringify(arquivo, null, 2) + '\n')
+  console.log(`✓ arquivo ${path.relative(process.cwd(), arqPath)}: ${Object.keys(arquivo.videos).length} vídeos no total`)
   const n = Object.keys(feed.videos).length
   console.log(`✓ ${outPath}: ${feed.prateleiras.length} prateleiras, ${n} vídeos, ` +
     `${Object.values(feed.videos).filter((v) => v.receita).length} com ingredientes`)

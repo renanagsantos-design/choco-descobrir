@@ -1,0 +1,31 @@
+{
+  "_leia": "Textos do aviso no celular, por idioma. {nome} = nome da receita, {canal} = canal do YouTube, {n} = quantas receitas novas além dessa. 'tipo' vem da categoria da receita e abre o título quando ela combina com o que a pessoa gosta.",
+  "pt": {
+    "tipo": { "doces": "Uma sobremesa nova", "bolos": "Um bolo novo", "salgados": "Um salgado novo", "paes": "Um pão novo", "refeicoes": "Um prato novo", "bebidas": "Uma bebida nova" },
+    "titulo_combina": "{tipo} com a sua cara",
+    "corpo_combina": "{nome}, do canal {canal}. Toque para ver o vídeo e guardar no seu caderno.",
+    "titulo_semana": "Chegaram receitas novas",
+    "corpo_semana": "{nome} e mais {n} receitas esta semana. Toque para ver."
+  },
+  "en": {
+    "tipo": { "doces": "A new dessert", "bolos": "A new cake", "salgados": "A new savory snack", "paes": "A new bread", "refeicoes": "A new dish", "bebidas": "A new drink" },
+    "titulo_combina": "{tipo} you'll love",
+    "corpo_combina": "{nome}, from {canal}. Tap to watch the video and save it to your cookbook.",
+    "titulo_semana": "New recipes are here",
+    "corpo_semana": "{nome} and {n} more recipes this week. Tap to see them."
+  },
+  "es": {
+    "tipo": { "doces": "Un postre nuevo", "bolos": "Un pastel nuevo", "salgados": "Un salado nuevo", "paes": "Un pan nuevo", "refeicoes": "Un plato nuevo", "bebidas": "Una bebida nueva" },
+    "titulo_combina": "{tipo} a tu gusto",
+    "corpo_combina": "{nome}, del canal {canal}. Toca para ver el video y guardarlo en tu recetario.",
+    "titulo_semana": "Llegaron recetas nuevas",
+    "corpo_semana": "{nome} y {n} recetas más esta semana. Toca para verlas."
+  },
+  "fr": {
+    "tipo": { "doces": "Un nouveau dessert", "bolos": "Un nouveau gâteau", "salgados": "Un nouvel en-cas salé", "paes": "Un nouveau pain", "refeicoes": "Un nouveau plat", "bebidas": "Une nouvelle boisson" },
+    "titulo_combina": "{tipo} qui va vous plaire",
+    "corpo_combina": "{nome}, de la chaîne {canal}. Touchez pour voir la vidéo et la garder dans votre carnet.",
+    "titulo_semana": "Nouvelles recettes cette semaine",
+    "corpo_semana": "{nome} et {n} autres recettes cette semaine. Touchez pour les voir."
+  }
+}

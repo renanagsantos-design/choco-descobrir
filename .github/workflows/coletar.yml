@@ -1,0 +1,33 @@
+# Coleta da semana: busca e lê os vídeos no YouTube (a nuvem da rotina do
+# Claude não acessa o youtube.com) e grava os candidatos na branch `coleta`.
+name: Coleta da semana
+on:
+  schedule:
+    - cron: '0 1 * * 1'   # domingo 22h em Brasília (segunda 01h UTC)
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: coleta
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Buscar e ler os vídeos
+        run: node coletar.mjs --saida "$RUNNER_TEMP/coleta"
+      - name: Publicar na branch coleta
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd "$RUNNER_TEMP/coleta"
+          printf '# Coleta da semana\n\nGerada pelo coletar.yml. Refeita toda semana; não edite.\n' > README.md
+          git init -q -b coleta
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "Coleta de $(date -u +%d/%m/%Y)"
+          git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" coleta

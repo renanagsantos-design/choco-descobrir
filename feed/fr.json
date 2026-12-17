@@ -1,12 +1,14 @@
 {
   "versao": 1,
   "idioma": "fr",
-  "gerado_em": "2026-12-09T23:18:25.718Z",
+  "gerado_em": "2026-12-09T15:00:00.000Z",
   "prateleiras": [
     {
       "id": "natal",
       "titulo": "Pour Noël",
       "sub": "Bûches et apéritifs des fêtes",
+      "ocasiao": "natal",
+      "ate": "2026-12-26",
       "itens": [
         "zrlJbCma31Q",
         "gBr4woYENCk",
@@ -76,6 +78,8 @@
         "ovo",
         "castanhas"
       ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "4 œufs",
@@ -108,6 +112,8 @@
         "ovo",
         "castanhas"
       ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "4 œufs",
@@ -142,6 +148,8 @@
         "leite",
         "castanhas"
       ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "200 g de ricotta",
@@ -170,7 +178,9 @@
         "gluten",
         "leite",
         "ovo"
-      ]
+      ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09"
     },
     "MEliwQS3kPo": {
       "id": "MEliwQS3kPo",
@@ -188,6 +198,8 @@
         "leite",
         "peixe"
       ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "1 pâte feuilletée",
@@ -220,6 +232,8 @@
         "leite",
         "ovo"
       ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "25 g de beurre",
@@ -251,7 +265,9 @@
         "gluten",
         "leite",
         "ovo"
-      ]
+      ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09"
     },
     "mxlI2XCMFMY": {
       "id": "mxlI2XCMFMY",
@@ -271,7 +287,9 @@
         "ovo",
         "soja",
         "frutos_do_mar"
-      ]
+      ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-09"
     },
     "qwCoQO8Mu18": {
       "id": "qwCoQO8Mu18",
@@ -291,6 +309,7 @@
         "leite",
         "ovo"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "1 pot de yaourt",
@@ -320,6 +339,7 @@
         "sem_lactose"
       ],
       "alergenos": [],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "1/2 chou blanc (600 g)",
@@ -349,7 +369,8 @@
         "sem_gluten",
         "sem_lactose"
       ],
-      "alergenos": []
+      "alergenos": [],
+      "entrou_em": "2026-12-09"
     },
     "0yF-vNDCtA8": {
       "id": "0yF-vNDCtA8",
@@ -368,7 +389,8 @@
         "gluten",
         "leite",
         "ovo"
-      ]
+      ],
+      "entrou_em": "2026-12-09"
     },
     "2HTo8QUHFSk": {
       "id": "2HTo8QUHFSk",
@@ -385,7 +407,8 @@
         "sem_gluten",
         "sem_lactose"
       ],
-      "alergenos": []
+      "alergenos": [],
+      "entrou_em": "2026-12-09"
     },
     "FXcVMBJvtPw": {
       "id": "FXcVMBJvtPw",
@@ -404,6 +427,7 @@
         "leite",
         "ovo"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "2 filets de poulet",
@@ -438,6 +462,7 @@
         "leite",
         "ovo"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "3 œufs",
@@ -469,6 +494,7 @@
         "leite",
         "ovo"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "5 œufs",
@@ -497,7 +523,8 @@
         "ovo",
         "peixe",
         "soja"
-      ]
+      ],
+      "entrou_em": "2026-12-09"
     },
     "RjnpUeOJzBQ": {
       "id": "RjnpUeOJzBQ",
@@ -517,6 +544,7 @@
         "leite",
         "ovo"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "450 g de yaourt coco à la grecque",
@@ -541,6 +569,7 @@
         "sem_lactose"
       ],
       "alergenos": [],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "1 patate douce",
@@ -574,6 +603,7 @@
         "gluten",
         "leite"
       ],
+      "entrou_em": "2026-12-09",
       "receita": {
         "ingredientes": [
           "4 carottes",
@@ -606,7 +636,8 @@
       ],
       "alergenos": [
         "gergelim"
-      ]
+      ],
+      "entrou_em": "2026-12-09"
     },
     "IdqB4CPWT_Y": {
       "id": "IdqB4CPWT_Y",
@@ -625,7 +656,8 @@
         "gluten",
         "leite",
         "ovo"
-      ]
+      ],
+      "entrou_em": "2026-12-09"
     },
     "tEcKoYXjXHM": {
       "id": "tEcKoYXjXHM",
@@ -644,7 +676,8 @@
         "ovo",
         "peixe",
         "soja"
-      ]
+      ],
+      "entrou_em": "2026-12-09"
     },
     "oxUMsVTEmSg": {
       "id": "oxUMsVTEmSg",
@@ -663,7 +696,8 @@
         "gluten",
         "leite",
         "ovo"
-      ]
+      ],
+      "entrou_em": "2026-12-09"
     }
   }
 }

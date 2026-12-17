@@ -1,76 +1,84 @@
 # Rotina semanal do Descobrir
 
-Este é o texto que a rotina (tarefa agendada do Claude) segue toda semana. Ela
-monta os arquivos que a aba **Descobrir** do app lê, um por idioma. O app não
-chama nenhuma API paga e não usa IA para isso: todo o trabalho é feito aqui,
-uma vez por semana, dentro do plano do Claude.
+Este é o texto que a rotina (tarefa agendada do Claude, segunda às 7h de
+Brasília) segue toda semana. Ela monta os arquivos que a aba **Descobrir** do
+app lê, um por idioma. O app não chama nenhuma API paga e não usa IA para isso.
+
+## Como a semana funciona
+
+1. **Domingo à noite (22h de Brasília) — coleta, no GitHub Actions**
+   (`.github/workflows/coletar.yml` → `coletar.mjs`). A nuvem da rotina não
+   acessa o youtube.com, então a busca e a leitura dos vídeos rodam lá: as
+   buscas de `buscas.json` (as de época só para as datas que estão na época,
+   ver `ocasioes.mjs`), a leitura de cada vídeo e a gravação de
+   `candidatos-<idioma>.json` na branch **`coleta`** (refeita toda semana; as
+   descrições vão sem e-mails nem links).
+2. **Segunda 7h — curadoria, nesta rotina.** Escolhe, anota e monta os feeds.
+   **Não acesse o YouTube nem faça buscas na web**: tudo de que você precisa
+   está nos candidatos.
+3. **Logo depois do push — aviso no celular, no GitHub Actions**
+   (`.github/workflows/avisar.yml` → `avisar.mjs`): cada pessoa que ligou os
+   avisos recebe uma receita nova que combina com o que ela gosta.
 
 ## O que entregar
 
-Quatro arquivos, gerados por `montar-feed.mjs` e publicados (commit + push)
-neste repositório:
+| Arquivo | O que é |
+|---|---|
+| `feed/<idioma>.json` | as prateleiras da semana (pt, en, es, fr) |
+| `arquivo/<idioma>.json` | o arquivo geral: tudo o que já foi publicado, com a data em que entrou e a data comemorativa. Nunca apague nada dele: o app mostra esse arquivo no filtro "Datas especiais" (ex.: todos os Natais) |
+| `semana/anotacoes-<idioma>.json` | as suas anotações da semana |
 
-| Arquivo | Quem vê | Buscas em |
-|---|---|---|
-| `feed/pt.json` | app em português | português do Brasil |
-| `feed/en.json` | app em inglês | inglês |
-| `feed/es.json` | app em espanhol | espanhol |
-| `feed/fr.json` | app em francês | francês |
-
-O app baixa `https://raw.githubusercontent.com/<dono>/choco-descobrir/main/feed/<idioma>.json`.
-Se um idioma falhar numa semana, **não apague** o arquivo antigo: publique os
-que deram certo e deixe o outro como estava.
+Os dois primeiros são escritos pelo `montar-feed.mjs`; você só escreve as
+anotações. Se um idioma não fechar, deixe os arquivos dele como estavam e
+siga para o próximo.
 
 ## Passo a passo (repita para cada idioma: pt, en, es, fr)
 
-1. **Data e época.** Veja a data de hoje. Use a prateleira de época se alguma
-   data cair nas próximas 5 semanas. Datas por idioma:
-   - **pt:** Natal, Ano-Novo, Carnaval, Páscoa, Festa Junina, Dia das Mães
-     (2º domingo de maio), Dia dos Pais (2º domingo de agosto), Dia das
-     Crianças (12/10).
-   - **en:** Christmas, New Year, Valentine's Day, Easter, Mother's Day,
-     Fourth of July, Halloween, Thanksgiving (4ª quinta de novembro).
-   - **es:** Navidad, Reyes (6/1, roscón), Año Nuevo, Semana Santa (torrijas),
-     Día de la Madre, Día de Muertos (2/11).
-   - **fr:** Noël (bûche), Épiphanie (galette des rois, janeiro), Chandeleur
-     (2/2, crêpes), Pâques, Fête des mères.
-   Fora disso, use a estação do hemisfério de quem fala o idioma (pt: Brasil;
-   en/fr/es: hemisfério norte).
-
-2. **Buscar vídeos** com WebSearch, restrito a `youtube.com`, **no idioma do
-   feed**. Umas 4 a 6 buscas por prateleira:
-   - **época**;
-   - **mais vistos** (receitas do dia a dia: bolo, pão, frango, massa, panqueca);
-   - **novidades** (inclua o ano e o mês atuais na busca);
-   - **leve**: vegana, vegetariana, sem glúten, sem lactose, low carb/keto,
-     rica em proteína, sem açúcar.
-   Junte uns 50 links de vídeos (não Shorts, não lives; o montador recusa vídeo com menos de 1 minuto).
-
-3. **Ler os vídeos** (o `--idioma` faz o YouTube responder naquele idioma):
+1. **Pegar os candidatos da coleta:**
    ```
-   node ler-video.mjs --idioma <pt|en|es|fr> <id ou link> ... > semana/videos-<idioma>.json
+   git fetch origin coleta
+   git show origin/coleta:candidatos-<idioma>.json > semana/candidatos-<idioma>.json
    ```
-   Descarte o que vier com `ok: false` (não toca fora do YouTube, só para
-   membros, ao vivo) ou com `erro`. Esse arquivo **não vai para o
-   repositório** (está no `.gitignore`): as descrições têm e-mails e links
-   dos canais.
+   Confira o `coletado_em`: se a coleta tem mais de 3 dias ou o arquivo não
+   existe, **não publique esse idioma** e diga isso no resumo final.
 
-4. **Escolher** de 5 a 10 vídeos por prateleira, sem repetir vídeo entre
-   prateleiras:
-   - **mais vistos**: os de mais visualizações;
+2. **Datas comemorativas.** O campo `ocasioes_na_epoca` diz quais datas estão
+   na época hoje (ex.: `natal` até `2026-12-26`). Para cada uma, monte uma
+   prateleira de época com **o id igual ao da data** (`natal`, `ano_novo`,
+   `pascoa`, `junina`, `thanksgiving`, `reis`…). No máximo 2 prateleiras de
+   época, a data mais próxima primeiro. Datas fora dessa lista **não podem**
+   ter prateleira, e receitas delas não entram em prateleira nenhuma (nem em
+   "novidades"): elas já estão no arquivo geral e o app mostra em "Datas
+   especiais". O montador recusa se você errar.
+
+3. **Escolher** de 5 a 10 vídeos por prateleira, sem repetir vídeo entre
+   prateleiras. Cada candidato traz em `buscas[].prateleira` a busca que o
+   achou; use isso como guia, não como regra:
+   - **época**: os candidatos das buscas daquela data, equilíbrio entre doce
+     e salgado;
+   - **mais-vistos**: os de mais visualizações (aqui pode repetir vídeo de
+     semanas anteriores);
    - **novidades**: publicados nos últimos 4 meses, os mais vistos primeiro;
-   - **época** e **leve**: equilíbrio entre doce e salgado, e entre dietas.
+   - **leve**: equilíbrio entre dietas (vegana, sem glúten, low carb,
+     proteica, sem açúcar, sem lactose).
+   - **Pelo menos metade dos vídeos da semana tem que ser nova**, isto é, sem
+     `ja_publicado_em`. É o que o aviso semanal manda para as pessoas.
    Evite clickbait sem receita, vídeo de "cardápio da semana" e vídeo que só
    vende curso ou produto.
 
-5. **Anotar** cada vídeo escolhido em `semana/anotacoes-<idioma>.json`
-   (formato abaixo), lendo a `descricao` que o `ler-video` trouxe. **Tudo o
-   que aparece para a pessoa fica no idioma do feed** (nome, títulos e
-   subtítulos das prateleiras, ingredientes, rendimento):
+4. **Anotar** cada vídeo escolhido em `semana/anotacoes-<idioma>.json`
+   (formato abaixo), lendo a `descricao` do candidato. **Tudo o que aparece
+   para a pessoa fica no idioma do feed** (nome, títulos e subtítulos das
+   prateleiras, ingredientes, rendimento):
    - `nome`: o nome da receita, curto e limpo, sem caixa-alta nem emoji
      ("Pavê de Natal", não "PAVÊ - FÁCIL RÁPIDO E DELICIOSO!!!");
    - `categoria`: `doces`, `bolos`, `salgados`, `paes`, `refeicoes` ou `bebidas`
-     (esses códigos não se traduzem);
+     (esses códigos não se traduzem). É ela que diz se o aviso fala em
+     "sobremesa", "bolo", "prato"…, então escolha com cuidado;
+   - `ocasiao`: o id da data comemorativa quando a receita é típica de uma
+     data (rabanada → `natal`, colomba → `pascoa`), **mesmo que ela esteja em
+     outra prateleira**. Vídeos da prateleira de época ganham a ocasião
+     sozinhos;
    - `ingredientes`: copie da descrição **só se ela tiver a lista completa**,
      uma linha por ingrediente, no formato "quantidade + nome". **Nunca
      invente** ingrediente nem quantidade. Se a descrição não tem a lista, se
@@ -87,15 +95,18 @@ que deram certo e deixe o outro como estava.
      `amendoim`, `castanhas`, `soja`, `peixe`, `frutos_do_mar`, `gergelim`.
      Na dúvida, marque (é mais seguro esconder do que mostrar errado).
 
-6. **Montar e conferir:**
+5. **Montar e conferir:**
    ```
-   node montar-feed.mjs semana/videos-<idioma>.json semana/anotacoes-<idioma>.json feed/<idioma>.json
+   node montar-feed.mjs semana/candidatos-<idioma>.json semana/anotacoes-<idioma>.json feed/<idioma>.json
    ```
-   Se recusar, corrija as anotações e rode de novo. **Não publique** um feed
-   que o montador recusou.
+   Ele grava o feed **e** junta os vídeos no `arquivo/<idioma>.json`. Se
+   recusar, corrija as anotações e rode de novo. **Não publique** um feed que
+   o montador recusou.
 
-7. **Publicar:** commit de `feed/*.json` e `semana/anotacoes-*.json` com a
-   mensagem `Descobrir: semana de <data>` e push para `main`.
+6. **Publicar:** commit de `feed/*.json`, `arquivo/*.json` e
+   `semana/anotacoes-*.json` com a mensagem `Descobrir: semana de <data>` e
+   push para `main`. Os `semana/candidatos-*.json` ficam fora (estão no
+   `.gitignore`).
 
 ## Formato de `semana/anotacoes-<idioma>.json`
 
@@ -115,24 +126,27 @@ que deram certo e deixe o outro como estava.
       "alergenos": ["leite", "ovo"],
       "rendimento": "1 forma de 20 cm",
       "ingredientes": ["450 ml de leite", "1 caixinha de leite condensado", "2 ovos", "4 gemas"]
-    }
+    },
+    "<outro id>": { "nome": "Rabanada de forno", "categoria": "doces", "ocasiao": "natal", "dietas": [], "alergenos": ["gluten", "leite", "ovo"] }
   }
 }
 ```
 
-Os `id` das prateleiras são sempre os mesmos nos 4 idiomas (`natal`,
-`mais-vistos`, `novidades`, `leve`; para outra época use um id curto como
-`pascoa`, `junina`, `thanksgiving`). Só `titulo` e `sub` mudam de idioma.
-A ordem das prateleiras é a ordem na tela: a de época vem primeiro quando
-existe. Cada prateleira precisa de pelo menos 3 vídeos.
+Os `id` das prateleiras fixas são sempre os mesmos nos 4 idiomas
+(`mais-vistos`, `novidades`, `leve`); as de época usam o id da data. Só
+`titulo` e `sub` mudam de idioma. A ordem das prateleiras é a ordem na tela:
+a de época vem primeiro. Cada prateleira precisa de pelo menos 3 vídeos.
 
 ## Regras que não mudam
 
-- Só vídeos que tocam dentro do app (`ok: true`). O app sempre mostra o canal
-  e leva para o YouTube; nunca baixar vídeo nem tirar o crédito.
+- Só vídeos que tocam dentro do app (os candidatos já vêm filtrados). O app
+  sempre mostra o canal e leva para o YouTube; nunca baixar vídeo nem tirar
+  o crédito.
 - Nada de inventar receita: o modo de preparo fica no vídeo.
 - **pt:** português do Brasil primeiro. Vídeo de Portugal pode entrar se a
   receita for boa, com o nome adaptado ("natas" → "creme de leite fresco").
 - **es:** Espanha e América Latina valem; mantenha o nome que o vídeo usa
   ("patatas" ou "papas").
 - **en / fr:** canais de qualquer país do idioma.
+- Não mexa em `*.mjs`, `buscas.json`, `avisos-textos.json`, `ROTINA.md`,
+  `README.md` nem em `.github/`.
