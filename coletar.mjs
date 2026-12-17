@@ -68,7 +68,7 @@ function extrairInitialData(html) {
 export async function buscar(q, idioma, regiao, sp = SP_VIDEOS) {
   const hl = HL[idioma]
   const url = `https://www.youtube.com/results?search_query=${encodeURIComponent(q)}&sp=${sp}&hl=${hl}&gl=${regiao}`
-  const res = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': `${hl},${idioma};q=0.9`, Cookie: COOKIE } })
+  const res = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': `${hl},${idioma};q=0.9`, Cookie: COOKIE }, signal: AbortSignal.timeout(20000) })
   if (!res.ok) throw new Error(`busca "${q}": HTTP ${res.status}`)
   const dados = extrairInitialData(await res.text())
   if (!dados) throw new Error(`busca "${q}": página sem resultados (bloqueio ou consentimento?)`)
@@ -118,6 +118,7 @@ async function coletarIdioma(idioma, cfg, hoje, arquivo) {
     }
     await espera(700)
   }
+  console.log(`  ${idioma}: ${grupos.length} buscas, ${candidatos.size} vídeos achados, ${falhas.length} buscas falharam${falhas.length ? ' (ex.: ' + falhas[0] + ')' : ''}`)
   if (!candidatos.size) throw new Error(`${idioma}: nenhuma busca trouxe vídeo (${falhas.slice(0, 2).join('; ')})`)
 
   // Cota por prateleira (a de época conta junta), na ordem em que as buscas trouxeram.
@@ -129,10 +130,14 @@ async function coletarIdioma(idioma, cfg, hoje, arquivo) {
   })
 
   const videos = []
+  let lidos = 0, erros = 0
   for (const c of escolhidos) {
     let v = await lerVideo(c.id, idioma)
     if (v.erro && /fetch failed|HTTP 5|HTTP 429/.test(v.erro)) { await espera(3000); v = await lerVideo(c.id, idioma) }
     await espera(400)
+    lidos++
+    if (v.erro) erros++
+    if (lidos % 20 === 0) console.log(`  ${idioma}: ${lidos}/${escolhidos.length} vídeos lidos (${erros} com erro)`)
     if (v.erro || !v.ok || v.duracao_s < 60) continue
     videos.push({
       ...v,

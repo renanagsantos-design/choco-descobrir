@@ -51,6 +51,7 @@ export async function lerVideo(entrada, idioma = 'pt') {
   try {
     const res = await fetch(`https://www.youtube.com/watch?v=${id}&hl=${hl}`, {
       headers: { 'User-Agent': UA, 'Accept-Language': `${hl},${idioma};q=0.9`, Cookie: COOKIE },
+      signal: AbortSignal.timeout(20000),
     })
     if (!res.ok) return { id, erro: `HTTP ${res.status}` }
     const p = extrairJson(await res.text(), 'ytInitialPlayerResponse')
