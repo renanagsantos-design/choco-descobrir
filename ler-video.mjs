@@ -80,6 +80,65 @@ export async function lerVideo(entrada, idioma = 'pt') {
   }
 }
 
+/** Duração ISO 8601 (PT1H2M3S) em segundos. */
+export function isoParaSegundos(iso) {
+  const m = String(iso ?? '').match(/P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/)
+  if (!m) return 0
+  const [, d, h, mi, se] = m.map((x) => Number(x ?? 0))
+  return ((d * 24 + h) * 60 + mi) * 60 + se
+}
+
+/**
+ * Lê vários vídeos pela YouTube Data API v3 (gratuita dentro da cota: 1 unidade
+ * a cada 50 vídeos). Usada no GitHub Actions, onde o YouTube barra a leitura da
+ * página do vídeo. Devolve o mesmo formato de lerVideo, na ordem dos ids.
+ */
+export async function lerVideosApi(ids, idioma = 'pt', chave = process.env.YOUTUBE_API_KEY) {
+  const hl = HL[idioma] ?? 'pt-BR'
+  const porId = new Map()
+  for (let i = 0; i < ids.length; i += 50) {
+    const lote = ids.slice(i, i + 50)
+    const url = 'https://www.googleapis.com/youtube/v3/videos?part=snippet,contentDetails,statistics,status' +
+      `&hl=${hl}&maxResults=50&id=${lote.join(',')}&key=${encodeURIComponent(chave)}`
+    let res, corpo
+    for (let t = 0; t < 3; t++) {
+      try {
+        res = await fetch(url, { signal: AbortSignal.timeout(20000) })
+        corpo = await res.json()
+        if (res.ok || res.status < 500) break
+      } catch (e) { corpo = { error: { message: String(e) } } }
+      await new Promise((r) => setTimeout(r, 2000 * (t + 1)))
+    }
+    if (!res?.ok) {
+      const msg = `API ${res?.status ?? '?'}: ${corpo?.error?.message ?? 'sem resposta'}`
+      for (const id of lote) porId.set(id, { id, erro: msg })
+      continue
+    }
+    for (const it of corpo.items ?? []) {
+      const sn = it.snippet ?? {}, st = it.status ?? {}
+      const vivo = sn.liveBroadcastContent && sn.liveBroadcastContent !== 'none'
+      const publico = st.privacyStatus === 'public' && st.uploadStatus === 'processed'
+      porId.set(it.id, {
+        id: it.id,
+        url: `https://www.youtube.com/watch?v=${it.id}`,
+        titulo: sn.localized?.title ?? sn.title ?? '',
+        canal: sn.channelTitle ?? '',
+        visualizacoes: Number(it.statistics?.viewCount ?? 0),
+        duracao_s: isoParaSegundos(it.contentDetails?.duration),
+        publicado_em: sn.publishedAt ? sn.publishedAt.slice(0, 10) : null,
+        idioma_audio: sn.defaultAudioLanguage ?? null,
+        ok: publico && st.embeddable !== false && !vivo && !it.contentDetails?.regionRestriction?.blocked?.length,
+        motivo: !publico ? 'vídeo não público'
+          : st.embeddable === false ? 'não permite tocar fora do YouTube'
+          : vivo ? 'transmissão ao vivo'
+          : it.contentDetails?.regionRestriction?.blocked?.length ? 'bloqueado em algum país' : undefined,
+        descricao: sn.localized?.description ?? sn.description ?? '',
+      })
+    }
+  }
+  return ids.map((id) => porId.get(id) ?? { id, erro: 'vídeo não encontrado (removido ou privado)' })
+}
+
 if (import.meta.url === `file://${process.argv[1].replace(/\\/g, '/')}` || process.argv[1]?.endsWith('ler-video.mjs')) {
   let entradas = process.argv.slice(2)
   let idioma = 'pt'

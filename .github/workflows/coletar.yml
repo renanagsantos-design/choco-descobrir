@@ -18,6 +18,8 @@ jobs:
         with:
           node-version: 22
       - name: Buscar e ler os vídeos
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: node coletar.mjs --saida "$RUNNER_TEMP/coleta"
       - name: Publicar na branch coleta
         env:

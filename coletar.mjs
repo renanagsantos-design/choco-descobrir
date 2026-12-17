@@ -15,7 +15,7 @@
  */
 import fs from 'node:fs'
 import path from 'node:path'
-import { lerVideo, UA, COOKIE } from './ler-video.mjs'
+import { lerVideo, lerVideosApi, UA, COOKIE } from './ler-video.mjs'
 import { ocasioesAtivas, isoLocal } from './ocasioes.mjs'
 
 const HL = { pt: 'pt-BR', en: 'en-US', es: 'es-ES', fr: 'fr-FR' }
@@ -131,13 +131,19 @@ async function coletarIdioma(idioma, cfg, hoje, arquivo) {
 
   const videos = []
   let lidos = 0, erros = 0
-  for (const c of escolhidos) {
-    let v = await lerVideo(c.id, idioma)
-    if (v.erro && /fetch failed|HTTP 5|HTTP 429/.test(v.erro)) { await espera(3000); v = await lerVideo(c.id, idioma) }
-    await espera(400)
+  // Com a chave da API (GitHub Actions) lê tudo de uma vez; sem ela, abre a página de cada vídeo.
+  const daApi = process.env.YOUTUBE_API_KEY ? await lerVideosApi(escolhidos.map((c) => c.id), idioma) : null
+  if (daApi) console.log(`  ${idioma}: ${daApi.length} vídeos lidos pela API (${daApi.filter((v) => v.erro).length} com erro${daApi.find((v) => v.erro) ? ', ex.: ' + daApi.find((v) => v.erro).erro : ''})`)
+  for (const [n, c] of escolhidos.entries()) {
+    let v = daApi?.[n]
+    if (!v) {
+      v = await lerVideo(c.id, idioma)
+      if (v.erro && /fetch failed|HTTP 5|HTTP 429/.test(v.erro)) { await espera(3000); v = await lerVideo(c.id, idioma) }
+      await espera(400)
+    }
     lidos++
     if (v.erro) erros++
-    if (lidos % 20 === 0) console.log(`  ${idioma}: ${lidos}/${escolhidos.length} vídeos lidos (${erros} com erro)`)
+    if (!daApi && lidos % 20 === 0) console.log(`  ${idioma}: ${lidos}/${escolhidos.length} vídeos lidos (${erros} com erro)`)
     if (v.erro || !v.ok || v.duracao_s < 60) continue
     videos.push({
       ...v,
@@ -146,6 +152,9 @@ async function coletarIdioma(idioma, cfg, hoje, arquivo) {
       ...(arquivo?.videos?.[c.id] ? { ja_publicado_em: arquivo.videos[c.id].entrou_em } : {}),
     })
   }
+  const recusas = {}
+  for (const v of (daApi ?? [])) if (!v.erro && !v.ok) recusas[v.motivo] = (recusas[v.motivo] ?? 0) + 1
+  if (Object.keys(recusas).length) console.log(`  ${idioma}: recusados:`, JSON.stringify(recusas))
   return {
     versao: 1,
     idioma,
