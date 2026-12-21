@@ -1,35 +1,51 @@
 {
   "versao": 1,
   "idioma": "es",
-  "gerado_em": "2026-12-09T15:00:00.000Z",
+  "gerado_em": "2026-12-21T10:06:48.416Z",
   "prateleiras": [
     {
       "id": "natal",
       "titulo": "Para Navidad",
-      "sub": "Roscón, entrantes y clásicos de las fiestas",
+      "sub": "Turrones, postres y platos de Nochebuena",
       "ocasiao": "natal",
       "ate": "2026-12-26",
       "itens": [
-        "HhTmLEyep4I",
-        "dkN0TEtGYDQ",
-        "85r4OxllPbE",
-        "vO4y4HHTcAA",
-        "aHap25YY5Y0",
-        "8yK6wUKtOb4"
+        "E2RzxvVShhI",
+        "ZLymJYmHCPg",
+        "_tgf_8NF8as",
+        "wlAbb-q3nr0",
+        "pp66Vahx10g",
+        "i0vc1nuAd58",
+        "3jeGi6CacyE",
+        "TN5I1qlvBVo"
+      ]
+    },
+    {
+      "id": "ano_novo",
+      "titulo": "Para Año Nuevo",
+      "sub": "Menús y platos para la cena de fin de año",
+      "ocasiao": "ano_novo",
+      "ate": "2027-01-02",
+      "itens": [
+        "0gDmWRJlLUc",
+        "UJGUhxvh5N8",
+        "QTmX7XAt-eE",
+        "ZRLzB2Uxa3s",
+        "n5NnOm8wUjg"
       ]
     },
     {
       "id": "mais-vistos",
       "titulo": "Los más vistos",
-      "sub": "Recetas que millones de personas ya hicieron",
+      "sub": "Recetas que millones de personas ya han hecho",
       "itens": [
-        "pvlkYYdIBV0",
-        "-Ya0moFGZaQ",
-        "i3vglDeZevg",
-        "QfHAUkooA-Q",
-        "x076LXsfTuk",
-        "VdKN-UtDZQE",
-        "mQjp0nhYOSE"
+        "zqQcSAXy1VY",
+        "yb1XQukPDjQ",
+        "PC-MMXfyie8",
+        "v8F6yJt1ULo",
+        "vVDC0wUMsBk",
+        "i_a0RMJEjwU",
+        "P8xR9PMnVyo"
       ]
     },
     {
@@ -37,38 +53,164 @@
       "titulo": "Novedades",
       "sub": "Publicadas en los últimos meses",
       "itens": [
-        "GfaO7nPZpvU",
-        "yDI9xSp61Gs",
-        "eAHteHuo6ug",
-        "80YAwM--RkU",
-        "3CiRfkwS8Yg"
+        "7KzJTOfa9Ko",
+        "jvEH11V4SFE",
+        "ipqE3PCisM8",
+        "P_xAQG6urWQ",
+        "aCRcuUrFwR0"
       ]
     },
     {
       "id": "leve",
       "titulo": "Ligero y a tu manera",
-      "sub": "Vegano, sin gluten, keto y con proteína",
+      "sub": "Vegano, sin gluten, bajo en carbohidratos y con proteína",
       "itens": [
-        "ia0Q5IAftOM",
-        "8M1dosLoEXg",
-        "n5JbobVXpdg",
-        "ezJf7kkPk9M",
-        "vCQmfi2Xsl8",
-        "aT5pR5wngjM"
+        "1isnYC3TwYM",
+        "DapgPBSTt1o",
+        "T0GoIXTAAUc",
+        "_R2YZYI-xZs",
+        "VrsbELUDu1o",
+        "6kdvOADDkvU",
+        "DwN1jqUk2n4",
+        "j0KE9C7OkUA"
       ]
     }
   ],
   "videos": {
-    "HhTmLEyep4I": {
-      "id": "HhTmLEyep4I",
-      "nome": "Roscón de Reyes",
-      "titulo": "Como hacer (BIEN) ROSCÓN DE REYES",
-      "canal": "¡Que el papeo te acompañe!",
-      "url": "https://www.youtube.com/watch?v=HhTmLEyep4I",
-      "visualizacoes": 118178,
-      "publicado_em": "2024-12-15T11:27:06-08:00",
-      "duracao_min": 16,
-      "categoria": "paes",
+    "E2RzxvVShhI": {
+      "id": "E2RzxvVShhI",
+      "nome": "Postre de Nochebuena con hojaldre y crema",
+      "titulo": "EL POSTRE de NOCHEBUENA🎄 MÁS RICO y FÁCIL en 5 MINUTOS. ( CON MUCHA CREMA)⭐️⭐️",
+      "canal": "Las Recetas & Trucos de Anna",
+      "url": "https://www.youtube.com/watch?v=E2RzxvVShhI",
+      "visualizacoes": 613127,
+      "publicado_em": "2025-12-05",
+      "duracao_min": 4,
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-21"
+    },
+    "ZLymJYmHCPg": {
+      "id": "ZLymJYmHCPg",
+      "nome": "Vasitos de vainilla y naranja sin horno",
+      "titulo": "POSTRE FÁCIL SIN HORNO PARA NAVIDAD. Vasitos cremosos de vainilla, galleta y naranja - POSTRES",
+      "canal": "La Cocina de Loli Dominguez",
+      "url": "https://www.youtube.com/watch?v=ZLymJYmHCPg",
+      "visualizacoes": 49709,
+      "publicado_em": "2026-12-20",
+      "duracao_min": 5,
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite"
+      ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-21"
+    },
+    "_tgf_8NF8as": {
+      "id": "_tgf_8NF8as",
+      "nome": "Pastel salado de pan de molde para Navidad",
+      "titulo": "Pastel salado para Navidad fácil y rápido",
+      "canal": "recetas de casa LM",
+      "url": "https://www.youtube.com/watch?v=_tgf_8NF8as",
+      "visualizacoes": 1023062,
+      "publicado_em": "2026-10-30",
+      "duracao_min": 13,
+      "categoria": "salgados",
+      "dietas": [],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-21"
+    },
+    "wlAbb-q3nr0": {
+      "id": "wlAbb-q3nr0",
+      "nome": "Pierna de cerdo navideña en olla exprés",
+      "titulo": "La pierna de cerdo más jugosa para navidad. PIERNA NAVIDEÑA SIN HORNO! ¡Con un Adobo Delicioso!",
+      "canal": "Chef Roger, Recetas faciles",
+      "url": "https://www.youtube.com/watch?v=wlAbb-q3nr0",
+      "visualizacoes": 138219,
+      "publicado_em": "2026-12-07",
+      "duracao_min": 3,
+      "categoria": "refeicoes",
+      "dietas": [
+        "proteica"
+      ],
+      "alergenos": [],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-21"
+    },
+    "pp66Vahx10g": {
+      "id": "pp66Vahx10g",
+      "nome": "Turrón duro de Alicante casero",
+      "titulo": "Turrón duro o de Alicante🎄 CASERO Y CON UN SABOR ESPECTACULAR!",
+      "canal": "Julia y sus recetas",
+      "url": "https://www.youtube.com/watch?v=pp66Vahx10g",
+      "visualizacoes": 49858,
+      "publicado_em": "2022-11-17",
+      "duracao_min": 4,
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana",
+        "sem_gluten"
+      ],
+      "alergenos": [
+        "castanhas",
+        "ovo"
+      ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-21"
+    },
+    "i0vc1nuAd58": {
+      "id": "i0vc1nuAd58",
+      "nome": "Turrón de chocolate crujiente",
+      "titulo": "Cómo hacer Turrón de Chocolate 🎅 100% Auténtico de Jijona ✅",
+      "canal": "LA COCINA DE LILA",
+      "url": "https://www.youtube.com/watch?v=i0vc1nuAd58",
+      "visualizacoes": 33427,
+      "publicado_em": "2020-12-09",
+      "duracao_min": 3,
+      "categoria": "doces",
+      "dietas": [],
+      "alergenos": [
+        "leite",
+        "soja"
+      ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-21",
+      "receita": {
+        "ingredientes": [
+          "175 g de chocolate negro al 70% de cacao",
+          "150 g de chocolate con leche",
+          "50 g de manteca de cerdo",
+          "70 g de arroz inflado"
+        ]
+      }
+    },
+    "3jeGi6CacyE": {
+      "id": "3jeGi6CacyE",
+      "nome": "Fruit cake, pastel de frutas navideño",
+      "titulo": "FRUIT CAKE | PASTEL DE NAVIDAD TRADICIONAL CON FRUTOS SECOS Y LICOR | POSTRES CON IXCHEL",
+      "canal": "Postres con Ixchel",
+      "url": "https://www.youtube.com/watch?v=3jeGi6CacyE",
+      "visualizacoes": 130283,
+      "publicado_em": "2024-12-17",
+      "duracao_min": 9,
+      "categoria": "bolos",
       "dietas": [
         "vegetariana"
       ],
@@ -79,605 +221,565 @@
         "castanhas"
       ],
       "ocasiao": "natal",
-      "entrou_em": "2026-12-09",
-      "receita": {
-        "ingredientes": [
-          "500 g de harina de fuerza",
-          "120 ml de leche",
-          "15 g de levadura fresca",
-          "2 huevos",
-          "120 g de azúcar",
-          "120 g de mantequilla",
-          "1/2 cucharadita de sal",
-          "3 cucharadas de agua de azahar",
-          "3 cucharadas de ron tostado",
-          "1 naranja y 1 limón",
-          "1 huevo batido (para pintar)",
-          "Fruta escarchada",
-          "Almendras crudas laminadas",
-          "200 g de azúcar glas y 15 ml de agua (azúcar perlado)",
-          "500 g de nata de repostería (relleno)",
-          "180 g de azúcar glas (relleno)",
-          "250 g de queso mascarpone (relleno)"
-        ]
-      }
+      "entrou_em": "2026-12-21"
     },
-    "dkN0TEtGYDQ": {
-      "id": "dkN0TEtGYDQ",
-      "nome": "Roscón de Reyes con harina común",
-      "titulo": "ROSCÓN DE REYES fácil y delicioso (Con Harina Común y Sin Masa Madre)",
-      "canal": "Cocina Para Todos",
-      "url": "https://www.youtube.com/watch?v=dkN0TEtGYDQ",
-      "visualizacoes": 983565,
-      "publicado_em": "2022-01-02T10:39:20-08:00",
-      "duracao_min": 9,
-      "categoria": "paes",
-      "dietas": [
-        "vegetariana"
-      ],
-      "alergenos": [
-        "gluten",
-        "leite",
-        "ovo"
-      ],
-      "ocasiao": "natal",
-      "entrou_em": "2026-12-09",
-      "receita": {
-        "ingredientes": [
-          "600 g de harina de trigo",
-          "200 ml de leche",
-          "10 g de levadura de panadería seca",
-          "150 g de azúcar",
-          "2 huevos",
-          "80 g de mantequilla sin sal",
-          "Ralladura de 1 naranja y 1 limón",
-          "Un poco de agua de azahar",
-          "5 g de sal",
-          "1 huevo y 1 pizca de sal (para pintar)",
-          "500 ml de nata para montar (relleno)",
-          "60 g de azúcar glas (relleno)",
-          "8 g de azúcar vainillado (relleno)"
-        ]
-      }
-    },
-    "85r4OxllPbE": {
-      "id": "85r4OxllPbE",
-      "nome": "Entrante de Navidad con gorgonzola",
-      "titulo": "LA RECETA QUE TODOS BUSCAN PARA ENTRANTE DE NAVIDAD. Delicioso, fácil y con un sabor irresistible.",
-      "canal": "La Cocina de Loli Dominguez",
-      "url": "https://www.youtube.com/watch?v=85r4OxllPbE",
-      "visualizacoes": 1571725,
-      "publicado_em": "2023-12-04T06:44:55-08:00",
-      "duracao_min": 9,
-      "categoria": "salgados",
+    "TN5I1qlvBVo": {
+      "id": "TN5I1qlvBVo",
+      "nome": "Los 7 turrones caseros de Navidad",
+      "titulo": "Aprende a hacer tu propio TURRÓN esta Navidad 🎄 (los 7 MÁS RICOS) - GUILLE RODRIGUEZ",
+      "canal": "GUILLE RODRIGUEZ",
+      "url": "https://www.youtube.com/watch?v=TN5I1qlvBVo",
+      "visualizacoes": 2004362,
+      "publicado_em": "2020-11-29",
+      "duracao_min": 24,
+      "categoria": "doces",
       "dietas": [],
       "alergenos": [
-        "gluten",
-        "leite",
-        "ovo"
-      ],
-      "ocasiao": "natal",
-      "entrou_em": "2026-12-09"
-    },
-    "vO4y4HHTcAA": {
-      "id": "vO4y4HHTcAA",
-      "nome": "Roscón de Reyes esponjoso",
-      "titulo": "ROSCÓN DE REYES CASERO 🎄 | Fácil, Rico y Esponjoso",
-      "canal": "David Guibert Chef",
-      "url": "https://www.youtube.com/watch?v=vO4y4HHTcAA",
-      "visualizacoes": 4109,
-      "publicado_em": "2020-12-23T07:30:13-08:00",
-      "duracao_min": 16,
-      "categoria": "paes",
-      "dietas": [
-        "vegetariana"
-      ],
-      "alergenos": [
-        "gluten",
-        "leite",
+        "castanhas",
         "ovo",
-        "soja"
+        "leite"
       ],
       "ocasiao": "natal",
-      "entrou_em": "2026-12-09"
+      "entrou_em": "2026-12-21"
     },
-    "aHap25YY5Y0": {
-      "id": "aHap25YY5Y0",
-      "nome": "Roscón relleno de trufa o nata",
-      "titulo": "Roscón de Reyes Casero relleno de Trufa o Nata - Recetas de Navidad",
-      "canal": "Las Maria Cocinillas",
-      "url": "https://www.youtube.com/watch?v=aHap25YY5Y0",
-      "visualizacoes": 36710,
-      "publicado_em": "2013-12-19T15:31:34-08:00",
-      "duracao_min": 5,
-      "categoria": "paes",
-      "dietas": [
-        "vegetariana"
-      ],
-      "alergenos": [
-        "gluten",
-        "leite",
-        "ovo"
-      ],
-      "ocasiao": "natal",
-      "entrou_em": "2026-12-09"
-    },
-    "8yK6wUKtOb4": {
-      "id": "8yK6wUKtOb4",
-      "nome": "Entrantes fáciles y económicos para Navidad",
-      "titulo": "Recetas de Entrantes Fáciles, Rápidos y Económicos Para Navidad",
-      "canal": "Platos Fáciles con Tamara",
-      "url": "https://www.youtube.com/watch?v=8yK6wUKtOb4",
-      "visualizacoes": 17206,
-      "publicado_em": "2021-12-27T11:26:57-08:00",
+    "0gDmWRJlLUc": {
+      "id": "0gDmWRJlLUc",
+      "nome": "Cena navideña: prime rib con puré y gravy",
+      "titulo": "Cena Navideña de Lujo: PRIME RIB, Puré + Gravy 🔥🎄",
+      "canal": "Munchies Lab",
+      "url": "https://www.youtube.com/watch?v=0gDmWRJlLUc",
+      "visualizacoes": 212650,
+      "publicado_em": "2025-11-20",
       "duracao_min": 10,
-      "categoria": "salgados",
+      "categoria": "refeicoes",
+      "dietas": [
+        "proteica"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite"
+      ],
+      "ocasiao": "ano_novo",
+      "entrou_em": "2026-12-21"
+    },
+    "UJGUhxvh5N8": {
+      "id": "UJGUhxvh5N8",
+      "nome": "Pechugas rellenas para Navidad y Año Nuevo",
+      "titulo": "PECHUGAS RELLENAS 🎄 Una cena especial para Navidad y Año Nuevo",
+      "canal": "Cocinando con Angel",
+      "url": "https://www.youtube.com/watch?v=UJGUhxvh5N8",
+      "visualizacoes": 125643,
+      "publicado_em": "2026-11-30",
+      "duracao_min": 5,
+      "categoria": "refeicoes",
+      "dietas": [
+        "proteica"
+      ],
+      "alergenos": [
+        "leite"
+      ],
+      "ocasiao": "ano_novo",
+      "entrou_em": "2026-12-21"
+    },
+    "QTmX7XAt-eE": {
+      "id": "QTmX7XAt-eE",
+      "nome": "Menú de Nochevieja fácil que se deja hecho el día antes",
+      "titulo": "El MENÚ de NOCHEVIEJA Fácil y Económico que Dejo Hecho el Día Antes (el Truco de mi Madre)",
+      "canal": "Cocina con Conchi",
+      "url": "https://www.youtube.com/watch?v=QTmX7XAt-eE",
+      "visualizacoes": 5515,
+      "publicado_em": "2026-12-20",
+      "duracao_min": 14,
+      "categoria": "refeicoes",
       "dietas": [],
       "alergenos": [
         "gluten",
         "leite",
-        "ovo",
-        "peixe",
-        "frutos_do_mar"
-      ],
-      "ocasiao": "natal",
-      "entrou_em": "2026-12-09"
-    },
-    "pvlkYYdIBV0": {
-      "id": "pvlkYYdIBV0",
-      "nome": "Tortilla de patatas",
-      "titulo": "Tortilla de patatas - Receta de cocina española",
-      "canal": "Recetas de Cocina",
-      "url": "https://www.youtube.com/watch?v=pvlkYYdIBV0",
-      "visualizacoes": 12565090,
-      "publicado_em": "2011-09-06T16:06:00-07:00",
-      "duracao_min": 3,
-      "categoria": "refeicoes",
-      "dietas": [
-        "vegetariana",
-        "sem_gluten"
-      ],
-      "alergenos": [
+        "frutos_do_mar",
         "ovo"
       ],
-      "entrou_em": "2026-12-09"
+      "ocasiao": "ano_novo",
+      "entrou_em": "2026-12-21"
     },
-    "-Ya0moFGZaQ": {
-      "id": "-Ya0moFGZaQ",
-      "nome": "Flan de leche condensada",
-      "titulo": "Flan de leche condensada: 100% casero y muy fácil de hacer",
-      "canal": "Las Recetas de MJ",
-      "url": "https://www.youtube.com/watch?v=-Ya0moFGZaQ",
-      "visualizacoes": 2015136,
-      "publicado_em": "2025-05-21T08:30:00-07:00",
-      "duracao_min": 3,
-      "categoria": "doces",
-      "dietas": [
-        "vegetariana",
-        "sem_gluten"
-      ],
+    "ZRLzB2Uxa3s": {
+      "id": "ZRLzB2Uxa3s",
+      "nome": "Menú de Nochevieja para 6 por 25 €",
+      "titulo": "⭐MENÚ NOCHEVIEJA por 25€. Recetas ELEGANTES, FÁCILES y MUY BARATAS. Sorprende a tus invitados⭐",
+      "canal": "Vanessa Mallorca",
+      "url": "https://www.youtube.com/watch?v=ZRLzB2Uxa3s",
+      "visualizacoes": 61905,
+      "publicado_em": "2024-12-01",
+      "duracao_min": 25,
+      "categoria": "refeicoes",
+      "dietas": [],
       "alergenos": [
-        "leite",
-        "ovo"
+        "gluten",
+        "leite"
       ],
-      "entrou_em": "2026-12-09",
-      "receita": {
-        "ingredientes": [
-          "4 huevos L",
-          "370 g de leche condensada",
-          "300 ml de leche",
-          "150 g de azúcar blanca (caramelo)",
-          "2 cucharadas de agua (caramelo)"
-        ]
-      }
+      "ocasiao": "ano_novo",
+      "entrou_em": "2026-12-21"
     },
-    "i3vglDeZevg": {
-      "id": "i3vglDeZevg",
-      "nome": "Pollo al horno con patatas y cebolla",
-      "titulo": "Pollo al Horno Asado con Patatas y Cebolla - Receta muy Fácil, Económica y Abundante",
-      "canal": "Cocina Para Todos",
-      "url": "https://www.youtube.com/watch?v=i3vglDeZevg",
-      "visualizacoes": 774462,
-      "publicado_em": "2024-04-29T12:39:04-07:00",
-      "duracao_min": 3,
+    "n5NnOm8wUjg": {
+      "id": "n5NnOm8wUjg",
+      "nome": "Lomo de cerdo al horno con gravy de naranja",
+      "titulo": "El Mejor Lomo de Cerdo al Horno para Navidad y Año Nuevo",
+      "canal": "Bella y Maleno",
+      "url": "https://www.youtube.com/watch?v=n5NnOm8wUjg",
+      "visualizacoes": 237774,
+      "publicado_em": "2026-11-26",
+      "duracao_min": 24,
       "categoria": "refeicoes",
       "dietas": [
-        "sem_gluten",
-        "sem_lactose",
         "proteica"
       ],
-      "alergenos": [],
-      "entrou_em": "2026-12-09",
-      "receita": {
-        "ingredientes": [
-          "2,5 kg de piezas de pollo",
-          "Sal y pimienta al gusto",
-          "1 kg de patatas",
-          "1 cebolla",
-          "Un poco de aceite virgen",
-          "Un poco de agua",
-          "Orégano seco",
-          "Tomillo seco"
-        ]
-      }
-    },
-    "QfHAUkooA-Q": {
-      "id": "QfHAUkooA-Q",
-      "nome": "Flan de huevo casero",
-      "titulo": "Flan de Huevo Casero muy Fácil y Delicioso (con solo 3 Ingredientes)",
-      "canal": "Cocina con Carmen",
-      "url": "https://www.youtube.com/watch?v=QfHAUkooA-Q",
-      "visualizacoes": 439219,
-      "publicado_em": "2021-05-09T09:41:47-07:00",
-      "duracao_min": 4,
-      "categoria": "doces",
-      "dietas": [
-        "vegetariana",
-        "sem_gluten"
-      ],
       "alergenos": [
-        "leite",
-        "ovo"
+        "leite"
       ],
-      "entrou_em": "2026-12-09",
-      "receita": {
-        "ingredientes": [
-          "1 litro de leche",
-          "8 huevos",
-          "200 g de azúcar",
-          "2 cucharaditas de azúcar vainillado (opcional)",
-          "5 cucharadas de azúcar (caramelo)",
-          "1 cucharada de agua (caramelo)",
-          "Un poco de zumo de limón (caramelo)"
-        ]
-      }
+      "ocasiao": "ano_novo",
+      "entrou_em": "2026-12-21"
     },
-    "x076LXsfTuk": {
-      "id": "x076LXsfTuk",
-      "nome": "Flan sin horno de 3 ingredientes",
-      "titulo": "FLAN fácil, Sólo 3 INGREDIENTES y sin horno.😍🍮 El postre más rico y rápido Receta #830",
-      "canal": "Golosolandia",
-      "url": "https://www.youtube.com/watch?v=x076LXsfTuk",
-      "visualizacoes": 132837,
-      "publicado_em": "2022-08-03T10:00:12-07:00",
+    "zqQcSAXy1VY": {
+      "id": "zqQcSAXy1VY",
+      "nome": "Bizcocho extra esponjoso con 3 ingredientes",
+      "titulo": "BIZCOCHO EXTRA ESPONJOSO CON 3 INGREDIENTES | RECETA FÁCIL | Quiero Cupcakes!",
+      "canal": "Quiero Cupcakes",
+      "url": "https://www.youtube.com/watch?v=zqQcSAXy1VY",
+      "visualizacoes": 26062531,
+      "publicado_em": "2019-10-25",
       "duracao_min": 8,
-      "categoria": "doces",
+      "categoria": "bolos",
       "dietas": [
-        "vegetariana",
-        "sem_gluten"
+        "vegetariana"
       ],
       "alergenos": [
-        "leite",
-        "ovo"
-      ],
-      "entrou_em": "2026-12-09",
-      "receita": {
-        "ingredientes": [
-          "6 huevos L",
-          "175 g de azúcar",
-          "1 litro de leche",
-          "Caramelo líquido para el molde (opcional)"
-        ],
-        "rendimento": "1 molde de 20 cm"
-      }
-    },
-    "VdKN-UtDZQE": {
-      "id": "VdKN-UtDZQE",
-      "nome": "Tortilla de patatas jugosa",
-      "titulo": "Receta de TORTILLA DE PATATAS PERFECTA Y JUGOSA Como Dani",
-      "canal": "Dani García",
-      "url": "https://www.youtube.com/watch?v=VdKN-UtDZQE",
-      "visualizacoes": 113489,
-      "publicado_em": "2024-10-16T09:00:35-07:00",
-      "duracao_min": 5,
-      "categoria": "refeicoes",
-      "dietas": [
-        "vegetariana",
-        "sem_gluten"
-      ],
-      "alergenos": [
+        "gluten",
         "ovo",
         "leite"
       ],
-      "entrou_em": "2026-12-09"
+      "entrou_em": "2026-12-21"
     },
-    "mQjp0nhYOSE": {
-      "id": "mQjp0nhYOSE",
-      "nome": "Pollo al horno jugoso",
-      "titulo": "Pollo al Horno jugoso y sabroso - Silvana Cocina",
-      "canal": "SilvanaCocina",
-      "url": "https://www.youtube.com/watch?v=mQjp0nhYOSE",
-      "visualizacoes": 88551,
-      "publicado_em": "2024-07-09T12:00:20-07:00",
-      "duracao_min": 8,
-      "categoria": "refeicoes",
-      "dietas": [
-        "proteica"
-      ],
-      "alergenos": [],
-      "entrou_em": "2026-12-09"
-    },
-    "GfaO7nPZpvU": {
-      "id": "GfaO7nPZpvU",
-      "nome": "Flan de 2 ingredientes",
-      "titulo": "Cómo Hacer FLAN FACIL ¡Solo 2 Ingredientes!",
-      "canal": "LA COCINA DE LILA",
-      "url": "https://www.youtube.com/watch?v=GfaO7nPZpvU",
-      "visualizacoes": 16047,
-      "publicado_em": "2026-10-14T07:30:02-07:00",
-      "duracao_min": 2,
-      "categoria": "doces",
-      "dietas": [
-        "vegetariana",
-        "sem_gluten"
-      ],
-      "alergenos": [
-        "leite",
-        "ovo"
-      ],
-      "entrou_em": "2026-12-09",
-      "receita": {
-        "ingredientes": [
-          "4 huevos (talla M)",
-          "500 g de leche condensada",
-          "Caramelo líquido"
-        ]
-      }
-    },
-    "yDI9xSp61Gs": {
-      "id": "yDI9xSp61Gs",
-      "nome": "Pollo al horno fácil",
-      "titulo": "Pollo al horno fácil, jugoso y sabroso - Mr Wagyu",
-      "canal": "Mr. Wagyu Cl",
-      "url": "https://www.youtube.com/watch?v=yDI9xSp61Gs",
-      "visualizacoes": 24197,
-      "publicado_em": "2025-12-23T13:01:12-08:00",
-      "duracao_min": 16,
-      "categoria": "refeicoes",
-      "dietas": [
-        "proteica"
-      ],
-      "alergenos": [],
-      "entrou_em": "2026-12-09"
-    },
-    "eAHteHuo6ug": {
-      "id": "eAHteHuo6ug",
-      "nome": "Tortilla de patatas con cebolla",
-      "titulo": "La Mejor Tortilla de Patatas 🥔 Receta Española Fácil y Jugosa",
-      "canal": "Hay Recetas",
-      "url": "https://www.youtube.com/watch?v=eAHteHuo6ug",
-      "visualizacoes": 901,
-      "publicado_em": "2026-03-08T04:16:50-07:00",
-      "duracao_min": 2,
-      "categoria": "refeicoes",
-      "dietas": [
-        "vegetariana",
-        "sem_gluten",
-        "sem_lactose"
-      ],
-      "alergenos": [
-        "ovo"
-      ],
-      "entrou_em": "2026-12-09",
-      "receita": {
-        "ingredientes": [
-          "600 g de patatas",
-          "6 huevos",
-          "120 g de cebolla (opcional)",
-          "8 g de sal",
-          "250 ml de aceite de oliva"
-        ]
-      }
-    },
-    "80YAwM--RkU": {
-      "id": "80YAwM--RkU",
-      "nome": "Tortilla de repollo sin harina",
-      "titulo": "¡Solo 4 INGREDIENTES, Bajo en Carbohidratos y Sin Harina! Delicioso, Fácil y Rápido (Low Carb)",
-      "canal": "Patricia Leite Nutrición Deliciosa",
-      "url": "https://www.youtube.com/watch?v=80YAwM--RkU",
-      "visualizacoes": 15466,
-      "publicado_em": "2026-02-03T11:40:09-08:00",
-      "duracao_min": 6,
-      "categoria": "refeicoes",
-      "dietas": [
-        "low_carb",
-        "vegetariana",
-        "sem_gluten"
-      ],
-      "alergenos": [
-        "ovo",
-        "leite"
-      ],
-      "entrou_em": "2026-12-09",
-      "receita": {
-        "ingredientes": [
-          "1 taza de repollo finamente picado",
-          "1/2 cucharada de aceite de oliva",
-          "1/4 de cebolla",
-          "Sal, pimienta negra y pimentón al gusto",
-          "2 huevos",
-          "50 g de queso mozzarella"
-        ]
-      }
-    },
-    "3CiRfkwS8Yg": {
-      "id": "3CiRfkwS8Yg",
-      "nome": "Flan casero al baño maría",
-      "titulo": "Te enseño mi receta de FLAN CASERO FÁCIL Y RÁPIDO",
-      "canal": "Natalí sosa.",
-      "url": "https://www.youtube.com/watch?v=3CiRfkwS8Yg",
-      "visualizacoes": 51459,
-      "publicado_em": "2025-02-09T14:00:01-08:00",
-      "duracao_min": 5,
-      "categoria": "doces",
-      "dietas": [
-        "vegetariana",
-        "sem_gluten"
-      ],
-      "alergenos": [
-        "leite",
-        "ovo"
-      ],
-      "entrou_em": "2026-12-09",
-      "receita": {
-        "ingredientes": [
-          "6 cucharadas de azúcar (caramelo)",
-          "6 huevos",
-          "150 g de azúcar",
-          "Esencia de vainilla",
-          "1 litro de leche"
-        ]
-      }
-    },
-    "ia0Q5IAftOM": {
-      "id": "ia0Q5IAftOM",
-      "nome": "Bizcocho de mandarina vegano sin gluten",
-      "titulo": "BIZCOCHO SIN GLUTEN, Recetas Vegana y fácil | Veganamente",
-      "canal": "Veganamente",
-      "url": "https://www.youtube.com/watch?v=ia0Q5IAftOM",
-      "visualizacoes": 12245,
-      "publicado_em": "2020-03-19T10:00:17-07:00",
+    "yb1XQukPDjQ": {
+      "id": "yb1XQukPDjQ",
+      "nome": "Bizcochuelo casero (torta 1234)",
+      "titulo": "BIZCOCHUELO CASERO | Esponjoso, Fácil y Económico | TORTA 1234",
+      "canal": "La Casita Cocina",
+      "url": "https://www.youtube.com/watch?v=yb1XQukPDjQ",
+      "visualizacoes": 10866676,
+      "publicado_em": "2020-10-30",
       "duracao_min": 4,
       "categoria": "bolos",
       "dietas": [
-        "vegana",
-        "sem_gluten",
-        "sem_lactose"
+        "vegetariana"
       ],
       "alergenos": [
-        "soja"
-      ],
-      "entrou_em": "2026-12-09",
-      "receita": {
-        "ingredientes": [
-          "170 g de harina de garbanzo",
-          "3 mandarinas",
-          "175 g de azúcar",
-          "100 g de aceite de girasol",
-          "1 sobre de levadura",
-          "1 yogur natural de soja sin azúcar",
-          "1 pizca de sal"
-        ]
-      }
-    },
-    "8M1dosLoEXg": {
-      "id": "8M1dosLoEXg",
-      "nome": "Pizza keto",
-      "titulo": "KETO PIZZA - LA RECETA MÁS FÁCIL Y BAJA EN CARBOHIDRATOS 🤯👌",
-      "canal": "Keto con Laura",
-      "url": "https://www.youtube.com/watch?v=8M1dosLoEXg",
-      "visualizacoes": 108783,
-      "publicado_em": "2020-08-21T01:47:05-07:00",
-      "duracao_min": 2,
-      "categoria": "salgados",
-      "dietas": [
-        "low_carb",
-        "vegetariana",
-        "sem_gluten"
-      ],
-      "alergenos": [
+        "gluten",
         "leite",
-        "ovo",
-        "castanhas"
+        "ovo"
       ],
-      "entrou_em": "2026-12-09",
+      "entrou_em": "2026-12-21",
       "receita": {
         "ingredientes": [
-          "150 g de mozzarella rallada",
-          "15 g de queso crema",
-          "60 g de harina de almendra",
-          "1 huevo",
-          "Especias: orégano, ajo y sal"
-        ]
+          "1 taza de leche (250 cc)",
+          "2 tazas de azúcar (400 g)",
+          "3 tazas de harina leudante (380 g)",
+          "4 huevos",
+          "esencia de vainilla, ralladura de limón o naranja para dar sabor"
+        ],
+        "rendimento": "1 molde de 26 cm"
       }
     },
-    "n5JbobVXpdg": {
-      "id": "n5JbobVXpdg",
-      "nome": "Croquetas veganas de setas",
-      "titulo": "CROQUETAS VEGANAS sin gluten | Receta FÁCIL y RÁPIDA apta para TORPES",
-      "canal": "La pasta no engorda",
-      "url": "https://www.youtube.com/watch?v=n5JbobVXpdg",
-      "visualizacoes": 4796,
-      "publicado_em": "2022-03-27T07:37:57-07:00",
-      "duracao_min": 14,
-      "categoria": "salgados",
+    "PC-MMXfyie8": {
+      "id": "PC-MMXfyie8",
+      "nome": "Pastel simple y barato en cuatro minutos",
+      "titulo": "Hice el pastel más simple y barato del mundo en cuatro minutos",
+      "canal": "Es Delicioso",
+      "url": "https://www.youtube.com/watch?v=PC-MMXfyie8",
+      "visualizacoes": 1234134,
+      "publicado_em": "2025-07-01",
+      "duracao_min": 3,
+      "categoria": "bolos",
       "dietas": [
-        "vegana",
-        "sem_gluten"
+        "vegetariana"
       ],
       "alergenos": [
-        "soja"
+        "gluten",
+        "ovo"
       ],
-      "entrou_em": "2026-12-09",
+      "entrou_em": "2026-12-21"
+    },
+    "v8F6yJt1ULo": {
+      "id": "v8F6yJt1ULo",
+      "nome": "Pan casero fácil con corteza crujiente",
+      "titulo": "Pan Casero fácil de hacer | Corteza crujiente y Miga esponjosa",
+      "canal": "Cocina Para Todos",
+      "url": "https://www.youtube.com/watch?v=v8F6yJt1ULo",
+      "visualizacoes": 5941384,
+      "publicado_em": "2020-03-22",
+      "duracao_min": 9,
+      "categoria": "paes",
+      "dietas": [
+        "vegana",
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten"
+      ],
+      "entrou_em": "2026-12-21",
       "receita": {
         "ingredientes": [
-          "20 g de margarina",
-          "200 g de setas",
-          "1 cebolla mediana",
-          "20 g de queso vegano",
-          "500 ml de leche de soja",
-          "60 g de harina de arroz",
-          "4 cucharadas soperas de maicena"
+          "200 ml de agua tibia",
+          "7 g de levadura de panadero seca",
+          "400 g de harina de fuerza",
+          "30 ml de aceite",
+          "4 g de azúcar",
+          "7 g de sal"
         ]
       }
     },
-    "ezJf7kkPk9M": {
-      "id": "ezJf7kkPk9M",
-      "nome": "Tortillas keto de 3 ingredientes",
-      "titulo": "Tortillas Keto - Bajas en Carbohidratos ¡Solo 3 Ingredientes!",
-      "canal": "Las Recetas de Laura",
-      "url": "https://www.youtube.com/watch?v=ezJf7kkPk9M",
-      "visualizacoes": 171798,
-      "publicado_em": "2019-09-18T17:00:08-07:00",
+    "vVDC0wUMsBk": {
+      "id": "vVDC0wUMsBk",
+      "nome": "Pan esponjoso con solo 3 ingredientes",
+      "titulo": "PAN ESPONJOSO CON SOLO 3 INGREDIENTES",
+      "canal": "Sabor Pati",
+      "url": "https://www.youtube.com/watch?v=vVDC0wUMsBk",
+      "visualizacoes": 7440227,
+      "publicado_em": "2019-07-12",
       "duracao_min": 5,
       "categoria": "paes",
       "dietas": [
-        "low_carb",
-        "sem_gluten"
+        "vegetariana"
       ],
       "alergenos": [
-        "ovo",
-        "leite"
+        "gluten"
       ],
-      "entrou_em": "2026-12-09"
+      "entrou_em": "2026-12-21"
     },
-    "vCQmfi2Xsl8": {
-      "id": "vCQmfi2Xsl8",
-      "nome": "Waffles de avena veganos",
-      "titulo": "Waffles de avena - receta vegana (sin huevo, sin lácteos, sin trigo, sin azúcar refinada)",
-      "canal": "Regina Saludable",
-      "url": "https://www.youtube.com/watch?v=vCQmfi2Xsl8",
-      "visualizacoes": 14356,
-      "publicado_em": "2022-03-16T15:05:11-07:00",
-      "duracao_min": 4,
-      "categoria": "doces",
+    "i_a0RMJEjwU": {
+      "id": "i_a0RMJEjwU",
+      "nome": "Pan fácil sin amasar",
+      "titulo": "Pan Fácil sin Amasar (Receta de Pan Casero para Principiantes)",
+      "canal": "Cocina con Coqui",
+      "url": "https://www.youtube.com/watch?v=i_a0RMJEjwU",
+      "visualizacoes": 376793,
+      "publicado_em": "2023-03-15",
+      "duracao_min": 9,
+      "categoria": "paes",
       "dietas": [
         "vegana",
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten"
+      ],
+      "entrou_em": "2026-12-21",
+      "receita": {
+        "ingredientes": [
+          "3 vasos de harina de trigo normal (450 g)",
+          "2 cucharaditas de sal (9 g)",
+          "2 cucharaditas de levadura de panadería (5 g)",
+          "1 vaso y medio de agua tibia (330 g)"
+        ]
+      }
+    },
+    "P8xR9PMnVyo": {
+      "id": "P8xR9PMnVyo",
+      "nome": "Fajitas de pollo muy fáciles",
+      "titulo": "FAJITAS DE POLLO muy fáciles de preparar!",
+      "canal": "Rocio Recetas (El Sazón De Mi Cocina) ",
+      "url": "https://www.youtube.com/watch?v=P8xR9PMnVyo",
+      "visualizacoes": 2768094,
+      "publicado_em": "2021-11-12",
+      "duracao_min": 6,
+      "categoria": "refeicoes",
+      "dietas": [
+        "proteica",
+        "sem_lactose"
+      ],
+      "alergenos": [],
+      "entrou_em": "2026-12-21",
+      "receita": {
+        "ingredientes": [
+          "500 g de pechuga de pollo deshuesada",
+          "1/2 pimiento rojo",
+          "1/2 pimiento verde",
+          "1/2 pimiento amarillo o anaranjado",
+          "1/2 cebolla",
+          "1 ajo picado",
+          "1 cucharadita de paprika o chile molido",
+          "1/2 cucharadita de orégano",
+          "1/2 cucharadita de comino en polvo",
+          "pimienta negra molida al gusto",
+          "2/3 de cucharadita de sal",
+          "1/4 de taza de aceite",
+          "1/2 lima o limón",
+          "cilantro (opcional)"
+        ],
+        "rendimento": "3-4 porciones"
+      }
+    },
+    "7KzJTOfa9Ko": {
+      "id": "7KzJTOfa9Ko",
+      "nome": "Asado de cerdo a la naranja",
+      "titulo": "ASADO DE CERDO A LA NARANJA. Carne tierna y jugosa con salsa agridulce especial para Navidad. CARNES",
+      "canal": "La Cocina de Loli Dominguez",
+      "url": "https://www.youtube.com/watch?v=7KzJTOfa9Ko",
+      "visualizacoes": 349188,
+      "publicado_em": "2026-11-23",
+      "duracao_min": 7,
+      "categoria": "refeicoes",
+      "dietas": [
+        "proteica"
+      ],
+      "alergenos": [],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-21"
+    },
+    "jvEH11V4SFE": {
+      "id": "jvEH11V4SFE",
+      "nome": "Ensaladilla rusa fácil y rápida",
+      "titulo": "CÓMO HACER UNA ENSALADILLA RUSA FÁCIL Y RÁPIDA | EL TRUCO PARA QUE QUEDE CREMOSA",
+      "canal": "Jordi Cruz",
+      "url": "https://www.youtube.com/watch?v=jvEH11V4SFE",
+      "visualizacoes": 120304,
+      "publicado_em": "2026-12-20",
+      "duracao_min": 14,
+      "categoria": "salgados",
+      "dietas": [],
+      "alergenos": [
+        "ovo",
+        "peixe"
+      ],
+      "entrou_em": "2026-12-21"
+    },
+    "ipqE3PCisM8": {
+      "id": "ipqE3PCisM8",
+      "nome": "Salmón glaseado a la naranja para Navidad",
+      "titulo": "¡La Receta más FÁCIL de SALMÓN para NAVIDAD!",
+      "canal": "Casserola club",
+      "url": "https://www.youtube.com/watch?v=ipqE3PCisM8",
+      "visualizacoes": 23008,
+      "publicado_em": "2026-11-25",
+      "duracao_min": 3,
+      "categoria": "refeicoes",
+      "dietas": [
+        "proteica"
+      ],
+      "alergenos": [
+        "peixe"
+      ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-21"
+    },
+    "P_xAQG6urWQ": {
+      "id": "P_xAQG6urWQ",
+      "nome": "Espagueti con champiñones",
+      "titulo": "ESPAGUETI CON CHAMPIÑONES | Vicky Receta Facil",
+      "canal": "VICKY RECETA FACIL",
+      "url": "https://www.youtube.com/watch?v=P_xAQG6urWQ",
+      "visualizacoes": 73199,
+      "publicado_em": "2026-11-26",
+      "duracao_min": 10,
+      "categoria": "refeicoes",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite"
+      ],
+      "entrou_em": "2026-12-21"
+    },
+    "aCRcuUrFwR0": {
+      "id": "aCRcuUrFwR0",
+      "nome": "Pan de manzana sin horno",
+      "titulo": "PAN DE MANZANA SIN HORNO | Vicky Receta Facil",
+      "canal": "VICKY RECETA FACIL",
+      "url": "https://www.youtube.com/watch?v=aCRcuUrFwR0",
+      "visualizacoes": 50602,
+      "publicado_em": "2026-12-10",
+      "duracao_min": 11,
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ],
+      "entrou_em": "2026-12-21"
+    },
+    "1isnYC3TwYM": {
+      "id": "1isnYC3TwYM",
+      "nome": "Milanesas veganas de tres maneras",
+      "titulo": "¡Adiós a la carne! 3 formas de hacer Milanesas Veganas Fáciles",
+      "canal": "VIDA VEGANA",
+      "url": "https://www.youtube.com/watch?v=1isnYC3TwYM",
+      "visualizacoes": 380345,
+      "publicado_em": "2023-05-03",
+      "duracao_min": 13,
+      "categoria": "refeicoes",
+      "dietas": [
+        "vegana",
+        "vegetariana",
         "sem_lactose"
       ],
       "alergenos": [
         "gluten"
       ],
-      "entrou_em": "2026-12-09"
+      "entrou_em": "2026-12-21"
     },
-    "aT5pR5wngjM": {
-      "id": "aT5pR5wngjM",
-      "nome": "5 cenas keto rápidas",
-      "titulo": "5 CENAS KETO Saludables, Rápidas, y Fáciles🥗",
-      "canal": "Yovana",
-      "url": "https://www.youtube.com/watch?v=aT5pR5wngjM",
-      "visualizacoes": 137633,
-      "publicado_em": "2021-03-30T13:04:38-07:00",
-      "duracao_min": 12,
+    "DapgPBSTt1o": {
+      "id": "DapgPBSTt1o",
+      "nome": "Tacos de birria vegana",
+      "titulo": "🌮 Tacos de BIRRIA vegana | ¡Altos en proteína!",
+      "canal": "Comer Vegano",
+      "url": "https://www.youtube.com/watch?v=DapgPBSTt1o",
+      "visualizacoes": 26471,
+      "publicado_em": "2023-09-21",
+      "duracao_min": 3,
       "categoria": "refeicoes",
       "dietas": [
-        "low_carb"
+        "vegana",
+        "vegetariana",
+        "sem_lactose"
+      ],
+      "alergenos": [
+        "gluten",
+        "soja"
+      ],
+      "entrou_em": "2026-12-21"
+    },
+    "T0GoIXTAAUc": {
+      "id": "T0GoIXTAAUc",
+      "nome": "Barbacoa vegana alta en proteína",
+      "titulo": "🌮 BARBACOA VEGANA | Una versión saludable, barata y MUY alta en proteína...",
+      "canal": "Comer Vegano",
+      "url": "https://www.youtube.com/watch?v=T0GoIXTAAUc",
+      "visualizacoes": 136423,
+      "publicado_em": "2021-07-22",
+      "duracao_min": 4,
+      "categoria": "refeicoes",
+      "dietas": [
+        "vegana",
+        "vegetariana",
+        "sem_lactose"
+      ],
+      "alergenos": [
+        "soja"
+      ],
+      "entrou_em": "2026-12-21"
+    },
+    "_R2YZYI-xZs": {
+      "id": "_R2YZYI-xZs",
+      "nome": "Tortillas sin gluten solo con arroz cocido",
+      "titulo": "¡TAN SÓLO ARROZ COCIDO! TORTILLAS sin gluten y SIN HARINA con restos de arroz.",
+      "canal": "GLUTENDENCE | Cocina sin gluten",
+      "url": "https://www.youtube.com/watch?v=_R2YZYI-xZs",
+      "visualizacoes": 3275606,
+      "publicado_em": "2023-06-22",
+      "duracao_min": 6,
+      "categoria": "paes",
+      "dietas": [
+        "vegana",
+        "vegetariana",
+        "sem_gluten",
+        "sem_lactose"
+      ],
+      "alergenos": [],
+      "entrou_em": "2026-12-21",
+      "receita": {
+        "ingredientes": [
+          "1 taza de arroz redondo",
+          "2 tazas de agua",
+          "1 pizca de sal"
+        ],
+        "rendimento": "12 tortillas"
+      }
+    },
+    "VrsbELUDu1o": {
+      "id": "VrsbELUDu1o",
+      "nome": "Galletas de polenta sin TACC",
+      "titulo": "¿Tenés POLENTA? Hacé más de 27 galletas sin TACC en minutos",
+      "canal": "Soy Celíaco, No Extraterrestre",
+      "url": "https://www.youtube.com/watch?v=VrsbELUDu1o",
+      "visualizacoes": 2161711,
+      "publicado_em": "2026-09-03",
+      "duracao_min": 9,
+      "categoria": "doces",
+      "dietas": [
+        "vegana",
+        "vegetariana",
+        "sem_gluten",
+        "sem_lactose"
+      ],
+      "alergenos": [],
+      "entrou_em": "2026-12-21"
+    },
+    "6kdvOADDkvU": {
+      "id": "6kdvOADDkvU",
+      "nome": "Bizcocho de yogur sin harina",
+      "titulo": "🔥BIZCOCHO de YOGURT Sin HARINA FÁCIL SIN GLUTEN✅ Dulce Hogar Recetas 💕",
+      "canal": "Dulce Hogar Recetas",
+      "url": "https://www.youtube.com/watch?v=6kdvOADDkvU",
+      "visualizacoes": 154755,
+      "publicado_em": "2025-07-30",
+      "duracao_min": 8,
+      "categoria": "bolos",
+      "dietas": [
+        "vegetariana",
+        "sem_gluten"
       ],
       "alergenos": [
         "leite",
         "ovo"
       ],
-      "entrou_em": "2026-12-09"
+      "entrou_em": "2026-12-21"
+    },
+    "DwN1jqUk2n4": {
+      "id": "DwN1jqUk2n4",
+      "nome": "Flan keto sin azúcar",
+      "titulo": "Bien Poquitos Ingredientes Sin azucares Flan muy fácil Keto #may #keto  #postres",
+      "canal": "Recetas Con May",
+      "url": "https://www.youtube.com/watch?v=DwN1jqUk2n4",
+      "visualizacoes": 125107,
+      "publicado_em": "2024-07-24",
+      "duracao_min": 5,
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana",
+        "sem_gluten",
+        "low_carb",
+        "sem_acucar"
+      ],
+      "alergenos": [
+        "leite",
+        "ovo"
+      ],
+      "entrou_em": "2026-12-21"
+    },
+    "j0KE9C7OkUA": {
+      "id": "j0KE9C7OkUA",
+      "nome": "Pastel de chocolate keto",
+      "titulo": "TORTA PASTEL DE CHOCOLATE KETO Húmeda, Esponjosa y Saludable | Casera, Sin Azúcar y Sin Harinas",
+      "canal": "Diana Zhu",
+      "url": "https://www.youtube.com/watch?v=j0KE9C7OkUA",
+      "visualizacoes": 1594807,
+      "publicado_em": "2020-12-06",
+      "duracao_min": 6,
+      "categoria": "bolos",
+      "dietas": [
+        "vegetariana",
+        "sem_gluten",
+        "low_carb",
+        "sem_acucar"
+      ],
+      "alergenos": [
+        "ovo",
+        "leite",
+        "castanhas"
+      ],
+      "entrou_em": "2026-12-21"
     }
   }
 }

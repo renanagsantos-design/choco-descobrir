@@ -3,17 +3,28 @@
     {
       "id": "natal",
       "titulo": "Para o Natal",
-      "sub": "Clássicos da ceia, do pavê à rabanada",
+      "sub": "Clássicos da ceia, das rabanadas ao panetone",
       "itens": [
-        "KtG5yL13uBY",
-        "1tyHy9bZJgw",
-        "N7b7fiCjRag",
-        "3temRaDz_2k",
-        "STHid-QG6Pw",
-        "hzAvkuFmmNc",
-        "eqcfzaRydSs",
-        "pUTsHSgiekE",
-        "1E7Pj_t2iDM"
+        "rK5WMLYV5cI",
+        "zqqVe-EzJjE",
+        "vT8pZNZOoic",
+        "nMMne0JNlFU",
+        "SyESbxuDNXw",
+        "9cbTJE0LgXo",
+        "R-XtNy6xspw",
+        "JlkLDLbvlGo"
+      ]
+    },
+    {
+      "id": "ano_novo",
+      "titulo": "Para o Ano Novo",
+      "sub": "Arroz à grega, quiche e sobremesas para a virada",
+      "itens": [
+        "XmvTliOg9Ag",
+        "raPiBcckDh8",
+        "5Zg5u0qD88A",
+        "PB5InKM1mwg",
+        "B1U-b6NbnPA"
       ]
     },
     {
@@ -21,13 +32,13 @@
       "titulo": "Os mais vistos",
       "sub": "Receitas que milhões de pessoas já fizeram",
       "itens": [
-        "2gC3WHOOMbQ",
-        "jz4itahL_zc",
-        "cxawU3hwVfE",
-        "0DId7cgBPkk",
-        "xQU3lWKLBjA",
-        "ry0x6ofzpyk",
-        "J0stHZUEmO4"
+        "8UFrmXAy3g4",
+        "d-cpV7o5V9k",
+        "Sb867CfXCwU",
+        "dEviQEBnT4o",
+        "P-_YQwR04CQ",
+        "nAWHwvnO5SY",
+        "1bqalAv7Uhg"
       ]
     },
     {
@@ -35,11 +46,11 @@
       "titulo": "Novidades",
       "sub": "Publicadas nos últimos meses",
       "itens": [
-        "xCBm7KrGG-M",
-        "F9P-TPNLpFg",
-        "97khuMH00RU",
-        "VgTqGlKTpi0",
-        "Y9ODEi6elic"
+        "Grcq-mBut4Y",
+        "uGekBQ4Y9uE",
+        "nKwPYi6Cw3w",
+        "5q2-BV4dt_Y",
+        "Iow3eH9Eb-M"
       ]
     },
     {
@@ -47,259 +58,100 @@
       "titulo": "Leve e do seu jeito",
       "sub": "Vegano, sem glúten, low carb e com proteína",
       "itens": [
-        "amATPII00R8",
-        "CyPCDJLahlQ",
-        "30eYYuVE5C8",
-        "BBh3hVcFdD4",
-        "Uzrrv_fAoqw",
-        "d69Z3u2T3EQ",
-        "i2B1XXFUl6w",
-        "frDHhDT2Tx8"
+        "UdPWn6w-dXY",
+        "WThvrmplkyc",
+        "q0ZF9vLXHVU",
+        "pWodQF4g36w",
+        "AGhFNTeR2WE",
+        "FlwTkfUAXv0",
+        "vnlPxWR6V5Y",
+        "Ytp68B-_GTQ"
       ]
     }
   ],
   "videos": {
-    "KtG5yL13uBY": {
-      "nome": "Pavê de Natal",
-      "categoria": "doces",
-      "dietas": [
-        "vegetariana"
-      ],
-      "alergenos": [
-        "gluten",
-        "leite",
-        "ovo"
-      ],
-      "ingredientes": [
-        "3 colheres de sopa de amido de milho",
-        "1 caixinha de leite condensado (395 g)",
-        "2 a 3 gemas",
-        "500 ml de leite",
-        "1 colher de chá de essência de baunilha",
-        "1 caixinha de creme de leite (200 g)",
-        "1 xícara de leite (240 ml)",
-        "1 pacote de biscoito champagne (180 g)",
-        "200 g de chocolate em barra",
-        "1 caixinha de creme de leite (200 g)"
-      ]
-    },
-    "1tyHy9bZJgw": {
-      "nome": "Rabanada super fácil",
-      "categoria": "doces",
-      "dietas": [
-        "vegetariana"
-      ],
-      "alergenos": [
-        "gluten",
-        "leite",
-        "ovo"
-      ],
-      "ingredientes": [
-        "250 ml de leite",
-        "1/2 caixa de leite condensado",
-        "3 ovos",
-        "açúcar e canela a gosto",
-        "1 baguete ou pão francês"
-      ]
-    },
-    "N7b7fiCjRag": {
-      "nome": "Rabanada de Natal",
-      "categoria": "doces",
-      "dietas": [
-        "vegetariana"
-      ],
-      "alergenos": [
-        "gluten",
-        "leite",
-        "ovo"
-      ],
-      "ingredientes": [
-        "pão francês amanhecido a gosto",
-        "1 caixinha de leite condensado",
-        "300 ml de leite",
-        "3 ovos",
-        "1 colher de sopa de essência de baunilha",
-        "manteiga a gosto",
-        "leite em pó a gosto",
-        "açúcar e canela a gosto"
-      ]
-    },
-    "3temRaDz_2k": {
-      "nome": "Pavê de pêssego",
-      "categoria": "doces",
-      "dietas": [
-        "vegetariana"
-      ],
-      "alergenos": [
-        "gluten",
-        "leite"
-      ],
-      "ingredientes": [
-        "biscoito maisena a gosto",
-        "500 ml de leite",
-        "1 lata de pêssego",
-        "200 g de chocolate branco",
-        "1 caixinha de creme de leite",
-        "1 caixinha de leite condensado",
-        "2 colheres de sopa de amido de milho"
-      ]
-    },
-    "STHid-QG6Pw": {
-      "nome": "Salpicão de frango",
+    "rK5WMLYV5cI": {
+      "nome": "Ceia de Natal prática: lombo, farofa e torta de goiabada",
       "categoria": "refeicoes",
       "dietas": [],
       "alergenos": [
-        "leite"
-      ]
-    },
-    "hzAvkuFmmNc": {
-      "nome": "Chocotone caseiro",
-      "categoria": "paes",
-      "dietas": [
-        "vegetariana"
-      ],
-      "alergenos": [
         "gluten",
         "leite",
-        "ovo"
-      ],
-      "ingredientes": [
-        "1 ovo",
-        "1 xícara de leite ou água (240 ml)",
-        "1/2 xícara de açúcar",
-        "3 colheres de sopa de manteiga (75 g)",
-        "1 colher de sopa de essência de baunilha",
-        "1 colher de chá de essência de panetone",
-        "1 colher de chá de essência de rum",
-        "1 colher de sopa de fermento biológico seco (10 g)",
-        "3 e 1/2 xícaras de farinha de trigo (490 g)",
-        "1 xícara de gotas de chocolate (90 g)"
-      ]
-    },
-    "eqcfzaRydSs": {
-      "nome": "Salpicão vegano",
-      "categoria": "refeicoes",
-      "dietas": [
-        "vegana",
-        "vegetariana",
-        "sem_gluten",
-        "sem_lactose"
-      ],
-      "alergenos": [],
-      "ingredientes": [
-        "3 batatas médias cozidas",
-        "1/2 brócolis cozido no vapor",
-        "1 cenoura crua ralada",
-        "5 rodelas de palmito em tiras",
-        "azeitonas verdes a gosto",
-        "50 g de uva-passa preta",
-        "3/4 de xícara de semente de girassol",
-        "1 xícara de água gelada",
-        "suco de 1 limão pequeno",
-        "50 ml de azeite",
-        "3/4 de batata cozida e gelada",
-        "sal a gosto"
-      ]
-    },
-    "pUTsHSgiekE": {
-      "nome": "Sobremesa gelada de morango",
-      "categoria": "doces",
-      "dietas": [
-        "sem_gluten"
-      ],
-      "alergenos": [
-        "leite"
-      ],
-      "ingredientes": [
-        "1/2 caixa de leite condensado (200 g)",
-        "300 ml de leite integral",
-        "3 colheres de sopa de amido de milho",
-        "1 caixa de creme de leite (200 g)",
-        "200 g de leite em pó",
-        "2 gelatinas de morango (40 g)",
-        "200 ml de água fervente",
-        "200 ml de água fria",
-        "200 g de morango"
-      ]
-    },
-    "1E7Pj_t2iDM": {
-      "nome": "Panetone sem glúten e sem lactose",
-      "categoria": "paes",
-      "dietas": [
-        "sem_gluten",
-        "sem_lactose"
-      ],
-      "alergenos": []
-    },
-    "2gC3WHOOMbQ": {
-      "nome": "Pão caseiro fofinho",
-      "categoria": "paes",
-      "dietas": [
-        "vegetariana"
-      ],
-      "alergenos": [
-        "gluten",
-        "leite",
-        "ovo"
-      ],
-      "rendimento": "1 forma de 22 cm",
-      "ingredientes": [
-        "2 ovos",
-        "4 colheres de sopa de açúcar",
-        "1 colher de sopa rasa de sal",
-        "1 xícara de água (240 ml)",
-        "1 xícara de leite (240 ml)",
-        "1 xícara de óleo (240 ml)",
-        "1 kg de farinha de trigo",
-        "1 colher de sopa de fermento biológico seco (10 g)"
-      ]
-    },
-    "jz4itahL_zc": {
-      "nome": "Omelete de repolho no forno",
-      "categoria": "refeicoes",
-      "dietas": [
-        "low_carb",
-        "sem_gluten"
-      ],
-      "alergenos": [
         "ovo",
-        "leite",
-        "peixe"
+        "castanhas"
+      ],
+      "ocasiao": "natal"
+    },
+    "zqqVe-EzJjE": {
+      "nome": "Sobremesa cremosa de Ninho trufado",
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "leite"
       ],
       "ingredientes": [
-        "3 ovos",
-        "3 colheres de sopa de creme de leite",
-        "200 g de repolho",
-        "molho de tomate a gosto",
-        "atum a gosto",
-        "mussarela a gosto",
-        "tomate a gosto",
-        "temperos a gosto"
+        "1 caixinha de leite condensado",
+        "1 caixinha de creme de leite",
+        "4 colheres de sopa de leite em pó",
+        "200 ml de chantilly",
+        "Ganache: 200 g de chocolate ao leite",
+        "Ganache: 1 caixinha de creme de leite"
       ]
     },
-    "cxawU3hwVfE": {
-      "nome": "Pudim de leite condensado",
+    "vT8pZNZOoic": {
+      "nome": "Manjar de coco com calda de ameixa",
       "categoria": "doces",
       "dietas": [
         "vegetariana",
         "sem_gluten"
       ],
       "alergenos": [
-        "leite",
-        "ovo"
+        "leite"
       ],
       "ingredientes": [
-        "450 ml de leite",
+        "1 litro de leite",
         "1 caixinha de leite condensado",
-        "2 ovos",
-        "4 gemas",
-        "1 xícara de açúcar",
-        "1/2 xícara de água"
+        "1 caixinha de creme de leite",
+        "70 g de coco ralado",
+        "100 g de amido de milho",
+        "1 vidro de leite de coco",
+        "Calda: 1 pacote de ameixa sem caroço",
+        "Calda: 1/2 xícara de açúcar",
+        "Calda: 1/3 de xícara de vinho tinto",
+        "Calda: 1/2 xícara de água"
       ]
     },
-    "0DId7cgBPkk": {
-      "nome": "Bolo de cenoura com chocolate",
-      "categoria": "bolos",
+    "nMMne0JNlFU": {
+      "nome": "Taça de Sonho de Valsa",
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo",
+        "castanhas",
+        "soja"
+      ]
+    },
+    "SyESbxuDNXw": {
+      "nome": "Rabanada de pão de forma",
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ]
+    },
+    "9cbTJE0LgXo": {
+      "nome": "Rabanada tradicional",
+      "categoria": "doces",
       "dietas": [
         "vegetariana"
       ],
@@ -309,19 +161,15 @@
         "ovo"
       ],
       "ingredientes": [
-        "2 cenouras médias",
-        "1 xícara de óleo",
-        "2 xícaras de açúcar",
-        "2 xícaras de farinha de trigo",
+        "pães amanhecidos",
         "4 ovos",
-        "1 colher de sopa de fermento em pó",
-        "200 g de chocolate ao leite",
-        "200 g de creme de leite",
-        "30 ml de água"
+        "250 ml de água",
+        "1 caixinha de leite condensado",
+        "1 colher de sopa de essência de baunilha"
       ]
     },
-    "xQU3lWKLBjA": {
-      "nome": "Pãozinho caseiro de padaria",
+    "R-XtNy6xspw": {
+      "nome": "Chocotone caseiro sem sovar",
       "categoria": "paes",
       "dietas": [
         "vegetariana"
@@ -333,37 +181,326 @@
       ],
       "ingredientes": [
         "800 g de farinha de trigo",
+        "3 colheres de sopa de margarina ou manteiga",
+        "120 g de açúcar",
         "300 ml de leite",
-        "1 ovo",
-        "100 ml de óleo",
-        "3 colheres de sopa de açúcar",
+        "3 ovos",
+        "2 gemas",
         "1 pacote de fermento biológico seco",
-        "1/2 colher de sopa rasa de sal"
+        "250 g de gotas de chocolate",
+        "1 colher de sopa de essência de panetone"
       ]
     },
-    "ry0x6ofzpyk": {
-      "nome": "Torta de frango fit",
-      "categoria": "salgados",
+    "JlkLDLbvlGo": {
+      "nome": "Panetone caseiro macio",
+      "categoria": "paes",
       "dietas": [
-        "proteica",
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ]
+    },
+    "XmvTliOg9Ag": {
+      "nome": "Arroz à grega de Natal e Ano Novo",
+      "categoria": "refeicoes",
+      "dietas": [],
+      "alergenos": [],
+      "ocasiao": "ano_novo"
+    },
+    "raPiBcckDh8": {
+      "nome": "Arroz à grega colorido",
+      "categoria": "refeicoes",
+      "dietas": [],
+      "alergenos": [],
+      "ocasiao": "ano_novo",
+      "ingredientes": [
+        "400 g de bacon",
+        "6 dentes de alho",
+        "1 cebola",
+        "salsinha e cebolinha",
+        "1/2 pimentão amarelo",
+        "1/2 pimentão verde",
+        "1/2 pimentão vermelho",
+        "4 xícaras de arroz branco",
+        "1 cenoura",
+        "1 lata de milho verde",
+        "ervilha a gosto"
+      ]
+    },
+    "5Zg5u0qD88A": {
+      "nome": "Quiche de atum para a ceia",
+      "categoria": "salgados",
+      "dietas": [],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo",
+        "peixe"
+      ],
+      "ocasiao": "ano_novo",
+      "ingredientes": [
+        "Massa: 200 g de margarina",
+        "Massa: 2 ovos",
+        "Massa: 100 ml de água",
+        "Massa: 1/2 colher de sopa de sal",
+        "Massa: 500 g de farinha de trigo",
+        "Recheio: 1 cebola",
+        "Recheio: 3 tomates",
+        "Recheio: 3 latas de atum",
+        "Recheio: 150 g de azeitonas",
+        "Recheio: 2 caixinhas de creme de leite",
+        "Recheio: 3 ovos",
+        "Recheio: 2 copos de requeijão",
+        "Recheio: 200 g de queijo ralado"
+      ]
+    },
+    "PB5InKM1mwg": {
+      "nome": "Sobremesa gelada de coco e abacaxi",
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana",
         "sem_gluten"
+      ],
+      "alergenos": [
+        "leite"
+      ],
+      "ocasiao": "ano_novo",
+      "ingredientes": [
+        "1 caixinha de leite condensado",
+        "2 caixinhas de creme de leite",
+        "1 pacotinho de suco sabor abacaxi",
+        "100 g de coco ralado"
+      ]
+    },
+    "B1U-b6NbnPA": {
+      "nome": "Sobremesa de gelatina colorida",
+      "categoria": "doces",
+      "dietas": [],
+      "alergenos": [
+        "leite"
+      ],
+      "ocasiao": "ano_novo"
+    },
+    "8UFrmXAy3g4": {
+      "nome": "Bolo simples de 4 minutos",
+      "categoria": "bolos",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "ovo"
+      ],
+      "ingredientes": [
+        "3 ovos",
+        "1 e 1/2 xícara de açúcar",
+        "1/2 xícara de óleo",
+        "1 colher de chá de essência de baunilha",
+        "1 xícara de água",
+        "1 e 1/2 xícara de farinha de trigo",
+        "1 colher de sopa de fermento em pó"
+      ]
+    },
+    "d-cpV7o5V9k": {
+      "nome": "Bolo simples e fofinho",
+      "categoria": "bolos",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ],
+      "ingredientes": [
+        "3 ovos",
+        "1 e 1/3 xícara de açúcar",
+        "1/2 xícara de óleo",
+        "1 pitada de sal",
+        "1 colher de chá de essência de baunilha",
+        "1 e 1/3 xícara de farinha de trigo",
+        "1 colher de sopa de fermento em pó",
+        "2/3 xícara de leite"
+      ]
+    },
+    "Sb867CfXCwU": {
+      "nome": "Bolo de 5 copos",
+      "categoria": "bolos",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "ovo",
+        "leite"
+      ]
+    },
+    "dEviQEBnT4o": {
+      "nome": "Pão caseiro simples da Lu",
+      "categoria": "paes",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "ovo"
+      ]
+    },
+    "P-_YQwR04CQ": {
+      "nome": "Pão caseiro econômico",
+      "categoria": "paes",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "ovo"
+      ],
+      "rendimento": "2 pães",
+      "ingredientes": [
+        "1 ovo",
+        "3 colheres de sopa de açúcar",
+        "1 colher de café de sal",
+        "1/2 xícara de óleo",
+        "1 e 1/2 xícara de água",
+        "5 xícaras de farinha de trigo",
+        "1 colher de sopa de fermento biológico seco"
+      ]
+    },
+    "nAWHwvnO5SY": {
+      "nome": "Pão caseiro para iniciantes",
+      "categoria": "paes",
+      "dietas": [
+        "vegana"
+      ],
+      "alergenos": [
+        "gluten"
+      ],
+      "ingredientes": [
+        "360 g (3 xícaras) de farinha de trigo",
+        "230 g (1 xícara) de água",
+        "4 g (1/2 sachê) de fermento biológico seco instantâneo",
+        "7 g (1/2 colher de sopa) de sal"
+      ]
+    },
+    "1bqalAv7Uhg": {
+      "nome": "Frango cremoso com ovos",
+      "categoria": "refeicoes",
+      "dietas": [
+        "proteica"
       ],
       "alergenos": [
         "ovo",
         "leite"
+      ]
+    },
+    "Grcq-mBut4Y": {
+      "nome": "Sobremesa de morango com creme de nata e suspiros",
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "leite",
+        "ovo"
+      ],
+      "ingredientes": [
+        "600 g de nata",
+        "1 lata de leite condensado",
+        "1 xícara de leite em pó",
+        "1 kg de morangos",
+        "300 g de suspiros"
+      ]
+    },
+    "uGekBQ4Y9uE": {
+      "nome": "Tilápia assada com legumes",
+      "categoria": "refeicoes",
+      "dietas": [
+        "proteica"
+      ],
+      "alergenos": [
+        "peixe",
+        "ovo"
+      ]
+    },
+    "nKwPYi6Cw3w": {
+      "nome": "Panetone de liquidificador",
+      "categoria": "paes",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
       ],
       "ingredientes": [
         "3 ovos",
-        "200 g de frango desfiado",
-        "100 g de creme de ricota ou cottage",
-        "100 g de tapioca",
-        "80 g de milho verde",
-        "1/2 xícara de cebolinha picada",
-        "sal e pimenta a gosto"
+        "120 g de manteiga",
+        "1 xícara de água morna",
+        "10 g de fermento biológico seco",
+        "120 g de açúcar",
+        "1 colher de sopa de essência de panetone",
+        "3 xícaras de farinha de trigo",
+        "100 g de frutas cristalizadas",
+        "100 g de uvas-passas"
       ]
     },
-    "J0stHZUEmO4": {
-      "nome": "Almoço vegano do dia a dia",
+    "5q2-BV4dt_Y": {
+      "nome": "Gelado de abacaxi trufado",
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana",
+        "sem_gluten"
+      ],
+      "alergenos": [
+        "leite"
+      ],
+      "ingredientes": [
+        "1 abacaxi picado",
+        "1 xícara de açúcar",
+        "Creme: 2 caixinhas de leite condensado",
+        "Creme: 4 caixinhas de creme de leite",
+        "Creme: 200 ml de chantilly gelado",
+        "Ganache: 200 g de chocolate branco",
+        "Ganache: 1 caixinha de creme de leite"
+      ]
+    },
+    "Iow3eH9Eb-M": {
+      "nome": "Bolo de uva com creme de confeiteiro",
+      "categoria": "bolos",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ]
+    },
+    "UdPWn6w-dXY": {
+      "nome": "Brigadeiro vegano de inhame",
+      "categoria": "doces",
+      "dietas": [
+        "vegana",
+        "vegetariana",
+        "sem_gluten",
+        "sem_lactose"
+      ],
+      "alergenos": [],
+      "ingredientes": [
+        "250 g de inhame cozido e descascado",
+        "100 g de açúcar para achocolatado ou 150 g de açúcar para cacau em pó",
+        "130 g de água morna",
+        "50 g de chocolate em pó",
+        "50 g de manteiga vegana ou óleo de coco"
+      ]
+    },
+    "WThvrmplkyc": {
+      "nome": "Risoto vegano de abóbora e cogumelos",
       "categoria": "refeicoes",
       "dietas": [
         "vegana",
@@ -372,124 +509,20 @@
       ],
       "alergenos": []
     },
-    "xCBm7KrGG-M": {
-      "nome": "Ceia de Natal econômica para dois",
-      "categoria": "refeicoes",
-      "dietas": [],
-      "alergenos": [
-        "leite",
-        "ovo"
-      ],
-      "ocasiao": "natal"
-    },
-    "F9P-TPNLpFg": {
-      "nome": "Tarte de pudim com bolacha",
-      "categoria": "doces",
-      "dietas": [
-        "vegetariana"
-      ],
-      "alergenos": [
-        "gluten",
-        "leite",
-        "ovo",
-        "castanhas"
-      ],
-      "ingredientes": [
-        "200 g de bolacha maria",
-        "50 g de amêndoa moída",
-        "50 g de manteiga",
-        "2 pacotes de pudim flan",
-        "2 ovos",
-        "500 ml de leite",
-        "8 colheres de sopa de açúcar",
-        "2 colheres de sopa de amido de milho",
-        "200 ml de creme de leite fresco"
-      ]
-    },
-    "97khuMH00RU": {
-      "nome": "Gelatina cremosa de 2 ingredientes",
-      "categoria": "doces",
-      "dietas": [
-        "sem_gluten"
-      ],
-      "alergenos": [
-        "leite"
-      ],
-      "ingredientes": [
-        "2 caixas de gelatina vermelha",
-        "2 caixas de gelatina amarela",
-        "400 ml de água quente",
-        "600 ml de leite"
-      ]
-    },
-    "VgTqGlKTpi0": {
-      "nome": "Cheesecake de iogurte rápido",
-      "categoria": "bolos",
-      "dietas": [
-        "vegetariana"
-      ],
-      "alergenos": [
-        "gluten",
-        "leite",
-        "ovo"
-      ],
-      "ingredientes": [
-        "150 g de bolacha maria",
-        "50 g de manteiga",
-        "250 g de iogurte grego",
-        "160 g de açúcar",
-        "400 ml de creme de leite fresco",
-        "4 ovos",
-        "2 colheres de sopa de amido de milho",
-        "1 colher de sopa de extrato de baunilha"
-      ]
-    },
-    "Y9ODEi6elic": {
-      "nome": "Pavê de chocolate e limão",
-      "categoria": "doces",
-      "dietas": [
-        "vegetariana"
-      ],
-      "alergenos": [
-        "gluten",
-        "leite",
-        "ovo"
-      ],
-      "ingredientes": [
-        "1 bolo pronto de chocolate (300 g)",
-        "1 caixa de leite condensado",
-        "1 caixinha de creme de leite",
-        "100 ml de suco de limão",
-        "6 potes de sobremesa láctea de chocolate",
-        "200 g de chocolate meio amargo"
-      ]
-    },
-    "amATPII00R8": {
-      "nome": "Torta de grão-de-bico",
+    "q0ZF9vLXHVU": {
+      "nome": "Estrogonofe de grão-de-bico vegano",
       "categoria": "refeicoes",
       "dietas": [
         "vegana",
         "vegetariana",
-        "sem_gluten",
-        "sem_lactose",
-        "proteica"
+        "sem_lactose"
       ],
-      "alergenos": [],
-      "ingredientes": [
-        "1 e 1/4 xícara de farinha de grão-de-bico",
-        "1/2 colher de chá de bicarbonato de sódio",
-        "1/2 colher de chá de sal",
-        "1 cenoura média ralada",
-        "2 tomates pequenos em cubos",
-        "1/2 xícara de ervas frescas",
-        "1 dente de alho pequeno",
-        "1 e 1/2 xícara de água",
-        "1/2 colher de sopa de azeite",
-        "1 colher de sopa de suco de limão"
+      "alergenos": [
+        "soja"
       ]
     },
-    "CyPCDJLahlQ": {
-      "nome": "Pão de frigideira sem ovo, leite e glúten",
+    "pWodQF4g36w": {
+      "nome": "Piadina sem glúten",
       "categoria": "paes",
       "dietas": [
         "vegana",
@@ -498,46 +531,37 @@
         "sem_lactose"
       ],
       "alergenos": [],
+      "rendimento": "1 piadina de 22 cm",
       "ingredientes": [
-        "40 g de farinha sem glúten",
-        "10 g de farinha de grão-de-bico",
-        "1 colher de chá de azeite",
-        "1 colher de chá de farinha de linhaça",
-        "1 colher de chá de fermento químico",
-        "1/2 xícara de água ou leite vegetal",
-        "1 pitada de sal"
+        "40 g (5 colheres) de farinha de arroz",
+        "10 g (1 1/2 colher) de farinha de grão-de-bico",
+        "1 g (1/4 colher de chá) de sal",
+        "50 g (3 1/2 colheres) de água",
+        "2,5 g (1/2 colher de chá) de azeite"
       ]
     },
-    "30eYYuVE5C8": {
-      "nome": "Moqueca vegana com arroz de coco",
-      "categoria": "refeicoes",
+    "AGhFNTeR2WE": {
+      "nome": "Pão sem glúten fácil",
+      "categoria": "paes",
       "dietas": [
-        "vegana",
+        "sem_gluten"
+      ],
+      "alergenos": []
+    },
+    "FlwTkfUAXv0": {
+      "nome": "Bolo de chocolate sem glúten e sem lactose",
+      "categoria": "bolos",
+      "dietas": [
         "vegetariana",
+        "sem_gluten",
         "sem_lactose"
       ],
-      "alergenos": [],
-      "ingredientes": [
-        "500 g de palmito em rodelas",
-        "1 pimentão verde",
-        "1 pimentão vermelho",
-        "1 pimentão amarelo",
-        "2 cebolas",
-        "50 ml de azeite de dendê",
-        "50 ml de azeite",
-        "100 g de cheiro-verde",
-        "1 l de leite de coco",
-        "2 bananas-da-terra",
-        "sal a gosto",
-        "1 xícara de arroz",
-        "2 dentes de alho",
-        "20 ml de azeite",
-        "2 e 1/2 xícaras de água",
-        "200 g de coco fresco ralado"
+      "alergenos": [
+        "ovo"
       ]
     },
-    "BBh3hVcFdD4": {
-      "nome": "Jantar de abóbora e frango no micro-ondas",
+    "vnlPxWR6V5Y": {
+      "nome": "Massa de frango e mussarela low carb",
       "categoria": "refeicoes",
       "dietas": [
         "low_carb",
@@ -545,98 +569,23 @@
         "sem_gluten"
       ],
       "alergenos": [
-        "ovo"
-      ],
-      "rendimento": "1 porção",
-      "ingredientes": [
-        "200 g de abóbora cozida",
-        "100 g de frango cozido e desfiado",
-        "1 ovo",
-        "páprica, alho em pó e sal a gosto"
-      ]
-    },
-    "Uzrrv_fAoqw": {
-      "nome": "Torta de chuchu sem farinha",
-      "categoria": "refeicoes",
-      "dietas": [
-        "low_carb",
-        "vegetariana",
-        "sem_gluten",
-        "proteica"
-      ],
-      "alergenos": [
-        "ovo",
         "leite"
       ],
-      "rendimento": "2 porções",
       "ingredientes": [
-        "1 chuchu",
-        "1 cenoura",
-        "1 colher de café de sal",
-        "3 ovos",
-        "1/3 de xícara de queijo ralado",
-        "1/2 xícara de ricota",
-        "páprica, pimenta e orégano a gosto"
+        "200 g de mussarela",
+        "200 g de frango cozido",
+        "Recheio: tomate, azeitona e palmito picados"
       ]
     },
-    "d69Z3u2T3EQ": {
-      "nome": "Bolinho de frango com batata-doce",
+    "Ytp68B-_GTQ": {
+      "nome": "Torta salgada de frango sem glúten e sem lactose",
       "categoria": "salgados",
       "dietas": [
-        "proteica",
         "sem_gluten",
-        "low_carb"
+        "sem_lactose"
       ],
       "alergenos": [
-        "leite"
-      ],
-      "rendimento": "6 unidades",
-      "ingredientes": [
-        "200 g de frango cozido",
-        "200 g de batata-doce cozida",
-        "1 colher de sopa de azeite",
-        "6 colheres de chá de cream cheese",
-        "sal, alho desidratado e páprica a gosto",
-        "orégano a gosto"
-      ]
-    },
-    "i2B1XXFUl6w": {
-      "nome": "Bolo de cenoura fit sem açúcar",
-      "categoria": "bolos",
-      "dietas": [
-        "vegetariana",
-        "sem_acucar"
-      ],
-      "alergenos": [
-        "ovo",
-        "gluten"
-      ],
-      "ingredientes": [
-        "4 ovos",
-        "2 xícaras de farinha de aveia",
-        "4 colheres de adoçante natural ou mel",
-        "2 colheres de azeite",
-        "1 cenoura grande",
-        "1 colher de fermento",
-        "1 barra de chocolate 70%"
-      ]
-    },
-    "frDHhDT2Tx8": {
-      "nome": "Pão de queijo de frigideira",
-      "categoria": "paes",
-      "dietas": [
-        "vegetariana",
-        "sem_gluten"
-      ],
-      "alergenos": [
-        "ovo",
-        "leite"
-      ],
-      "ingredientes": [
-        "1 ovo",
-        "3 colheres de sopa de tapioca",
-        "2 colheres de sopa de requeijão ou cream cheese",
-        "2 colheres de chá de queijo ralado"
+        "ovo"
       ]
     }
   }

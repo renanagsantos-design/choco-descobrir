@@ -1,35 +1,51 @@
 {
   "versao": 1,
   "idioma": "fr",
-  "gerado_em": "2026-12-09T15:00:00.000Z",
+  "gerado_em": "2026-12-21T10:07:26.040Z",
   "prateleiras": [
     {
       "id": "natal",
       "titulo": "Pour Noël",
-      "sub": "Bûches et apéritifs des fêtes",
+      "sub": "Bûches, biscuits et desserts de fête",
       "ocasiao": "natal",
       "ate": "2026-12-26",
       "itens": [
-        "zrlJbCma31Q",
-        "gBr4woYENCk",
-        "tZNLEY-ns4Q",
-        "wJ9I3jccZ7M",
-        "MEliwQS3kPo",
-        "mJ8brkV86Pk",
-        "OCvtlqmXucs",
-        "mxlI2XCMFMY"
+        "0yVOub4EvmU",
+        "aOzSCe7QFSY",
+        "24poi3cl8S8",
+        "p4Q-Zmk8Ea0",
+        "HzPmlHtP1EY",
+        "XM-Zreguejw",
+        "LnzZpeFmwNs",
+        "YOOd4gfEoSM"
+      ]
+    },
+    {
+      "id": "ano_novo",
+      "titulo": "Pour le Nouvel An",
+      "sub": "Apéros et entrées pour le réveillon",
+      "ocasiao": "ano_novo",
+      "ate": "2027-01-02",
+      "itens": [
+        "aBPU_xoLPnw",
+        "TRwvcKJHxhc",
+        "X1NTTylVXBE",
+        "em9V9uifuqI",
+        "8E64sfuJ8RU"
       ]
     },
     {
       "id": "mais-vistos",
       "titulo": "Les plus vues",
-      "sub": "Des recettes que des millions de personnes ont faites",
+      "sub": "Des recettes que des millions de personnes ont déjà faites",
       "itens": [
-        "qwCoQO8Mu18",
-        "Sq9dq4neUQI",
-        "NDFccN9oPsY",
-        "0yF-vNDCtA8",
-        "2HTo8QUHFSk"
+        "3q0Le6YwOAk",
+        "OaHhTJdb5iQ",
+        "s4Z-QSshtWI",
+        "_sqtzcB9SIk",
+        "47Pw_P_RMdg",
+        "TGMEIKTF40Y",
+        "hBT_fFTjmck"
       ]
     },
     {
@@ -37,139 +53,101 @@
       "titulo": "Nouveautés",
       "sub": "Publiées ces derniers mois",
       "itens": [
-        "FXcVMBJvtPw",
-        "Cqbbf9yzDh4",
-        "9wYKyZGn8Kc",
-        "ALZaW9EFp8s",
-        "RjnpUeOJzBQ"
+        "it8k7gw_ncI",
+        "qxI2HKeDSuc",
+        "m_YJnTSoFTE",
+        "kNfKd7d6zfs",
+        "f-PCP9pMNto"
       ]
     },
     {
       "id": "leve",
       "titulo": "Léger et à votre façon",
-      "sub": "Végétarien, vegan et sans gluten",
+      "sub": "Vegan, sans gluten, low carb et riche en protéines",
       "itens": [
-        "rC-QhE938S4",
-        "yy1RmjyCbNE",
-        "9K57MdaRGPU",
-        "IdqB4CPWT_Y",
-        "tEcKoYXjXHM",
-        "oxUMsVTEmSg"
+        "pk2QiW4eWtQ",
+        "-ja1_gkH1wg",
+        "Or6A_xFdrUw",
+        "CqS4gRAapdo",
+        "XfPiBqPtKNo",
+        "IPeUqa3fvrs",
+        "bMD3XzmYlE0",
+        "6KG68NEReaU"
       ]
     }
   ],
   "videos": {
-    "zrlJbCma31Q": {
-      "id": "zrlJbCma31Q",
-      "nome": "Bûche roulée au chocolat",
-      "titulo": "BUCHE de NOEL ROULEE au CHOCOLAT FACILE et RAPIDE !",
-      "canal": "Il était une fois la pâtisserie",
-      "url": "https://www.youtube.com/watch?v=zrlJbCma31Q",
-      "visualizacoes": 2212480,
-      "publicado_em": "2016-12-22T02:25:43-08:00",
-      "duracao_min": 4,
-      "categoria": "doces",
+    "0yVOub4EvmU": {
+      "id": "0yVOub4EvmU",
+      "nome": "Génoise pour bûche de Noël",
+      "titulo": "Génoise pour bûche de noël - Recette INRATABLE - 10 mn et 3 ingrédients !",
+      "canal": "Cuisine Ophélie",
+      "url": "https://www.youtube.com/watch?v=0yVOub4EvmU",
+      "visualizacoes": 176094,
+      "publicado_em": "2026-11-26",
+      "duracao_min": 5,
+      "categoria": "bolos",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "ovo"
+      ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-21"
+    },
+    "aOzSCe7QFSY": {
+      "id": "aOzSCe7QFSY",
+      "nome": "La bûche de Noël de Philippe Etchebest",
+      "titulo": "🎄 La bûche - Recette de Noël",
+      "canal": "Philippe Etchebest",
+      "url": "https://www.youtube.com/watch?v=aOzSCe7QFSY",
+      "visualizacoes": 711811,
+      "publicado_em": "2024-11-20",
+      "duracao_min": 16,
+      "categoria": "bolos",
       "dietas": [
         "vegetariana"
       ],
       "alergenos": [
         "gluten",
         "leite",
-        "ovo",
-        "castanhas"
+        "ovo"
       ],
       "ocasiao": "natal",
-      "entrou_em": "2026-12-09",
-      "receita": {
-        "ingredientes": [
-          "4 œufs",
-          "120 g de sucre",
-          "80 g de farine",
-          "40 g de poudre de noisette",
-          "250 g de chocolat noir (ganache)",
-          "250 g de crème liquide (ganache)",
-          "50 g de beurre (ganache)"
-        ],
-        "rendimento": "10 personnes"
-      }
+      "entrou_em": "2026-12-21"
     },
-    "gBr4woYENCk": {
-      "id": "gBr4woYENCk",
-      "nome": "Bûche de Noël chocolat orange",
-      "titulo": "RECETTE BUCHE DE NOËL INRATABLE CHOCOLAT ORANGE",
-      "canal": "Hervé Cuisine",
-      "url": "https://www.youtube.com/watch?v=gBr4woYENCk",
-      "visualizacoes": 169096,
-      "publicado_em": "2019-12-20T01:37:22-08:00",
-      "duracao_min": 8,
-      "categoria": "doces",
+    "24poi3cl8S8": {
+      "id": "24poi3cl8S8",
+      "nome": "Bûche de Noël roulée à l'orange",
+      "titulo": "Jean-François Piège : sa recette de bûche de Noël simple et délicieuse",
+      "canal": "Le Point",
+      "url": "https://www.youtube.com/watch?v=24poi3cl8S8",
+      "visualizacoes": 41384,
+      "publicado_em": "2026-12-11",
+      "duracao_min": 3,
+      "categoria": "bolos",
       "dietas": [
         "vegetariana"
       ],
       "alergenos": [
         "gluten",
         "leite",
-        "ovo",
-        "castanhas"
+        "ovo"
       ],
       "ocasiao": "natal",
-      "entrou_em": "2026-12-09",
-      "receita": {
-        "ingredientes": [
-          "4 œufs",
-          "100 g de sucre",
-          "100 g de farine",
-          "1/2 sachet de levure chimique",
-          "1 orange bio",
-          "30 cl de crème liquide 30 % (crème)",
-          "2 cuil. à soupe de cacao en poudre non sucré (crème)",
-          "2 cuil. à soupe de sucre glace (crème)",
-          "3 cuil. à soupe de crème de marrons",
-          "2 cuil. à soupe de marmelade d'orange + 4 cuil. à soupe d'eau",
-          "Noisettes grillées et groseilles pour garnir"
-        ]
-      }
+      "entrou_em": "2026-12-21"
     },
-    "tZNLEY-ns4Q": {
-      "id": "tZNLEY-ns4Q",
-      "nome": "Cônes de parmesan à la ricotta et pistache",
-      "titulo": "Apéro Surprise Qui Épate Tout Le Monde ✨ Sans Farine & Sans Gluten",
+    "p4Q-Zmk8Ea0": {
+      "id": "p4Q-Zmk8Ea0",
+      "nome": "Bredele, sablés de Noël d'Alsace",
+      "titulo": "Biscuits de Noël / Recette Bredele / Biscuits Sablés / Butterbredele / Bredele Alsacien 👍🔝🎄",
       "canal": "Un jour Une recette",
-      "url": "https://www.youtube.com/watch?v=tZNLEY-ns4Q",
-      "visualizacoes": 92462,
-      "publicado_em": "2025-12-09T04:31:22-08:00",
-      "duracao_min": 4,
-      "categoria": "salgados",
-      "dietas": [
-        "sem_gluten",
-        "low_carb"
-      ],
-      "alergenos": [
-        "leite",
-        "castanhas"
-      ],
-      "ocasiao": "natal",
-      "entrou_em": "2026-12-09",
-      "receita": {
-        "ingredientes": [
-          "200 g de ricotta",
-          "60 g de bresaola",
-          "20 g de pistaches",
-          "1/2 échalote",
-          "80 g de parmesan"
-        ],
-        "rendimento": "Environ 10 cônes"
-      }
-    },
-    "wJ9I3jccZ7M": {
-      "id": "wJ9I3jccZ7M",
-      "nome": "Bûche de Noël facile et rapide",
-      "titulo": "Bûche de Noël facile et rapide",
-      "canal": "Cuisine Ahlem",
-      "url": "https://www.youtube.com/watch?v=wJ9I3jccZ7M",
-      "visualizacoes": 1584944,
-      "publicado_em": "2019-11-25T07:22:33-08:00",
-      "duracao_min": 6,
+      "url": "https://www.youtube.com/watch?v=p4Q-Zmk8Ea0",
+      "visualizacoes": 1792789,
+      "publicado_em": "2021-11-14",
+      "duracao_min": 5,
       "categoria": "doces",
       "dietas": [
         "vegetariana"
@@ -180,126 +158,95 @@
         "ovo"
       ],
       "ocasiao": "natal",
-      "entrou_em": "2026-12-09"
+      "entrou_em": "2026-12-21"
     },
-    "MEliwQS3kPo": {
-      "id": "MEliwQS3kPo",
-      "nome": "Feuilletés au saumon pour l'apéritif",
-      "titulo": "Recette Apéritif Facile - Apéritif Noël #noel",
-      "canal": "Mes Recettes Rapides",
-      "url": "https://www.youtube.com/watch?v=MEliwQS3kPo",
-      "visualizacoes": 16207,
-      "publicado_em": "2020-12-12T01:30:12-08:00",
-      "duracao_min": 5,
+    "HzPmlHtP1EY": {
+      "id": "HzPmlHtP1EY",
+      "nome": "Dessert de Noël sans four, boudoirs et crème au chocolat",
+      "titulo": "SANS FOUR !! Le DESSERT DE NOËL 🎄 le plus Savoureux Que j’ai jamais mangé ! Facile et très savoureux",
+      "canal": "Recette rapide sucrée ",
+      "url": "https://www.youtube.com/watch?v=HzPmlHtP1EY",
+      "visualizacoes": 132276,
+      "publicado_em": "2026-12-19",
+      "duracao_min": 4,
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo",
+        "castanhas"
+      ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-21",
+      "receita": {
+        "ingredientes": [
+          "400 g de biscuits boudoirs",
+          "du lait",
+          "Crème: 500 ml de lait",
+          "Crème: 100 g de sucre",
+          "Crème: 40 g de fécule de maïs (maïzena)",
+          "Crème: 20 g de cacao amer",
+          "Crème: 30 g de beurre",
+          "Crème: 80 g de chocolat noir",
+          "noisettes concassées"
+        ],
+        "rendimento": "1 moule de 22 cm"
+      }
+    },
+    "XM-Zreguejw": {
+      "id": "XM-Zreguejw",
+      "nome": "Bûche salée au thon et au surimi",
+      "titulo": "5 Minutes de Préparation 😍 Bûche salée – L’entrée de Noël Gourmande à Partager🎄",
+      "canal": "Gourmandises by Nora",
+      "url": "https://www.youtube.com/watch?v=XM-Zreguejw",
+      "visualizacoes": 1026544,
+      "publicado_em": "2026-12-01",
+      "duracao_min": 6,
       "categoria": "salgados",
       "dietas": [],
       "alergenos": [
         "gluten",
         "leite",
-        "peixe"
-      ],
-      "ocasiao": "natal",
-      "entrou_em": "2026-12-09",
-      "receita": {
-        "ingredientes": [
-          "1 pâte feuilletée",
-          "100 g de fromage frais",
-          "1 tranche de saumon",
-          "Quelques olives noires",
-          "Quelques tomates cerises",
-          "Rondelles de gros cornichons",
-          "Ciboulette",
-          "Sel et poivre"
-        ],
-        "rendimento": "18 pièces"
-      }
-    },
-    "mJ8brkV86Pk": {
-      "id": "mJ8brkV86Pk",
-      "nome": "Bûche de Noël de mamie",
-      "titulo": "Bûche de Noël de ma mamie, recette simple et rapide",
-      "canal": "Lucile Woodward",
-      "url": "https://www.youtube.com/watch?v=mJ8brkV86Pk",
-      "visualizacoes": 44707,
-      "publicado_em": "2021-12-20T08:30:03-08:00",
-      "duracao_min": 15,
-      "categoria": "doces",
-      "dietas": [
-        "vegetariana"
-      ],
-      "alergenos": [
-        "gluten",
-        "leite",
-        "ovo"
-      ],
-      "ocasiao": "natal",
-      "entrou_em": "2026-12-09",
-      "receita": {
-        "ingredientes": [
-          "25 g de beurre",
-          "3 cuillères à soupe de rhum",
-          "2 cuillères à soupe de Maïzena",
-          "4 œufs",
-          "200 g de chocolat noir",
-          "1 pot de gelée de groseilles",
-          "2 cuillères à soupe de sucre blanc",
-          "2 cuillères à soupe de farine T55",
-          "2 cuillères à soupe de crème fraîche"
-        ]
-      }
-    },
-    "OCvtlqmXucs": {
-      "id": "OCvtlqmXucs",
-      "nome": "Bûche à la noix de coco",
-      "titulo": "Bûche de Noël : la recette facile de ma bûche à la noix de coco  !",
-      "canal": "Hervé Cuisine",
-      "url": "https://www.youtube.com/watch?v=OCvtlqmXucs",
-      "visualizacoes": 720193,
-      "publicado_em": "2016-12-16T09:00:03-08:00",
-      "duracao_min": 8,
-      "categoria": "doces",
-      "dietas": [
-        "vegetariana"
-      ],
-      "alergenos": [
-        "gluten",
-        "leite",
-        "ovo"
-      ],
-      "ocasiao": "natal",
-      "entrou_em": "2026-12-09"
-    },
-    "mxlI2XCMFMY": {
-      "id": "mxlI2XCMFMY",
-      "nome": "Apéritifs de Noël sans gluten et sans lactose",
-      "titulo": "Apéritifs de Noël facile sans gluten et sans lactose",
-      "canal": "Vie_sans_gluten",
-      "url": "https://www.youtube.com/watch?v=mxlI2XCMFMY",
-      "visualizacoes": 12670,
-      "publicado_em": "2020-12-16T07:48:34-08:00",
-      "duracao_min": 5,
-      "categoria": "salgados",
-      "dietas": [
-        "sem_gluten",
-        "sem_lactose"
-      ],
-      "alergenos": [
         "ovo",
-        "soja",
+        "peixe",
         "frutos_do_mar"
       ],
       "ocasiao": "natal",
-      "entrou_em": "2026-12-09"
+      "entrou_em": "2026-12-21"
     },
-    "qwCoQO8Mu18": {
-      "id": "qwCoQO8Mu18",
-      "nome": "Gâteau au yaourt nature",
-      "titulo": "Gâteau au yaourt nature : la recette où tout se mesure au pot de yaourt",
-      "canal": "750g",
-      "url": "https://www.youtube.com/watch?v=qwCoQO8Mu18",
-      "visualizacoes": 1557106,
-      "publicado_em": "2013-03-08T05:34:54-08:00",
-      "duracao_min": 2,
+    "LnzZpeFmwNs": {
+      "id": "LnzZpeFmwNs",
+      "nome": "Dômes chocolat, dessert de Noël facile",
+      "titulo": "Les dômes les plus faciles du monde ! Rapides, trop bons ✨ Un dessert de Noël parfait 🎄",
+      "canal": "Gourmandises by Nora",
+      "url": "https://www.youtube.com/watch?v=LnzZpeFmwNs",
+      "visualizacoes": 163774,
+      "publicado_em": "2025-12-02",
+      "duracao_min": 6,
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ],
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-21"
+    },
+    "YOOd4gfEoSM": {
+      "id": "YOOd4gfEoSM",
+      "nome": "Bûche de Noël vanille et chocolat",
+      "titulo": "Vous n’achèterez plus jamais de bûche de Noël après ça 🎄",
+      "canal": "Cuisiner Ensemble ",
+      "url": "https://www.youtube.com/watch?v=YOOd4gfEoSM",
+      "visualizacoes": 98490,
+      "publicado_em": "2026-11-22",
+      "duracao_min": 9,
       "categoria": "bolos",
       "dietas": [
         "vegetariana"
@@ -309,79 +256,110 @@
         "leite",
         "ovo"
       ],
-      "entrou_em": "2026-12-09",
-      "receita": {
-        "ingredientes": [
-          "1 pot de yaourt",
-          "2 pots de farine",
-          "2 pots de sucre",
-          "3/4 de pot d'huile",
-          "3 œufs",
-          "1 sachet de levure chimique",
-          "1 gousse de vanille",
-          "1 zeste de citron"
-        ]
-      }
+      "ocasiao": "natal",
+      "entrou_em": "2026-12-21"
     },
-    "Sq9dq4neUQI": {
-      "id": "Sq9dq4neUQI",
-      "nome": "Chou mijoté aux carottes",
-      "titulo": "Ça devient meilleur que la viande / Recette facile / Dîner simple / Chou et carottes braisés 👍🔝",
+    "aBPU_xoLPnw": {
+      "id": "aBPU_xoLPnw",
+      "nome": "60 mini-feuilletés pour l'apéro de fête",
+      "titulo": "60 Mini-Feuilletés en 10 Minutes, En une Seule Fournée 😍 Apéro de Fête 🎄✨",
+      "canal": "Gourmandises by Nora",
+      "url": "https://www.youtube.com/watch?v=aBPU_xoLPnw",
+      "visualizacoes": 893439,
+      "publicado_em": "2026-12-06",
+      "duracao_min": 5,
+      "categoria": "salgados",
+      "dietas": [],
+      "alergenos": [
+        "gluten",
+        "leite"
+      ],
+      "ocasiao": "ano_novo",
+      "entrou_em": "2026-12-21"
+    },
+    "TRwvcKJHxhc": {
+      "id": "TRwvcKJHxhc",
+      "nome": "L'apéritif de Noël de Philippe Etchebest",
+      "titulo": "🥂 Mon apéritif de Noël",
+      "canal": "Philippe Etchebest",
+      "url": "https://www.youtube.com/watch?v=TRwvcKJHxhc",
+      "visualizacoes": 839097,
+      "publicado_em": "2023-11-15",
+      "duracao_min": 21,
+      "categoria": "salgados",
+      "dietas": [],
+      "alergenos": [
+        "gluten",
+        "leite"
+      ],
+      "ocasiao": "ano_novo",
+      "entrou_em": "2026-12-21"
+    },
+    "X1NTTylVXBE": {
+      "id": "X1NTTylVXBE",
+      "nome": "Entrée inratable de Noël",
+      "titulo": "🎅 Mon entrée inratable de Noël",
+      "canal": "Philippe Etchebest",
+      "url": "https://www.youtube.com/watch?v=X1NTTylVXBE",
+      "visualizacoes": 1482062,
+      "publicado_em": "2023-11-22",
+      "duracao_min": 17,
+      "categoria": "salgados",
+      "dietas": [],
+      "alergenos": [
+        "leite"
+      ],
+      "ocasiao": "ano_novo",
+      "entrou_em": "2026-12-21"
+    },
+    "em9V9uifuqI": {
+      "id": "em9V9uifuqI",
+      "nome": "Entrée rapide de poulet pour les fêtes",
+      "titulo": "Entrée pour les fêtes rapide et délicieuse / Pour un Nouvel An parfait / Peu d'ingrédients 👍🔝",
       "canal": "Un jour Une recette",
-      "url": "https://www.youtube.com/watch?v=Sq9dq4neUQI",
-      "visualizacoes": 570967,
-      "publicado_em": "2021-01-14T04:00:16-08:00",
-      "duracao_min": 4,
-      "categoria": "refeicoes",
+      "url": "https://www.youtube.com/watch?v=em9V9uifuqI",
+      "visualizacoes": 83442,
+      "publicado_em": "2020-12-26",
+      "duracao_min": 3,
+      "categoria": "salgados",
       "dietas": [
-        "vegetariana",
-        "sem_gluten",
-        "sem_lactose"
+        "proteica"
       ],
-      "alergenos": [],
-      "entrou_em": "2026-12-09",
-      "receita": {
-        "ingredientes": [
-          "1/2 chou blanc (600 g)",
-          "1 filet d'huile d'olive",
-          "3 carottes",
-          "1 oignon",
-          "3 cuillères à soupe de concentré de tomate",
-          "1 cuillère à soupe de sucre muscovado ou de miel",
-          "2 pincées de sel et du poivre",
-          "2 feuilles de laurier",
-          "250 ml d'eau"
-        ]
-      }
-    },
-    "NDFccN9oPsY": {
-      "id": "NDFccN9oPsY",
-      "nome": "Poulet rôti au four",
-      "titulo": "Recette de Poulet rôti au four facile / Easy Roast Chicken Recipe",
-      "canal": "Cuisine facile",
-      "url": "https://www.youtube.com/watch?v=NDFccN9oPsY",
-      "visualizacoes": 56663,
-      "publicado_em": "2022-12-25T15:56:06-08:00",
-      "duracao_min": 1,
-      "categoria": "refeicoes",
-      "dietas": [
-        "proteica",
-        "sem_gluten",
-        "sem_lactose"
+      "alergenos": [
+        "leite"
       ],
-      "alergenos": [],
-      "entrou_em": "2026-12-09"
+      "ocasiao": "ano_novo",
+      "entrou_em": "2026-12-21"
     },
-    "0yF-vNDCtA8": {
-      "id": "0yF-vNDCtA8",
-      "nome": "Pâte à crêpes inratable",
-      "titulo": "Pâte à crêpes facile et inratable  - CuisineAZ",
-      "canal": "CuisineAZ.com",
-      "url": "https://www.youtube.com/watch?v=0yF-vNDCtA8",
-      "visualizacoes": 46642,
-      "publicado_em": "2015-10-26T06:43:12-07:00",
-      "duracao_min": 1,
-      "categoria": "doces",
+    "8E64sfuJ8RU": {
+      "id": "8E64sfuJ8RU",
+      "nome": "Buffet apéro de fête : 100 mignardises",
+      "titulo": "✨BUFFET APÉRO POUR NOËL | 100 MIGNARDISES FACILES & ÉCONOMIQUES 🎄",
+      "canal": "COOKING FOREVER",
+      "url": "https://www.youtube.com/watch?v=8E64sfuJ8RU",
+      "visualizacoes": 67562,
+      "publicado_em": "2026-12-05",
+      "duracao_min": 20,
+      "categoria": "salgados",
+      "dietas": [],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ],
+      "ocasiao": "ano_novo",
+      "entrou_em": "2026-12-21"
+    },
+    "3q0Le6YwOAk": {
+      "id": "3q0Le6YwOAk",
+      "nome": "Gâteau de Mamie à 1 œuf en 5 minutes",
+      "titulo": "Avez-vous 1 œuf ? Le meilleur gâteau de Mamie en 5 minutes, très facile et savoureux.",
+      "canal": "Cuisine Simple",
+      "url": "https://www.youtube.com/watch?v=3q0Le6YwOAk",
+      "visualizacoes": 854277,
+      "publicado_em": "2025-09-28",
+      "duracao_min": 5,
+      "categoria": "bolos",
       "dietas": [
         "vegetariana"
       ],
@@ -390,100 +368,238 @@
         "leite",
         "ovo"
       ],
-      "entrou_em": "2026-12-09"
+      "entrou_em": "2026-12-21",
+      "receita": {
+        "ingredientes": [
+          "1 œuf",
+          "100 g de sucre",
+          "3 cuillères à soupe d'huile",
+          "180 ml de lait",
+          "240 g de farine",
+          "10 g de levure chimique",
+          "confiture d'abricots"
+        ]
+      }
     },
-    "2HTo8QUHFSk": {
-      "id": "2HTo8QUHFSk",
-      "nome": "Poulet et pommes de terre au four",
-      "titulo": "recette de poulet,pommes de terre au four,FACILE,RAPIDE ET TRÈS BON",
-      "canal": "Oum Arwa",
-      "url": "https://www.youtube.com/watch?v=2HTo8QUHFSk",
-      "visualizacoes": 33380,
-      "publicado_em": "2022-06-22T09:25:32-07:00",
-      "duracao_min": 4,
+    "OaHhTJdb5iQ": {
+      "id": "OaHhTJdb5iQ",
+      "nome": "Gâteau au yaourt moelleux comme un nuage",
+      "titulo": "Jamais eu un gâteau au yaourt aussi moelleux comme un nuage! Tout le monde demandera la recette",
+      "canal": "Atelier du Délice",
+      "url": "https://www.youtube.com/watch?v=OaHhTJdb5iQ",
+      "visualizacoes": 2982816,
+      "publicado_em": "2023-04-04",
+      "duracao_min": 5,
+      "categoria": "bolos",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ],
+      "entrou_em": "2026-12-21",
+      "receita": {
+        "ingredientes": [
+          "4 œufs (blancs et jaunes séparés)",
+          "3 cuillères à soupe de sucre",
+          "sucre vanillé (facultatif)",
+          "3 cuillères à soupe de fécule de maïs",
+          "350 g de yaourt grec ou nature",
+          "1 pincée de sel",
+          "1 cuillère à café de levure chimique"
+        ]
+      }
+    },
+    "s4Z-QSshtWI": {
+      "id": "s4Z-QSshtWI",
+      "nome": "Gâteau 6 pots au chocolat",
+      "titulo": "Gâteau 6 POTS ! Meilleur GÂTEAU AU MONDE ! Fond dans la bouche !",
+      "canal": "Recette rapide sucrée ",
+      "url": "https://www.youtube.com/watch?v=s4Z-QSshtWI",
+      "visualizacoes": 2099030,
+      "publicado_em": "2025-02-23",
+      "duracao_min": 7,
+      "categoria": "bolos",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ],
+      "entrou_em": "2026-12-21",
+      "receita": {
+        "ingredientes": [
+          "1 pot de yaourt (125 g)",
+          "3 pots de farine",
+          "1 pot de sucre",
+          "1 pot d'huile végétale",
+          "3 œufs",
+          "1 cuillère à soupe de levure chimique",
+          "1 sachet de sucre vanillé (ou 1 cuillère à café d'extrait de vanille)",
+          "100 g de pépites de chocolat",
+          "70 g de chocolat",
+          "40 ml de crème liquide chaude",
+          "copeaux de chocolat"
+        ]
+      }
+    },
+    "_sqtzcB9SIk": {
+      "id": "_sqtzcB9SIk",
+      "nome": "Pain maison sans machine à pain",
+      "titulo": "Faire son PAIN MAISON sans MACHINE à PAIN",
+      "canal": "Marmiton",
+      "url": "https://www.youtube.com/watch?v=_sqtzcB9SIk",
+      "visualizacoes": 1279598,
+      "publicado_em": "2017-12-11",
+      "duracao_min": 5,
+      "categoria": "paes",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten"
+      ],
+      "entrou_em": "2026-12-21"
+    },
+    "47Pw_P_RMdg": {
+      "id": "47Pw_P_RMdg",
+      "nome": "Pain maison facile",
+      "titulo": "Pain maison : la recette facile pour faire son pain soi-même",
+      "canal": "750g",
+      "url": "https://www.youtube.com/watch?v=47Pw_P_RMdg",
+      "visualizacoes": 1245549,
+      "publicado_em": "2012-02-17",
+      "duracao_min": 3,
+      "categoria": "paes",
+      "dietas": [
+        "vegana",
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten"
+      ],
+      "entrou_em": "2026-12-21",
+      "receita": {
+        "ingredientes": [
+          "1 kg de farine type T55",
+          "625 g d'eau",
+          "16 g de sel",
+          "30 g de levure boulangère"
+        ]
+      }
+    },
+    "TGMEIKTF40Y": {
+      "id": "TGMEIKTF40Y",
+      "nome": "Pain maison sans pétrissage",
+      "titulo": "Je n’achète plus de PAIN ! 👌🔝 Pain maison sans pétrissage et ULTRA Moelleux ! 💯",
+      "canal": "Un jour Une recette",
+      "url": "https://www.youtube.com/watch?v=TGMEIKTF40Y",
+      "visualizacoes": 192651,
+      "publicado_em": "2020-11-17",
+      "duracao_min": 5,
+      "categoria": "paes",
+      "dietas": [
+        "vegana",
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten"
+      ],
+      "entrou_em": "2026-12-21"
+    },
+    "hBT_fFTjmck": {
+      "id": "hBT_fFTjmck",
+      "nome": "Filet de poulet au four",
+      "titulo": "Recette Simple et Rapide de Filet de poulet  au Four ,que Vous n'avez pas encore Cuisinée !",
+      "canal": "Cuisine Simple",
+      "url": "https://www.youtube.com/watch?v=hBT_fFTjmck",
+      "visualizacoes": 7850526,
+      "publicado_em": "2021-02-21",
+      "duracao_min": 3,
       "categoria": "refeicoes",
       "dietas": [
-        "proteica",
-        "sem_gluten",
-        "sem_lactose"
+        "proteica"
       ],
       "alergenos": [],
-      "entrou_em": "2026-12-09"
+      "entrou_em": "2026-12-21"
     },
-    "FXcVMBJvtPw": {
-      "id": "FXcVMBJvtPw",
-      "nome": "Poulet aux oignons fondants et fromage",
-      "titulo": "Ne préparez plus le poulet comme avant : essayez cette recette simple et délicieuse !",
-      "canal": "Atelier du Délice",
-      "url": "https://www.youtube.com/watch?v=FXcVMBJvtPw",
-      "visualizacoes": 48263,
-      "publicado_em": "2026-10-17T05:28:57-07:00",
+    "it8k7gw_ncI": {
+      "id": "it8k7gw_ncI",
+      "nome": "Magret de canard au miel et vinaigre balsamique",
+      "titulo": "Magret de canard au miel et vinaigre balsamique | Une sauce irrésistible !",
+      "canal": "La cuisine de Philippe",
+      "url": "https://www.youtube.com/watch?v=it8k7gw_ncI",
+      "visualizacoes": 33842,
+      "publicado_em": "2026-12-18",
       "duracao_min": 4,
       "categoria": "refeicoes",
       "dietas": [
         "proteica"
       ],
-      "alergenos": [
-        "leite",
-        "ovo"
-      ],
-      "entrou_em": "2026-12-09",
-      "receita": {
-        "ingredientes": [
-          "2 filets de poulet",
-          "3 oignons blancs",
-          "1 cuillère à café de sucre",
-          "1 pincée de sel",
-          "200 ml d'eau chaude",
-          "Sel et poivre",
-          "Herbes aromatiques au goût",
-          "1 cuillère à soupe de mayonnaise",
-          "2 cuillères à soupe de crème fraîche",
-          "Ail en poudre",
-          "Fromage râpé"
-        ]
-      }
+      "alergenos": [],
+      "entrou_em": "2026-12-21"
     },
-    "Cqbbf9yzDh4": {
-      "id": "Cqbbf9yzDh4",
-      "nome": "Gâteau au yaourt et citron",
-      "titulo": "Gâteau yaourt facile et rapide.  Recette de tous les jours.",
-      "canal": "Les délices de Maha",
-      "url": "https://www.youtube.com/watch?v=Cqbbf9yzDh4",
-      "visualizacoes": 1941,
-      "publicado_em": "2026-10-03T13:25:38-07:00",
-      "duracao_min": 2,
-      "categoria": "bolos",
-      "dietas": [
-        "vegetariana"
-      ],
+    "qxI2HKeDSuc": {
+      "id": "qxI2HKeDSuc",
+      "nome": "Vol-au-vent aux crevettes et saumon fumé",
+      "titulo": "Vol-au-Vent aux Crevettes et Saumon Fumé Recette Facile et Rapide",
+      "canal": "MaxiRecettes",
+      "url": "https://www.youtube.com/watch?v=qxI2HKeDSuc",
+      "visualizacoes": 16824,
+      "publicado_em": "2026-12-20",
+      "duracao_min": 7,
+      "categoria": "salgados",
+      "dietas": [],
       "alergenos": [
         "gluten",
         "leite",
-        "ovo"
+        "ovo",
+        "peixe",
+        "frutos_do_mar"
       ],
-      "entrou_em": "2026-12-09",
+      "entrou_em": "2026-12-21"
+    },
+    "m_YJnTSoFTE": {
+      "id": "m_YJnTSoFTE",
+      "nome": "Croquettes de pommes de terre et thon",
+      "titulo": "2 pommes de terre et 1 boîte de thon ! Une recette facile et rapide qui régale toute la famille",
+      "canal": "Atelier du Délice",
+      "url": "https://www.youtube.com/watch?v=m_YJnTSoFTE",
+      "visualizacoes": 283676,
+      "publicado_em": "2026-11-22",
+      "duracao_min": 4,
+      "categoria": "salgados",
+      "dietas": [],
+      "alergenos": [
+        "gluten",
+        "ovo",
+        "peixe"
+      ],
+      "entrou_em": "2026-12-21",
       "receita": {
         "ingredientes": [
-          "3 œufs",
-          "120 g de sucre",
-          "1 sachet de sucre vanillé",
-          "1 yaourt nature",
-          "100 ml d'huile végétale",
-          "Zeste et jus de 1 citron",
-          "180 g de farine",
-          "10 g de levure chimique"
+          "2 pommes de terre (environ 500 g)",
+          "1 boîte de thon au naturel (environ 140 g), égouttée",
+          "1 œuf",
+          "sel, poivre et noix de muscade",
+          "persil ou ciboulette ciselé(e)",
+          "1 cuillère à soupe de chapelure (facultatif)",
+          "2 poignées de pétales de maïs nature (corn flakes)"
         ]
       }
     },
-    "9wYKyZGn8Kc": {
-      "id": "9wYKyZGn8Kc",
-      "nome": "Crêpes sucrées moelleuses",
-      "titulo": "Crêpes sucrées maison ultra moelleuses | Recette facile et inratable",
-      "canal": "Bonbons et Chocolats",
-      "url": "https://www.youtube.com/watch?v=9wYKyZGn8Kc",
-      "visualizacoes": 287,
-      "publicado_em": "2026-01-30T08:45:00-08:00",
+    "kNfKd7d6zfs": {
+      "id": "kNfKd7d6zfs",
+      "nome": "Petits beignets maison",
+      "titulo": "Petits Beignets Maison : La Recette Express & Inratable ! ✨",
+      "canal": "cuisinerapide - diététique",
+      "url": "https://www.youtube.com/watch?v=kNfKd7d6zfs",
+      "visualizacoes": 19988,
+      "publicado_em": "2026-12-14",
       "duracao_min": 2,
       "categoria": "doces",
       "dietas": [
@@ -494,49 +610,144 @@
         "leite",
         "ovo"
       ],
-      "entrou_em": "2026-12-09",
+      "entrou_em": "2026-12-21",
       "receita": {
         "ingredientes": [
-          "5 œufs",
-          "100 g de cassonade",
-          "2 g de sel",
-          "400 g de farine",
-          "750 g de lait",
-          "100 g de beurre fondu"
+          "350 g de farine",
+          "120 ml de lait tiède",
+          "5 g de levure sèche boulangère ou 15 g de levure fraîche boulangère",
+          "3 cuillères à soupe d'eau tiède",
+          "1 œuf",
+          "1 sachet de sucre vanillé",
+          "50 g de beurre fondu",
+          "1 petite cuillère à café de sel",
+          "5 cuillères à soupe de sucre"
         ]
       }
     },
-    "ALZaW9EFp8s": {
-      "id": "ALZaW9EFp8s",
-      "nome": "Apéritifs de Noël sans gluten",
-      "titulo": "Apéritif de Nöel sans gluten | Recettes faciles rapides et économiques 🎄",
-      "canal": "Vie_sans_gluten",
-      "url": "https://www.youtube.com/watch?v=ALZaW9EFp8s",
-      "visualizacoes": 2829,
-      "publicado_em": "2025-12-17T07:30:09-08:00",
-      "duracao_min": 8,
-      "categoria": "salgados",
+    "f-PCP9pMNto": {
+      "id": "f-PCP9pMNto",
+      "nome": "Brioche maison à fermentation longue",
+      "titulo": "Je ne pensais pas qu'une brioche maison pouvait être aussi bonne !",
+      "canal": "La French Pizza",
+      "url": "https://www.youtube.com/watch?v=f-PCP9pMNto",
+      "visualizacoes": 5515,
+      "publicado_em": "2026-12-20",
+      "duracao_min": 14,
+      "categoria": "paes",
       "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ],
+      "entrou_em": "2026-12-21"
+    },
+    "pk2QiW4eWtQ": {
+      "id": "pk2QiW4eWtQ",
+      "nome": "3 recettes de tofu : stir-fry, mapo tofu et plus",
+      "titulo": "3 RECETTES POUR (ENFIN) AIMER LE TOFU ! Comment le cuisiner ? Vegan, Facile & Sans gluten",
+      "canal": "Le Renard et les Raisins • Cuisine végétale",
+      "url": "https://www.youtube.com/watch?v=pk2QiW4eWtQ",
+      "visualizacoes": 44197,
+      "publicado_em": "2024-06-09",
+      "duracao_min": 24,
+      "categoria": "refeicoes",
+      "dietas": [
+        "vegana",
+        "vegetariana",
+        "sem_lactose"
+      ],
+      "alergenos": [
+        "soja",
+        "gluten"
+      ],
+      "entrou_em": "2026-12-21"
+    },
+    "-ja1_gkH1wg": {
+      "id": "-ja1_gkH1wg",
+      "nome": "Curry de légumes au lait de coco",
+      "titulo": "Cette recette vegan fait saliver même les grands amateurs de viande 🍚🥥",
+      "canal": "Deli Cuisine",
+      "url": "https://www.youtube.com/watch?v=-ja1_gkH1wg",
+      "visualizacoes": 121615,
+      "publicado_em": "2024-03-04",
+      "duracao_min": 3,
+      "categoria": "refeicoes",
+      "dietas": [
+        "vegana",
+        "vegetariana",
+        "sem_gluten",
+        "sem_lactose"
+      ],
+      "alergenos": [],
+      "entrou_em": "2026-12-21",
+      "receita": {
+        "ingredientes": [
+          "huile d'olive",
+          "2 carottes",
+          "2 courgettes",
+          "2 oignons",
+          "100 g de champignons",
+          "1 poivron jaune",
+          "1 poivron vert",
+          "3 tomates",
+          "1 cuillère à soupe de pâte d'ail et de gingembre",
+          "1 cuillère à soupe de concentré de tomate",
+          "400 ml de lait de coco",
+          "sel, poivre, curry, persil"
+        ]
+      }
+    },
+    "Or6A_xFdrUw": {
+      "id": "Or6A_xFdrUw",
+      "nome": "Goulash vegan aux haricots et poivrons",
+      "titulo": "This Woman Is a Genius! Her Vegan Goulash Recipe Is Wowing the Entire Internet!",
+      "canal": "Vegan Recipes",
+      "url": "https://www.youtube.com/watch?v=Or6A_xFdrUw",
+      "visualizacoes": 1176687,
+      "publicado_em": "2025-06-22",
+      "duracao_min": 5,
+      "categoria": "refeicoes",
+      "dietas": [
+        "vegana",
+        "vegetariana",
+        "sem_lactose"
+      ],
+      "alergenos": [],
+      "entrou_em": "2026-12-21"
+    },
+    "CqS4gRAapdo": {
+      "id": "CqS4gRAapdo",
+      "nome": "Gâteau nuage au citron sans gluten",
+      "titulo": "Gâteau au Citron : Sans Gluten 🍋 En 3 Minutes - Facile, Léger, Délicieux et Nuageux",
+      "canal": "Un jour Une recette",
+      "url": "https://www.youtube.com/watch?v=CqS4gRAapdo",
+      "visualizacoes": 487039,
+      "publicado_em": "2025-04-28",
+      "duracao_min": 3,
+      "categoria": "bolos",
+      "dietas": [
+        "vegetariana",
         "sem_gluten"
       ],
       "alergenos": [
-        "ovo",
-        "peixe",
-        "soja"
+        "ovo"
       ],
-      "ocasiao": "natal",
-      "entrou_em": "2026-12-09"
+      "entrou_em": "2026-12-21"
     },
-    "RjnpUeOJzBQ": {
-      "id": "RjnpUeOJzBQ",
-      "nome": "Gâteau au yaourt coco en 3 ingrédients",
-      "titulo": "Recette en 2mn : gâteau au yaourt FACILE : 3 ingrédients, hyper rapide et délicieux❤️",
-      "canal": "Sophie cuisine",
-      "url": "https://www.youtube.com/watch?v=RjnpUeOJzBQ",
-      "visualizacoes": 13214,
-      "publicado_em": "2025-02-05T09:00:33-08:00",
+    "XfPiBqPtKNo": {
+      "id": "XfPiBqPtKNo",
+      "nome": "Crêpes sans gluten",
+      "titulo": "Recette des crêpes sans gluten absolument délicieuses !",
+      "canal": "Il était une fois la pâtisserie",
+      "url": "https://www.youtube.com/watch?v=XfPiBqPtKNo",
+      "visualizacoes": 55531,
+      "publicado_em": "2024-01-24",
       "duracao_min": 4,
-      "categoria": "bolos",
+      "categoria": "doces",
       "dietas": [
         "vegetariana",
         "sem_gluten"
@@ -545,160 +756,67 @@
         "leite",
         "ovo"
       ],
-      "entrou_em": "2026-12-09",
-      "receita": {
-        "ingredientes": [
-          "450 g de yaourt coco à la grecque",
-          "45 g de fécule de maïs",
-          "4 œufs"
-        ]
-      }
+      "entrou_em": "2026-12-21"
     },
-    "rC-QhE938S4": {
-      "id": "rC-QhE938S4",
-      "nome": "Patate douce et haricots rouges en 15 minutes",
-      "titulo": "Recette en 15 minutes chrono avec une boîte de haricots rouges",
-      "canal": "Julien d'Harmonie Cuisine",
-      "url": "https://www.youtube.com/watch?v=rC-QhE938S4",
-      "visualizacoes": 13009,
-      "publicado_em": "2023-03-31T08:30:09-07:00",
-      "duracao_min": 3,
-      "categoria": "refeicoes",
+    "IPeUqa3fvrs": {
+      "id": "IPeUqa3fvrs",
+      "nome": "Gâteau fondant aux noisettes sans farine",
+      "titulo": "3 Ingrédients 😲 Gâteau Sans Farine, Sans Levure, Sans Gluten !",
+      "canal": "Un jour Une recette",
+      "url": "https://www.youtube.com/watch?v=IPeUqa3fvrs",
+      "visualizacoes": 411882,
+      "publicado_em": "2025-07-29",
+      "duracao_min": 4,
+      "categoria": "bolos",
       "dietas": [
-        "vegana",
-        "sem_gluten",
-        "sem_lactose"
-      ],
-      "alergenos": [],
-      "entrou_em": "2026-12-09",
-      "receita": {
-        "ingredientes": [
-          "1 patate douce",
-          "1 grosse boîte de haricots rouges",
-          "1/2 boîte de tomates concassées",
-          "1 oignon",
-          "1 cuillère à café de cumin",
-          "1 cuillère à café de curcuma",
-          "1 cuillère à café de gingembre",
-          "1 cuillère à café de coriandre en poudre",
-          "Coriandre fraîche",
-          "Sel et poivre",
-          "Huile pour la cuisson"
-        ]
-      }
-    },
-    "yy1RmjyCbNE": {
-      "id": "yy1RmjyCbNE",
-      "nome": "Carottes aux épices, boulgour et crème de chèvre",
-      "titulo": "Recette végétarienne facile : carottes aux épices, boulgour aux herbes, et crème de chèvre",
-      "canal": "Julien d'Harmonie Cuisine",
-      "url": "https://www.youtube.com/watch?v=yy1RmjyCbNE",
-      "visualizacoes": 559,
-      "publicado_em": "2022-10-22T00:16:13-07:00",
-      "duracao_min": 5,
-      "categoria": "refeicoes",
-      "dietas": [
-        "vegetariana"
-      ],
-      "alergenos": [
-        "gluten",
-        "leite"
-      ],
-      "entrou_em": "2026-12-09",
-      "receita": {
-        "ingredientes": [
-          "4 carottes",
-          "4 gousses d'ail",
-          "2 cuillères à café de coriandre moulue",
-          "1 verre de boulgour",
-          "1 cuillère à soupe de coriandre séchée",
-          "1 cuillère à soupe de persil séché",
-          "2 cuillères à soupe d'huile d'olive",
-          "100 g de chèvre frais",
-          "125 ml de crème liquide",
-          "Ciboulette",
-          "Sel et poivre"
-        ]
-      }
-    },
-    "9K57MdaRGPU": {
-      "id": "9K57MdaRGPU",
-      "nome": "Apéritifs vegan sans gluten",
-      "titulo": "APERITIF FACILE SANS GLUTEN VEGAN",
-      "canal": "Vie_sans_gluten",
-      "url": "https://www.youtube.com/watch?v=9K57MdaRGPU",
-      "visualizacoes": 11486,
-      "publicado_em": "2022-12-14T07:30:01-08:00",
-      "duracao_min": 5,
-      "categoria": "salgados",
-      "dietas": [
-        "vegana",
-        "sem_gluten"
-      ],
-      "alergenos": [
-        "gergelim"
-      ],
-      "entrou_em": "2026-12-09"
-    },
-    "IdqB4CPWT_Y": {
-      "id": "IdqB4CPWT_Y",
-      "nome": "3 recettes végétariennes rapides",
-      "titulo": "3 recettes végétariennes rapides et faciles à réaliser",
-      "canal": "Élo Créa",
-      "url": "https://www.youtube.com/watch?v=IdqB4CPWT_Y",
-      "visualizacoes": 4647,
-      "publicado_em": "2020-08-12T08:15:00-07:00",
-      "duracao_min": 6,
-      "categoria": "refeicoes",
-      "dietas": [
-        "vegetariana"
-      ],
-      "alergenos": [
-        "gluten",
-        "leite",
-        "ovo"
-      ],
-      "entrou_em": "2026-12-09"
-    },
-    "tEcKoYXjXHM": {
-      "id": "tEcKoYXjXHM",
-      "nome": "Apéro dînatoire sans gluten",
-      "titulo": "Apero dinatoire sans gluten 2 recettes faciles et gourmandes !",
-      "canal": "Vie_sans_gluten",
-      "url": "https://www.youtube.com/watch?v=tEcKoYXjXHM",
-      "visualizacoes": 4966,
-      "publicado_em": "2023-12-13T07:30:14-08:00",
-      "duracao_min": 5,
-      "categoria": "salgados",
-      "dietas": [
+        "vegetariana",
         "sem_gluten"
       ],
       "alergenos": [
         "ovo",
-        "peixe",
-        "soja"
+        "castanhas"
       ],
-      "entrou_em": "2026-12-09"
+      "entrou_em": "2026-12-21"
     },
-    "oxUMsVTEmSg": {
-      "id": "oxUMsVTEmSg",
-      "nome": "3 nouvelles recettes végétariennes",
-      "titulo": "3 nouvelles recettes végétariennes faciles et rapides",
-      "canal": "Élo Créa",
-      "url": "https://www.youtube.com/watch?v=oxUMsVTEmSg",
-      "visualizacoes": 680,
-      "publicado_em": "2021-07-27T08:00:33-07:00",
-      "duracao_min": 7,
-      "categoria": "refeicoes",
+    "bMD3XzmYlE0": {
+      "id": "bMD3XzmYlE0",
+      "nome": "Pâte à tarte rapide sans gluten ni farine",
+      "titulo": "Pâte à Tarte Rapide : Sans gluten, Sans Farine / 3 ingrédients / Recette Rapide",
+      "canal": "Un jour Une recette",
+      "url": "https://www.youtube.com/watch?v=bMD3XzmYlE0",
+      "visualizacoes": 460951,
+      "publicado_em": "2025-06-07",
+      "duracao_min": 4,
+      "categoria": "paes",
       "dietas": [
-        "vegetariana"
+        "vegetariana",
+        "sem_gluten",
+        "sem_lactose"
+      ],
+      "alergenos": [],
+      "entrou_em": "2026-12-21"
+    },
+    "6KG68NEReaU": {
+      "id": "6KG68NEReaU",
+      "nome": "Bouchées keto au beurre d'arachide",
+      "titulo": "Bouchées Magiques au Beurre d'Arachide Keto 🥜 | Sans Cuisson, Enrobées de Chocolat Noir",
+      "canal": "Keto Santé Plus",
+      "url": "https://www.youtube.com/watch?v=6KG68NEReaU",
+      "visualizacoes": 366,
+      "publicado_em": "2026-12-19",
+      "duracao_min": 7,
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana",
+        "sem_gluten",
+        "low_carb",
+        "sem_acucar"
       ],
       "alergenos": [
-        "gluten",
-        "leite",
-        "ovo"
+        "amendoim",
+        "castanhas"
       ],
-      "entrou_em": "2026-12-09"
+      "entrou_em": "2026-12-21"
     }
   }
 }

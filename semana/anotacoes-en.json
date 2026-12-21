@@ -3,16 +3,28 @@
     {
       "id": "natal",
       "titulo": "For Christmas",
-      "sub": "Cookies and roasts for the holiday table",
+      "sub": "Cookies, trifle and the whole holiday table",
       "itens": [
-        "ATqMm4lHKgg",
-        "t1VFpk2sg0g",
-        "MkusgGxbKYA",
-        "Lca5UIcI424",
-        "-AUtgcUsaUY",
-        "ZsXni1Wl6DM",
-        "O_qVcTTPt8w",
-        "DBOOZqd92vY"
+        "0QBPIkDkvWA",
+        "5MRl9VNWYT4",
+        "j8s9_kwbAeo",
+        "UVX0xIEk0Fs",
+        "KdRcFQwl6o8",
+        "tE80FR2EUeg",
+        "-OobDpjRX10",
+        "VOJJ9LkXCPQ"
+      ]
+    },
+    {
+      "id": "ano_novo",
+      "titulo": "For New Year's Eve",
+      "sub": "Party appetizers and finger foods",
+      "itens": [
+        "vcRXhMe9YgQ",
+        "szC0B3HayGQ",
+        "r_0HXk1VGHg",
+        "Z0wQeKm6z0E",
+        "G9AMglmSQhw"
       ]
     },
     {
@@ -20,13 +32,13 @@
       "titulo": "Most watched",
       "sub": "Recipes millions of people have already made",
       "itens": [
-        "0W9lXaHcXL4",
-        "9zCVCL4V8JQ",
-        "njwZmnozyaA",
-        "lxVavBs0ZpY",
-        "NLbx0d6sTZk",
-        "toT9veLu2EE",
-        "9aSToKUFGbM"
+        "zLJZfwcPYV0",
+        "reGyHu2r1uI",
+        "fhM0cGiH8R4",
+        "bhKKYduCNZg",
+        "SPum_xK5618",
+        "lpgVQ9gshRA",
+        "YjWryJT-RSE"
       ]
     },
     {
@@ -34,11 +46,11 @@
       "titulo": "New this season",
       "sub": "Published in the last few months",
       "itens": [
-        "wNKprHHEM2s",
-        "0d0jK24o79U",
-        "LelnSwDFKO8",
-        "hGf0YCxnKx4",
-        "Kk85ZfwAYSM"
+        "drC1a3cmZYQ",
+        "SjtvJYJkHeI",
+        "vLV_idr28lI",
+        "418keXdanOg",
+        "_-OdIc2ukEo"
       ]
     },
     {
@@ -46,18 +58,20 @@
       "titulo": "Light and your way",
       "sub": "Vegan, gluten-free, low carb and high protein",
       "itens": [
-        "4XIPKzwYqw4",
-        "UXpf38fAXcI",
-        "j4uApu8Jd_g",
-        "Nzn1tFE9xFw",
-        "j_mvgm2DCuU",
-        "NgKXMIIw8_0"
+        "CkxII32GgCw",
+        "2alRKJbZs-g",
+        "WGE2eg250_8",
+        "MkfYM6oiLMo",
+        "oxsiEif_ew8",
+        "cgdWY_QilbY",
+        "JPH4jwcQUjA",
+        "AYNvbkN1gvA"
       ]
     }
   ],
   "videos": {
-    "ATqMm4lHKgg": {
-      "nome": "Italian butter Christmas cookies",
+    "0QBPIkDkvWA": {
+      "nome": "Traditional English trifle",
       "categoria": "doces",
       "dietas": [
         "vegetariana"
@@ -68,153 +82,8 @@
         "ovo"
       ]
     },
-    "t1VFpk2sg0g": {
-      "nome": "Four easy Christmas cookies",
-      "categoria": "doces",
-      "dietas": [],
-      "alergenos": [
-        "gluten",
-        "leite",
-        "ovo"
-      ]
-    },
-    "MkusgGxbKYA": {
-      "nome": "Christmas roast chicken with vegetables",
-      "categoria": "refeicoes",
-      "dietas": [
-        "sem_gluten",
-        "proteica"
-      ],
-      "alergenos": [
-        "leite"
-      ],
-      "ingredientes": [
-        "1.5 kg whole chicken",
-        "6 baby potatoes, peeled and halved",
-        "6 baby brown onions, peeled and halved",
-        "6 whole Dutch carrots",
-        "100 g green beans",
-        "1 cup celery stalks, in chunks",
-        "1 cup red baby bell pepper",
-        "1 lemon",
-        "1 garlic bulb, sliced in half",
-        "Handful of fresh thyme and rosemary",
-        "Salt to taste",
-        "Pepper to taste",
-        "1 tbsp butter, room temperature",
-        "1 tbsp extra virgin olive oil"
-      ]
-    },
-    "Lca5UIcI424": {
-      "nome": "Raspberry jam Christmas cookies",
-      "categoria": "doces",
-      "dietas": [
-        "vegetariana"
-      ],
-      "alergenos": [
-        "gluten",
-        "leite",
-        "ovo"
-      ],
-      "ingredientes": [
-        "1.25 cup all-purpose flour",
-        "6 tbsp unsalted butter",
-        "1/3 cup sugar",
-        "1/2 tsp baking powder",
-        "1 egg",
-        "1 tsp cardamom",
-        "100 g raspberry jam"
-      ]
-    },
-    "-AUtgcUsaUY": {
-      "nome": "Beef tenderloin roast",
-      "categoria": "refeicoes",
-      "dietas": [
-        "proteica"
-      ],
-      "alergenos": [
-        "gluten",
-        "leite"
-      ],
-      "ingredientes": [
-        "1350 g beef tenderloin, trimmed and tied",
-        "Salt and pepper to taste",
-        "2-3 tbsp whole grain mustard",
-        "1350 g Yukon Gold potatoes, peeled and halved",
-        "2 tbsp olive oil",
-        "1 tsp fresh rosemary",
-        "1/2 cup dry red wine",
-        "2 cups beef stock",
-        "1/2 tsp Worcestershire sauce",
-        "1/2 tsp Dijon mustard",
-        "1/4 tsp curry powder",
-        "3 sprigs fresh rosemary",
-        "1/4 cup water + 2 tbsp Wondra flour",
-        "675 g French green beans",
-        "2 tbsp unsalted butter",
-        "1/3 cup shallots, minced",
-        "1/2 tsp fresh lemon zest",
-        "1 tbsp fresh tarragon, chopped"
-      ]
-    },
-    "ZsXni1Wl6DM": {
-      "nome": "Holiday pot roast",
-      "categoria": "refeicoes",
-      "dietas": [
-        "proteica"
-      ],
-      "alergenos": [
-        "gluten"
-      ],
-      "rendimento": "Serves 8",
-      "ingredientes": [
-        "1/2 cup all-purpose flour",
-        "1 tsp kosher salt",
-        "1 tsp ground black pepper",
-        "1 boneless chuck roast (2.5 to 3.5 lb)",
-        "1 tbsp vegetable oil",
-        "4 cups low sodium beef broth",
-        "2 tbsp tomato paste",
-        "1 tbsp dried thyme",
-        "1 lb red-skinned potatoes, halved",
-        "1 lb carrots, in 1.5 inch pieces",
-        "2 large onions, cut into wedges"
-      ]
-    },
-    "O_qVcTTPt8w": {
-      "nome": "Easy Christmas cookies",
-      "categoria": "doces",
-      "dietas": [],
-      "alergenos": [
-        "gluten",
-        "leite",
-        "ovo"
-      ]
-    },
-    "DBOOZqd92vY": {
-      "nome": "Prime rib roast in the oven",
-      "categoria": "refeicoes",
-      "dietas": [
-        "proteica"
-      ],
-      "alergenos": [
-        "leite"
-      ]
-    },
-    "0W9lXaHcXL4": {
-      "nome": "Banana bread",
-      "categoria": "bolos",
-      "dietas": [
-        "vegetariana"
-      ],
-      "alergenos": [
-        "gluten",
-        "leite",
-        "ovo"
-      ]
-    },
-    "9zCVCL4V8JQ": {
-      "nome": "Fluffy pancakes",
+    "5MRl9VNWYT4": {
+      "nome": "Christmas sugar cookies with royal icing",
       "categoria": "doces",
       "dietas": [
         "vegetariana"
@@ -225,145 +94,8 @@
         "ovo"
       ]
     },
-    "njwZmnozyaA": {
-      "nome": "3 one-pan chicken dinners",
-      "categoria": "refeicoes",
-      "dietas": [
-        "proteica"
-      ],
-      "alergenos": [
-        "gluten",
-        "leite"
-      ]
-    },
-    "lxVavBs0ZpY": {
-      "nome": "The ultimate banana bread",
-      "categoria": "bolos",
-      "dietas": [
-        "vegetariana"
-      ],
-      "alergenos": [
-        "gluten",
-        "leite",
-        "ovo"
-      ]
-    },
-    "NLbx0d6sTZk": {
-      "nome": "Amazing banana bread",
-      "categoria": "bolos",
-      "dietas": [
-        "vegetariana"
-      ],
-      "alergenos": [
-        "gluten",
-        "leite",
-        "ovo"
-      ]
-    },
-    "toT9veLu2EE": {
-      "nome": "Keto cheeseburger casserole",
-      "categoria": "refeicoes",
-      "dietas": [
-        "low_carb",
-        "proteica"
-      ],
-      "alergenos": [
-        "leite",
-        "ovo"
-      ]
-    },
-    "9aSToKUFGbM": {
-      "nome": "Banana bread with caramel sauce",
-      "categoria": "bolos",
-      "dietas": [
-        "vegetariana"
-      ],
-      "alergenos": [
-        "gluten",
-        "leite",
-        "ovo"
-      ],
-      "ingredientes": [
-        "3/4 cup granulated sugar",
-        "1/3 cup brown sugar, packed",
-        "1/2 cup butter, softened",
-        "2 large eggs",
-        "1 1/2 cup mashed very ripe bananas",
-        "1/3 cup whole milk + 1 tbsp lemon juice",
-        "1 tsp ground cinnamon",
-        "1/2 tsp ground nutmeg",
-        "1/2 tsp baking soda",
-        "1 1/4 cup all-purpose flour",
-        "1/2 cup brown sugar (sauce)",
-        "3 tbsp butter (sauce)",
-        "1/2 tsp vanilla (sauce)",
-        "1-2 tsp milk (sauce)"
-      ]
-    },
-    "wNKprHHEM2s": {
-      "nome": "One-pan chicken with pearl couscous",
-      "categoria": "refeicoes",
-      "dietas": [
-        "proteica"
-      ],
-      "alergenos": [
-        "gluten"
-      ],
-      "ingredientes": [
-        "2 tbsp paprika",
-        "2 tsp ground cumin",
-        "1 1/2 tsp black pepper",
-        "1/2 tsp ground cinnamon",
-        "2 tbsp coarse salt",
-        "4-6 skin-on, bone-in chicken thighs",
-        "Oil for frying",
-        "1 large onion, chopped",
-        "1/2 tsp crushed red pepper flakes",
-        "1-6 garlic cloves, crushed",
-        "2 tbsp tomato paste",
-        "500 g carrots, chopped",
-        "1 3/4 cups pearl couscous",
-        "2 1/3 cups chicken stock",
-        "2 tbsp lemon juice"
-      ]
-    },
-    "0d0jK24o79U": {
-      "nome": "Nigella's one-pan chicken dinner",
-      "categoria": "refeicoes",
-      "dietas": [
-        "proteica"
-      ],
-      "alergenos": [
-        "gluten",
-        "leite"
-      ]
-    },
-    "LelnSwDFKO8": {
-      "nome": "Creamy tuna bake, no flour",
-      "categoria": "refeicoes",
-      "dietas": [
-        "low_carb",
-        "proteica",
-        "sem_gluten"
-      ],
-      "alergenos": [
-        "ovo",
-        "peixe",
-        "leite"
-      ],
-      "ingredientes": [
-        "3 eggs",
-        "1 can of tuna in water, drained",
-        "1/2 cup plain yogurt",
-        "1/4 cup grated mozzarella cheese",
-        "1 medium tomato, chopped",
-        "1 tsp baking powder",
-        "Salt and seasonings to taste",
-        "Grated mozzarella to taste, for topping (optional)"
-      ]
-    },
-    "hGf0YCxnKx4": {
-      "nome": "Fluffy breakfast pancakes",
+    "j8s9_kwbAeo": {
+      "nome": "Pecan snowball cookies",
       "categoria": "doces",
       "dietas": [
         "vegetariana"
@@ -371,122 +103,383 @@
       "alergenos": [
         "gluten",
         "leite",
-        "ovo"
-      ]
-    },
-    "Kk85ZfwAYSM": {
-      "nome": "Homemade fluffy pancakes",
-      "categoria": "doces",
-      "dietas": [
-        "vegetariana"
-      ],
-      "alergenos": [
-        "gluten",
-        "leite",
-        "ovo"
-      ]
-    },
-    "4XIPKzwYqw4": {
-      "nome": "15-minute high protein vegan dinner",
-      "categoria": "refeicoes",
-      "dietas": [
-        "vegana",
-        "proteica"
-      ],
-      "alergenos": [
-        "soja",
-        "gluten"
-      ]
-    },
-    "UXpf38fAXcI": {
-      "nome": "High-protein vegan cauliflower casserole",
-      "categoria": "refeicoes",
-      "dietas": [
-        "vegana",
-        "sem_gluten",
-        "sem_lactose",
-        "proteica"
-      ],
-      "alergenos": [
-        "soja",
         "castanhas"
       ],
       "ingredientes": [
-        "2 cups cauliflower florets",
-        "2 tbsp olive oil",
-        "1/4 tsp salt",
-        "1/4 tsp paprika",
-        "1 cup green beans, chopped",
-        "1/3 cup quinoa",
-        "1 vegetable bouillon cube",
-        "2 tbsp vegan butter",
-        "1 clove garlic, minced",
-        "2 tbsp cornstarch",
-        "1 cup plant-based milk",
-        "3 tbsp vegan parmesan",
-        "1/4 tsp salt (sauce)",
-        "1/4 tsp paprika (sauce)",
-        "1 tbsp lemon juice",
-        "1 tbsp vegan parmesan, for topping"
+        "1 cup all-purpose flour",
+        "1/2 cup (4 oz / 113 g) butter, softened",
+        "1 cup finely chopped toasted pecans",
+        "3 tablespoons granulated sugar",
+        "1 teaspoon pure vanilla extract",
+        "1 cup powdered sugar, for rolling"
       ]
     },
-    "j4uApu8Jd_g": {
-      "nome": "Zucchini and parmesan bake, no flour",
+    "UVX0xIEk0Fs": {
+      "nome": "Lemon ricotta cookies",
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ]
+    },
+    "KdRcFQwl6o8": {
+      "nome": "Caramel hazelnut mini cakes",
+      "categoria": "bolos",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo",
+        "castanhas"
+      ]
+    },
+    "tE80FR2EUeg": {
+      "nome": "The perfect Christmas dinner",
+      "categoria": "refeicoes",
+      "dietas": [],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ]
+    },
+    "-OobDpjRX10": {
+      "nome": "Layered chocolate milk pudding dessert",
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite"
+      ]
+    },
+    "VOJJ9LkXCPQ": {
+      "nome": "Easy Christmas dinner from start to finish",
+      "categoria": "refeicoes",
+      "dietas": [],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ]
+    },
+    "vcRXhMe9YgQ": {
+      "nome": "New Year's Eve party appetizers",
+      "categoria": "salgados",
+      "dietas": [],
+      "alergenos": [
+        "gluten",
+        "leite"
+      ]
+    },
+    "szC0B3HayGQ": {
+      "nome": "10 New Year's Eve party appetizers",
+      "categoria": "salgados",
+      "dietas": [],
+      "alergenos": [
+        "gluten",
+        "leite"
+      ]
+    },
+    "r_0HXk1VGHg": {
+      "nome": "21 New Year's finger foods",
+      "categoria": "salgados",
+      "dietas": [],
+      "alergenos": [
+        "gluten",
+        "leite"
+      ]
+    },
+    "Z0wQeKm6z0E": {
+      "nome": "10 easy New Year's Eve appetizers",
+      "categoria": "salgados",
+      "dietas": [],
+      "alergenos": [
+        "gluten",
+        "leite"
+      ]
+    },
+    "G9AMglmSQhw": {
+      "nome": "8 easy New Year's Eve appetizers",
+      "categoria": "salgados",
+      "dietas": [],
+      "alergenos": [
+        "gluten",
+        "leite"
+      ]
+    },
+    "zLJZfwcPYV0": {
+      "nome": "Quick apple cake",
+      "categoria": "bolos",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ]
+    },
+    "reGyHu2r1uI": {
+      "nome": "Hot milk cake",
+      "categoria": "bolos",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ]
+    },
+    "fhM0cGiH8R4": {
+      "nome": "World's easiest crusty homemade bread",
+      "categoria": "paes",
+      "dietas": [
+        "vegana",
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten"
+      ]
+    },
+    "bhKKYduCNZg": {
+      "nome": "Easy soft white bread",
+      "categoria": "paes",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite"
+      ]
+    },
+    "SPum_xK5618": {
+      "nome": "Tuscan chicken in creamy sun-dried tomato sauce",
       "categoria": "refeicoes",
       "dietas": [
-        "low_carb",
+        "proteica"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ]
+    },
+    "lpgVQ9gshRA": {
+      "nome": "Chicken Christopher",
+      "categoria": "refeicoes",
+      "dietas": [
+        "proteica"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ]
+    },
+    "YjWryJT-RSE": {
+      "nome": "Lemon pepper chicken skillet",
+      "categoria": "refeicoes",
+      "dietas": [
+        "proteica"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite"
+      ],
+      "ingredientes": [
+        "2 chicken breasts (1.5 lb), or thighs or chicken tenders",
+        "1 tablespoon all-purpose flour, or GF flour",
+        "2 teaspoons lemon pepper seasoning",
+        "1 teaspoon garlic powder",
+        "1/2 teaspoon fine sea salt",
+        "2 tablespoons extra-virgin olive oil",
+        "Sauce: 4 tablespoons unsalted butter",
+        "Sauce: zest of 1 lemon (about 1 teaspoon)",
+        "Sauce: 2 teaspoons fresh lemon juice",
+        "Sauce: 1 teaspoon lemon pepper seasoning",
+        "Sauce: 2 teaspoons chopped fresh parsley, plus more to garnish"
+      ]
+    },
+    "drC1a3cmZYQ": {
+      "nome": "No-bake cheesecake",
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite"
+      ],
+      "ingredientes": [
+        "Crust: 1 1/2 cups (150 g) digestive biscuits",
+        "Crust: 1/4 cup (57 g) unsalted butter, melted",
+        "Filling: 2 cups (450 g) cream cheese, room temperature",
+        "Filling: 1/2 cup (60 g) powdered sugar",
+        "Filling: 1 teaspoon vanilla extract",
+        "Filling: 1 tablespoon lemon juice",
+        "Filling: 1/2 cup (120 ml) heavy whipping cream, chilled"
+      ]
+    },
+    "SjtvJYJkHeI": {
+      "nome": "Soft gingerbread cookies",
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana"
+      ],
+      "alergenos": [
+        "gluten",
+        "leite",
+        "ovo"
+      ],
+      "ocasiao": "natal"
+    },
+    "vLV_idr28lI": {
+      "nome": "Air fryer chicken thighs",
+      "categoria": "refeicoes",
+      "dietas": [
+        "proteica",
+        "sem_gluten"
+      ],
+      "alergenos": []
+    },
+    "418keXdanOg": {
+      "nome": "Beef and broccoli stir fry",
+      "categoria": "refeicoes",
+      "dietas": [
+        "proteica"
+      ],
+      "alergenos": [
+        "soja"
+      ]
+    },
+    "_-OdIc2ukEo": {
+      "nome": "15-minute vegetable fried rice",
+      "categoria": "refeicoes",
+      "dietas": [],
+      "alergenos": [
+        "ovo",
+        "soja"
+      ]
+    },
+    "CkxII32GgCw": {
+      "nome": "Vegan chicken patties",
+      "categoria": "refeicoes",
+      "dietas": [
+        "vegana",
+        "vegetariana",
+        "sem_lactose"
+      ],
+      "alergenos": [
+        "gluten",
+        "soja"
+      ]
+    },
+    "2alRKJbZs-g": {
+      "nome": "Vegan lentil loaf",
+      "categoria": "refeicoes",
+      "dietas": [
+        "vegana",
+        "vegetariana",
+        "sem_lactose"
+      ],
+      "alergenos": [
+        "gluten"
+      ]
+    },
+    "WGE2eg250_8": {
+      "nome": "Gluten-free banana bread",
+      "categoria": "bolos",
+      "dietas": [
         "vegetariana",
         "sem_gluten"
       ],
       "alergenos": [
         "ovo",
         "leite"
+      ]
+    },
+    "MkfYM6oiLMo": {
+      "nome": "Gluten-free chicken piccata",
+      "categoria": "refeicoes",
+      "dietas": [
+        "sem_gluten",
+        "proteica"
+      ],
+      "alergenos": [
+        "leite"
+      ]
+    },
+    "oxsiEif_ew8": {
+      "nome": "Gluten-free focaccia",
+      "categoria": "paes",
+      "dietas": [
+        "vegana",
+        "vegetariana",
+        "sem_gluten",
+        "sem_lactose"
+      ],
+      "alergenos": []
+    },
+    "cgdWY_QilbY": {
+      "nome": "Almond flour keto pancakes",
+      "categoria": "doces",
+      "dietas": [
+        "vegetariana",
+        "sem_gluten",
+        "low_carb",
+        "sem_acucar"
+      ],
+      "alergenos": [
+        "ovo",
+        "leite",
+        "castanhas"
+      ]
+    },
+    "JPH4jwcQUjA": {
+      "nome": "Cottage cheese keto cloud bread pizza",
+      "categoria": "refeicoes",
+      "dietas": [
+        "vegetariana",
+        "sem_gluten",
+        "low_carb"
+      ],
+      "alergenos": [
+        "leite",
+        "ovo",
+        "castanhas"
       ],
       "ingredientes": [
-        "2 zucchinis, finely shredded",
-        "1 carrot, finely shredded",
-        "1 tbsp olive oil",
-        "1 small onion, finely chopped",
-        "2 eggs",
-        "3 tbsp ricotta or cottage cheese",
-        "50 g grated parmesan",
-        "1 tomato, seeded and chopped",
-        "Salt, chives and smoked paprika to taste"
+        "1 cup cottage cheese (full-fat, small curds)",
+        "4 large eggs",
+        "1/4 cup grated Parmesan cheese",
+        "1/4 cup almond flour",
+        "1/4 teaspoon baking powder",
+        "1/4 teaspoon garlic powder",
+        "1/4 teaspoon onion powder",
+        "1/2 teaspoon Italian seasoning",
+        "1 cup shredded mozzarella cheese",
+        "1/2 cup sugar-free marinara sauce",
+        "toppings of choice (e.g., pepperoni, bell peppers, olives, cooked sausage)",
+        "fresh basil leaves (optional)"
       ]
     },
-    "Nzn1tFE9xFw": {
-      "nome": "Vegan Cajun pasta",
+    "AYNvbkN1gvA": {
+      "nome": "High-protein chicken crunch wraps",
       "categoria": "refeicoes",
       "dietas": [
-        "vegana",
         "proteica"
       ],
       "alergenos": [
-        "gluten",
-        "soja"
-      ]
-    },
-    "j_mvgm2DCuU": {
-      "nome": "Vegan taco casserole",
-      "categoria": "refeicoes",
-      "dietas": [
-        "vegana",
-        "proteica"
-      ],
-      "alergenos": [
-        "gluten",
-        "soja"
-      ]
-    },
-    "NgKXMIIw8_0": {
-      "nome": "High protein vegan dinner bowl",
-      "categoria": "refeicoes",
-      "dietas": [
-        "vegana",
-        "proteica"
-      ],
-      "alergenos": [
-        "soja"
+        "gluten"
       ]
     }
   }
