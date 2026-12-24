@@ -42,6 +42,11 @@ siga para o próximo.
    Confira o `coletado_em`: se a coleta tem mais de 3 dias ou o arquivo não
    existe, **não publique esse idioma** e diga isso no resumo final.
 
+   Confira também o campo `paises`: `buscar` são os países desta semana (os que têm
+   downloads do app, em `com_downloads`, ou o padrão do idioma enquanto não há
+   nenhum). Cada candidato traz em `canal_pais` o país do canal e em
+   `buscas[].pais` o país onde a busca foi feita.
+
 2. **Datas comemorativas.** O campo `ocasioes_na_epoca` diz quais datas estão
    na época hoje (ex.: `natal` até `2026-12-26`). Para cada uma, monte uma
    prateleira de época com **o id igual ao da data** (`natal`, `ano_novo`,
@@ -63,6 +68,10 @@ siga para o próximo.
      proteica, sem açúcar, sem lactose).
    - **Pelo menos metade dos vídeos da semana tem que ser nova**, isto é, sem
      `ja_publicado_em`. É o que o aviso semanal manda para as pessoas.
+   - **Receitas dos países da semana:** pelo menos 3 vídeos de canais
+     (`canal_pais`) de cada país de `paises.buscar`, espalhados pelas
+     prateleiras, e a maioria do feed vinda desses países. O montador recusa
+     se faltar e mostra os candidatos de lá.
    Evite clickbait sem receita, vídeo de "cardápio da semana" e vídeo que só
    vende curso ou produto.
 
@@ -145,8 +154,8 @@ a de época vem primeiro. Cada prateleira precisa de pelo menos 3 vídeos.
 - Nada de inventar receita: o modo de preparo fica no vídeo.
 - **pt:** português do Brasil primeiro. Vídeo de Portugal pode entrar se a
   receita for boa, com o nome adaptado ("natas" → "creme de leite fresco").
-- **es:** Espanha e América Latina valem; mantenha o nome que o vídeo usa
-  ("patatas" ou "papas").
+- **es:** siga os países de `paises.buscar`, sem deixar a Espanha tomar conta;
+  mantenha o nome que o vídeo usa ("patatas" ou "papas", "pastel" ou "torta").
 - **en / fr:** canais de qualquer país do idioma.
-- Não mexa em `*.mjs`, `buscas.json`, `avisos-textos.json`, `ROTINA.md`,
+- Não mexa em `*.mjs`, `buscas.json`, `paises.json`, `avisos-textos.json`, `ROTINA.md`,
   `README.md` nem em `.github/`.

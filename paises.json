@@ -1,0 +1,7 @@
+{
+  "_leia": "Países para onde a coleta olha. 'com_downloads' = conferido na Play Console (Estatísticas por país), do maior para o menor; é a reserva usada quando o relatório automático da Play não responde (ver paises.mjs). 'padrao' = o que buscar num idioma que ainda não tem download.",
+  "conferido_em": "2026-12-23",
+  "com_downloads": ["BR"],
+  "padrao": { "pt": ["BR"], "en": ["US"], "es": ["MX", "AR", "ES"], "fr": ["FR"] },
+  "balde_play": "pubsite_prod_7092722251766279888"
+}

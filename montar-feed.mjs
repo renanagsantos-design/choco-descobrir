@@ -35,7 +35,7 @@ function falhar(msg) {
   process.exit(1)
 }
 
-export function montarFeed(videos, anot, { idioma = 'pt', agora = new Date(), arquivo = null } = {}) {
+export function montarFeed(videos, anot, { idioma = 'pt', agora = new Date(), arquivo = null, paises = null } = {}) {
   const porId = new Map(videos.map((v) => [v.id, v]))
   const erros = []
   const saida = {}
@@ -67,6 +67,8 @@ export function montarFeed(videos, anot, { idioma = 'pt', agora = new Date(), ar
       nome: a.nome.trim(),
       titulo: v.titulo,
       canal: v.canal,
+      // País que o canal declara: o app mostra primeiro as receitas do país da pessoa.
+      ...(v.canal_pais ? { pais: v.canal_pais } : {}),
       url: v.url,
       visualizacoes: v.visualizacoes,
       publicado_em: v.publicado_em,
@@ -99,6 +101,8 @@ export function montarFeed(videos, anot, { idioma = 'pt', agora = new Date(), ar
   })
   if (!prateleiras.length) erros.push('nenhuma prateleira')
 
+  erros.push(...conferirPaises(videos, prateleiras, paises))
+
   if (erros.length) return { erros }
   return {
     arquivo: juntarNoArquivo(arquivo, saida, idioma, agora),
@@ -110,6 +114,23 @@ export function montarFeed(videos, anot, { idioma = 'pt', agora = new Date(), ar
       videos: saida,
     },
   }
+}
+
+/**
+ * Confere se as receitas da semana vêm dos países onde o app tem downloads
+ * (campo `paises` dos candidatos): pelo menos 3 de cada um, ou todas as que a
+ * coleta achou se vierem menos. Coleta antiga, sem o campo, passa direto.
+ */
+const MIN_POR_PAIS = 3
+export function conferirPaises(videos, prateleiras, paises) {
+  if (!paises?.buscar?.length || !videos.some((v) => v.canal_pais)) return []
+  const nasPrateleiras = new Set(prateleiras.flatMap((p) => p.itens))
+  return paises.buscar.flatMap((pais) => {
+    const deLa = videos.filter((v) => v.canal_pais === pais)
+    const tem = deLa.filter((v) => nasPrateleiras.has(v.id)).length
+    const precisa = Math.min(MIN_POR_PAIS, deLa.length)
+    return tem < precisa ? [`país ${pais}: ${tem} receita(s) de canais de lá, precisa de ${precisa} (candidatos: ${deLa.slice(0, 8).map((v) => v.id).join(', ')})`] : []
+  })
 }
 
 /**
@@ -142,7 +163,7 @@ if (process.argv[1]?.endsWith('montar-feed.mjs')) {
   const idioma = outPath.match(/([a-z]{2})\.json$/)?.[1] ?? 'pt'
   arqPath ??= path.join(path.dirname(path.resolve(outPath)), '..', 'arquivo', `${idioma}.json`)
   const agora = hoje ? new Date(`${hoje}T12:00:00`) : new Date()
-  const { feed, arquivo, erros } = montarFeed(videos, anot, { idioma, agora, arquivo: lerJson(arqPath, null) })
+  const { feed, arquivo, erros } = montarFeed(videos, anot, { idioma, agora, arquivo: lerJson(arqPath, null), paises: bruto.paises ?? null })
   if (erros) falhar(`feed recusado:\n  - ${erros.join('\n  - ')}`)
   fs.writeFileSync(outPath, JSON.stringify(feed, null, 2) + '\n')
   fs.mkdirSync(path.dirname(arqPath), { recursive: true })

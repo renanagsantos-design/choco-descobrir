@@ -19,6 +19,16 @@ As datas comemorativas de cada idioma e a janela em que cada uma aparece
 estão em [`ocasioes.mjs`](ocasioes.mjs) (o app tem uma cópia em
 `src/lib/ocasioes.ts`).
 
+## Países
+
+A coleta busca nos países onde o app tem downloads. [`paises.mjs`](paises.mjs)
+lê o relatório de instalações por país da Google Play (só totais, sem dado de
+pessoa). Para isso, a conta de serviço do segredo `FIREBASE_SERVICE_ACCOUNT`
+precisa da permissão "Ver informações do app e baixar relatórios em massa" na
+Play Console. Sem ela, vale a lista conferida à mão em
+[`paises.json`](paises.json). O `montar-feed.mjs` recusa a semana que não tem
+receitas de canais desses países.
+
 ## Chave do Firebase para os avisos
 
 O `avisar.yml` precisa do segredo `FIREBASE_SERVICE_ACCOUNT` neste

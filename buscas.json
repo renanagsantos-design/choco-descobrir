@@ -1,7 +1,6 @@
 {
-  "_leia": "Buscas que o coletor (coletar.mjs) faz no YouTube toda semana, por idioma. 'epoca' só roda para as datas que estão na época (ocasioes.mjs). Em 'novidades', {mes} e {ano} viram o mês e o ano atuais.",
+  "_leia": "Buscas que o coletor (coletar.mjs) faz no YouTube toda semana, por idioma. 'epoca' só roda para as datas que estão na época (ocasioes.mjs). Em 'novidades', {mes} e {ano} viram o mês e o ano atuais. 'por_pais' troca a lista de uma prateleira pelas palavras daquele país (pastel no México, torta na Argentina); prateleira sem lista própria usa a geral. Os países de cada idioma vêm de paises.mjs.",
   "pt": {
-    "regiao": "BR",
     "epoca": {
       "natal": ["receitas de natal fáceis", "sobremesa de natal", "ceia de natal receita", "rabanada receita", "panetone caseiro receita"],
       "ano_novo": ["receitas para ceia de ano novo", "sobremesa de réveillon", "lentilha de ano novo receita"],
@@ -14,11 +13,23 @@
       "dia_criancas": ["receitas para o dia das crianças", "doces de festa infantil receita"]
     },
     "mais-vistos": ["bolo fofinho receita", "pão caseiro receita", "frango receita fácil", "macarrão receita", "panqueca receita", "pudim receita", "brigadeiro receita"],
-    "novidades": ["receita fácil {mes} {ano}", "receita nova", "receita do dia"],
-    "leve": ["receita vegana fácil", "receita sem glúten", "receita low carb", "receita fit com proteína", "sobremesa sem açúcar receita", "receita sem lactose"]
+    "novidades": [
+      "receita fácil {mes} {ano}",
+      "receita nova",
+      "receita do dia"
+    ],
+    "leve": ["receita vegana fácil", "receita sem glúten", "receita low carb", "receita fit com proteína", "sobremesa sem açúcar receita", "receita sem lactose"],
+    "por_pais": {
+      "PT": {
+        "epoca": {
+          "natal": ["receitas de natal portuguesas", "bolo rei receita", "sonhos de natal receita"],
+          "pascoa": ["folar da páscoa receita"]
+        },
+        "mais-vistos": ["bolo caseiro receita portuguesa", "pastel de nata receita", "bacalhau receita", "pão caseiro receita portuguesa"]
+      }
+    }
   },
   "en": {
-    "regiao": "US",
     "epoca": {
       "natal": ["christmas recipes easy", "christmas cookies recipe", "christmas dinner recipe", "christmas dessert recipe"],
       "ano_novo": ["new year's eve appetizers recipe", "new year's eve dinner recipe"],
@@ -31,11 +42,14 @@
       "thanksgiving": ["thanksgiving recipes", "thanksgiving side dishes recipe", "pumpkin pie recipe"]
     },
     "mais-vistos": ["easy cake recipe", "homemade bread recipe", "chicken dinner recipe", "pasta recipe", "pancakes recipe", "cookies recipe"],
-    "novidades": ["easy recipe {mes} {ano}", "new recipe", "quick dinner recipe"],
+    "novidades": [
+      "easy recipe {mes} {ano}",
+      "new recipe",
+      "quick dinner recipe"
+    ],
     "leve": ["vegan recipe easy", "gluten free recipe", "keto recipe", "high protein recipe", "sugar free dessert recipe", "dairy free recipe"]
   },
   "es": {
-    "regiao": "ES",
     "epoca": {
       "natal": ["recetas de navidad fáciles", "postre de navidad receta", "cena de navidad receta", "turrón casero receta"],
       "ano_novo": ["recetas para nochevieja", "cena de año nuevo receta"],
@@ -46,11 +60,36 @@
       "muertos": ["pan de muerto receta", "recetas día de muertos"]
     },
     "mais-vistos": ["bizcocho esponjoso receta", "pan casero receta", "pollo receta fácil", "pasta receta", "tortitas receta", "flan casero receta"],
-    "novidades": ["receta fácil {mes} {ano}", "receta nueva", "receta rápida"],
-    "leve": ["receta vegana fácil", "receta sin gluten", "receta keto", "receta alta en proteína", "postre sin azúcar receta", "receta sin lactosa"]
+    "novidades": [
+      "receta fácil {mes} {ano}",
+      "receta nueva",
+      "receta rápida"
+    ],
+    "leve": ["receta vegana fácil", "receta sin gluten", "receta keto", "receta alta en proteína", "postre sin azúcar receta", "receta sin lactosa"],
+    "por_pais": {
+      "MX": {
+        "epoca": {
+          "natal": ["recetas navideñas mexicanas", "ponche navideño receta", "ensalada de manzana navideña receta", "buñuelos receta", "cena de navidad mexicana receta"],
+          "ano_novo": ["cena de año nuevo mexicana receta", "lomo relleno año nuevo receta"],
+          "reis": ["rosca de reyes receta"],
+          "pascoa": ["capirotada receta", "recetas de cuaresma"],
+          "dia_maes": ["pastel para el día de las madres receta"]
+        },
+        "mais-vistos": ["pastel esponjoso receta", "conchas pan dulce receta", "pollo receta fácil mexicana", "hot cakes receta", "flan napolitano receta", "gelatina receta"]
+      },
+      "AR": {
+        "epoca": {
+          "natal": ["pan dulce casero receta", "vitel toné receta", "mesa dulce navidad receta argentina", "recetas navideñas argentinas"],
+          "ano_novo": ["recetas año nuevo argentina", "matambre receta"],
+          "reis": ["rosca de reyes receta argentina"],
+          "pascoa": ["rosca de pascua receta", "huevos de pascua caseros receta"],
+          "dia_maes": ["torta para el día de la madre receta"]
+        },
+        "mais-vistos": ["torta húmeda receta", "budín receta", "alfajores de maicena receta", "tarta salada receta", "facturas medialunas receta", "pan casero receta argentina"]
+      }
+    }
   },
   "fr": {
-    "regiao": "FR",
     "epoca": {
       "natal": ["recette de noël facile", "bûche de noël recette", "repas de noël recette", "apéritif de noël recette"],
       "ano_novo": ["recette réveillon nouvel an", "apéritif nouvel an recette"],
@@ -61,7 +100,11 @@
       "dia_maes": ["recette fête des mères", "gâteau fête des mères"]
     },
     "mais-vistos": ["gâteau moelleux recette", "pain maison recette", "poulet recette facile", "pâtes recette", "crêpes recette", "quiche recette"],
-    "novidades": ["recette facile {mes} {ano}", "nouvelle recette", "recette rapide"],
+    "novidades": [
+      "recette facile {mes} {ano}",
+      "nouvelle recette",
+      "recette rapide"
+    ],
     "leve": ["recette vegan facile", "recette sans gluten", "recette keto", "recette riche en protéines", "dessert sans sucre recette", "recette sans lactose"]
   }
 }

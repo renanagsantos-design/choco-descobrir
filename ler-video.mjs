@@ -80,6 +80,20 @@ export async function lerVideo(entrada, idioma = 'pt') {
   }
 }
 
+/** País que cada canal declara no YouTube (1 unidade da cota a cada 50 canais). Sem declarar, fica de fora. */
+export async function paisesDosCanais(ids, chave = process.env.YOUTUBE_API_KEY) {
+  const saida = new Map()
+  const unicos = [...new Set(ids.filter(Boolean))]
+  for (let i = 0; i < unicos.length; i += 50) {
+    try {
+      const res = await fetch('https://www.googleapis.com/youtube/v3/channels?part=snippet&maxResults=50' +
+        `&id=${unicos.slice(i, i + 50).join(',')}&key=${encodeURIComponent(chave)}`, { signal: AbortSignal.timeout(20000) })
+      for (const it of (await res.json()).items ?? []) if (it.snippet?.country) saida.set(it.id, it.snippet.country)
+    } catch { /* sem o país do canal a coleta segue */ }
+  }
+  return saida
+}
+
 /** Duração ISO 8601 (PT1H2M3S) em segundos. */
 export function isoParaSegundos(iso) {
   const m = String(iso ?? '').match(/P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/)
@@ -123,6 +137,7 @@ export async function lerVideosApi(ids, idioma = 'pt', chave = process.env.YOUTU
         url: `https://www.youtube.com/watch?v=${it.id}`,
         titulo: sn.localized?.title ?? sn.title ?? '',
         canal: sn.channelTitle ?? '',
+        canal_id: sn.channelId ?? null,
         visualizacoes: Number(it.statistics?.viewCount ?? 0),
         duracao_s: isoParaSegundos(it.contentDetails?.duration),
         publicado_em: sn.publishedAt ? sn.publishedAt.slice(0, 10) : null,

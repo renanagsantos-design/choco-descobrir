@@ -17,9 +17,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - run: npm install --no-save --no-audit --no-fund firebase-admin@13
       - name: Buscar e ler os vídeos
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}  # países com downloads (paises.mjs)
         run: node coletar.mjs --saida "$RUNNER_TEMP/coleta"
       - name: Publicar na branch coleta
         env:
